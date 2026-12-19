@@ -2073,6 +2073,42 @@ if (typeof define !== 'undefined')
     backupMsg("Restored "+addedG+" game"+(addedG===1?"":"s")+" and "+addedF+" folder"+(addedF===1?"":"s")+". Open a folder to see them.","ok");
   }
 
+  // ---------------- repo-hosted games (served from GitHub; survive browser-data clears) ----------------
+  function fetchText(u){ return fetch(u,{cache:"no-store"}).then(function(r){ return r.ok?r.text():null; }).catch(function(){ return null; }); }
+  function removeRepoItems(){
+    library=library.filter(function(g){ return g.src!=="repo"; });
+    folders=folders.filter(function(f){ return f.src!=="repo"; });
+  }
+  function addRepoFolder(name, pgnText){
+    var fid="repofolder:"+name, folder=folderById(fid);
+    if(!folder){ folder={id:fid,name:name,createdAt:Date.now(),src:"repo"}; folders.push(folder); }
+    parsePGN(pgnText).forEach(function(g,i){ g.id="repo:"+name+":"+i; g.folderId=fid; g.src="repo"; library.push(g); });
+  }
+  function loadRepoGames(){
+    if(!/^https?:$/.test(location.protocol)) return; // only when hosted over http(s)
+    fetchText("games.json").then(function(txt){
+      var files=null; if(txt){ try{ files=JSON.parse(txt); }catch(e){} }
+      if(files && files.length){
+        var collected=[], chain=Promise.resolve();
+        files.forEach(function(f){
+          var file=(typeof f==="string")?f:(f&&f.file);
+          var name=(typeof f==="string")?f.replace(/\.pgn$/i,""):((f&&f.name)||file);
+          if(!file) return;
+          chain=chain.then(function(){ return fetchText(file).then(function(p){ if(p!=null) collected.push({name:name,pgn:p}); }); });
+        });
+        return chain.then(function(){ return collected.length?collected:null; });
+      }
+      return fetchText("games.pgn").then(function(p){ return (p!=null)?[{name:"Library",pgn:p}]:null; });
+    }).then(function(collected){
+      if(!collected) return; // offline / nothing found -> keep whatever is cached
+      removeRepoItems();
+      collected.forEach(function(c){ addRepoFolder(c.name, c.pgn); });
+      saveFolders(); saveLib();
+      if(!$("home").classList.contains("hidden")) renderFolderList();
+      if(!$("folder").classList.contains("hidden")) renderFolder();
+    }).catch(function(){});
+  }
+
   // ---------------- sound ----------------
   function beep(type){
     if(!settings.sound) return;
@@ -2579,7 +2615,7 @@ if (typeof define !== 'undefined')
   $("bsave").onclick=saveBuilt;
 
   // ---------------- init ----------------
-  loadStore(); applyTheme(); show("home");
+  loadStore(); applyTheme(); show("home"); loadRepoGames();
 })();
 </script>
 <script>
