@@ -1,0 +1,1319 @@
+[Event "Vukovic Mate — Lichess puzzle NBcUQ — Black to move"]
+[Site "https://lichess.org/game/XTOBnslN#61"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1314 · pop 100"]
+[Result "*"]
+[FEN "b5k1/p4pp1/1p6/4BpP1/8/6nP/P1r5/R2R2K1 b - - 0 31"]
+[SetUp "1"]
+
+31... Rg2# *
+
+[Event "Vukovic Mate — Lichess puzzle r0a5G — White to move"]
+[Site "https://lichess.org/game/GFK437qE/black#80"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1067 · pop 100"]
+[Result "*"]
+[FEN "6R1/p4r2/1pb2p1p/8/5P2/2P2N1k/1P3K1P/8 w - - 6 41"]
+[SetUp "1"]
+
+41. Rg3# *
+
+[Event "Vukovic Mate — Lichess puzzle 6nKgr — White to move"]
+[Site "https://lichess.org/game/W4uAKwVc/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 905 · pop 100"]
+[Result "*"]
+[FEN "r1r5/5ppp/2Npk3/pp2p1P1/2b1P3/P1P2P1P/1KPR4/3R4 w - - 0 28"]
+[SetUp "1"]
+
+28. Rxd6# *
+
+[Event "Vukovic Mate — Lichess puzzle tIp9g — Black to move"]
+[Site "https://lichess.org/game/aEU76f1Q#93"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 816 · pop 100"]
+[Result "*"]
+[FEN "8/8/3p2p1/P1p5/8/1R3nk1/1P1r4/2R2K2 b - - 8 47"]
+[SetUp "1"]
+
+47... Rf2# *
+
+[Event "Vukovic Mate — Lichess puzzle TM2x8 — White to move"]
+[Site "https://lichess.org/game/qUtohNR3/black#82"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1190 · pop 99"]
+[Result "*"]
+[FEN "4r3/1pR2p1k/5Ppp/1p2P3/7N/1r5P/4q1PK/8 w - - 0 42"]
+[SetUp "1"]
+
+42. Rxf7+ Kh8 43. Nxg6+ Kg8 44. Rg7# *
+
+[Event "Vukovic Mate — Lichess puzzle frNSf — White to move"]
+[Site "https://lichess.org/game/G2LM1iML/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1129 · pop 99"]
+[Result "*"]
+[FEN "4r1k1/R7/6N1/6p1/3B2b1/2P5/1KP2P1r/8 w - - 2 38"]
+[SetUp "1"]
+
+38. Rg7# *
+
+[Event "Vukovic Mate — Lichess puzzle KXHVS — White to move"]
+[Site "https://lichess.org/game/b2FPYHAu/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1094 · pop 99"]
+[Result "*"]
+[FEN "2r5/k1N3pp/P3p1n1/2rpPp2/2p2P2/2P5/2P2KPP/1R6 w - - 0 37"]
+[SetUp "1"]
+
+37. Rb7# *
+
+[Event "Vukovic Mate — Lichess puzzle pddZ1 — Black to move"]
+[Site "https://lichess.org/game/WVY9SsTk#101"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1807 · pop 98"]
+[Result "*"]
+[FEN "8/1P4R1/7P/6P1/4P3/5n1K/5k2/6r1 b - - 0 51"]
+[SetUp "1"]
+
+51... Rg3# *
+
+[Event "Vukovic Mate — Lichess puzzle o2LL9 — Black to move"]
+[Site "https://lichess.org/game/mchc1TC8#83"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1764 · pop 98"]
+[Result "*"]
+[FEN "8/8/5B1P/5p2/K1k1p3/1r1n4/1p6/1R3R2 b - - 6 42"]
+[SetUp "1"]
+
+42... Nc5+ 43. Ka5 Rb5# *
+
+[Event "Vukovic Mate — Lichess puzzle 46UFW — Black to move"]
+[Site "https://lichess.org/game/lvYZS5Z8#83"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1632 · pop 98"]
+[Result "*"]
+[FEN "8/8/8/3R4/7R/P3knP1/1P1r3P/5K2 b - - 0 42"]
+[SetUp "1"]
+
+42... Rf2# *
+
+[Event "Vukovic Mate — Lichess puzzle xooKA — Black to move"]
+[Site "https://lichess.org/game/KpaQ3KKk#91"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1613 · pop 98"]
+[Result "*"]
+[FEN "8/6R1/3kp1p1/8/3nBP2/3Nn2P/P1r5/4K3 b - - 4 46"]
+[SetUp "1"]
+
+46... Re2# *
+
+[Event "Vukovic Mate — Lichess puzzle eNrWn — Black to move"]
+[Site "https://lichess.org/game/JNIoYeBK#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1211 · pop 98"]
+[Result "*"]
+[FEN "8/5R2/p1pk1p2/K1n2P2/5N2/P7/1rP5/8 b - - 1 37"]
+[SetUp "1"]
+
+37... Rb5# *
+
+[Event "Vukovic Mate — Lichess puzzle 1nQOt — White to move"]
+[Site "https://lichess.org/game/xUK2Fpr0/black#96"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1192 · pop 98"]
+[Result "*"]
+[FEN "5r2/p6p/1p6/3R4/5nk1/5Nr1/PPP2K2/8 w - - 14 49"]
+[SetUp "1"]
+
+49. Rg5+ Kh3 50. Rxg3# *
+
+[Event "Vukovic Mate — Lichess puzzle VmfI0 — White to move"]
+[Site "https://lichess.org/game/DMpMRH39/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1960 · pop 97"]
+[Result "*"]
+[FEN "3r4/1p6/p2r3p/3Nb2P/4kP2/3R3K/P7/3R4 w - - 1 38"]
+[SetUp "1"]
+
+38. Re3+ Kf5 39. Rxe5# *
+
+[Event "Vukovic Mate — Lichess puzzle uxoxx — Black to move"]
+[Site "https://lichess.org/game/GAZkf1Hf#77"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 4"]
+[Black "rated 1695 · pop 97"]
+[Result "*"]
+[FEN "5R2/4P2p/8/1bB1k1pP/5pP1/1B3Pn1/P5K1/4r3 b - - 0 39"]
+[SetUp "1"]
+
+39... Bf1+ 40. Kh2 Re2+ 41. Bf2 Rxf2+ 42. Kg1 Rg2# *
+
+[Event "Vukovic Mate — Lichess puzzle ogN7J — White to move"]
+[Site "https://lichess.org/game/kTMUEZX1/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1677 · pop 97"]
+[Result "*"]
+[FEN "4r1k1/1p1R4/p1p3Pp/4bN2/4p1p1/P7/1P6/2K5 w - - 0 36"]
+[SetUp "1"]
+
+36. Nxh6+ Kh8 37. Rh7# *
+
+[Event "Vukovic Mate — Lichess puzzle OhuPO — White to move"]
+[Site "https://lichess.org/game/BkqEPfIy/black#48"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1581 · pop 97"]
+[Result "*"]
+[FEN "r3r1k1/ppR5/8/3bbNN1/3p4/3n4/PP1B2PP/6K1 w - - 1 25"]
+[SetUp "1"]
+
+25. Nh6+ Kh8 26. Rh7# *
+
+[Event "Vukovic Mate — Lichess puzzle AOohy — White to move"]
+[Site "https://lichess.org/game/vrGP6I2X/black#56"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1351 · pop 97"]
+[Result "*"]
+[FEN "r3r3/1k1N1pbp/p1R2p2/B7/8/8/PPP3PP/1K6 w - - 3 29"]
+[SetUp "1"]
+
+29. Rc7# *
+
+[Event "Vukovic Mate — Lichess puzzle IXvwc — White to move"]
+[Site "https://lichess.org/game/406OGlQL/black#92"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1180 · pop 97"]
+[Result "*"]
+[FEN "8/p6p/4p1pP/2n2p2/k1Nr4/P5P1/5PK1/1R6 w - - 14 47"]
+[SetUp "1"]
+
+47. Rb4# *
+
+[Event "Vukovic Mate — Lichess puzzle IPrrp — Black to move"]
+[Site "https://lichess.org/game/XeG9FsIt#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1147 · pop 97"]
+[Result "*"]
+[FEN "8/1R3pk1/4p1p1/1B2P3/P4P1p/4n1nP/2r3P1/1R4K1 b - - 0 37"]
+[SetUp "1"]
+
+37... Rxg2# *
+
+[Event "Vukovic Mate — Lichess puzzle 7WG8T — Black to move"]
+[Site "https://lichess.org/game/T19JOPml#67"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1139 · pop 97"]
+[Result "*"]
+[FEN "1R6/5pp1/5nkp/3r4/3p1K2/B1PP2P1/2P2P1P/8 b - - 0 34"]
+[SetUp "1"]
+
+34... Rf5# *
+
+[Event "Vukovic Mate — Lichess puzzle T8TUE — White to move"]
+[Site "https://lichess.org/game/xhViRiaV/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1049 · pop 97"]
+[Result "*"]
+[FEN "3r4/p5p1/2n1b2k/1p3R2/6PN/2K5/4P2P/8 w - - 1 34"]
+[SetUp "1"]
+
+34. Rh5# *
+
+[Event "Vukovic Mate — Lichess puzzle iv85v — Black to move"]
+[Site "https://lichess.org/game/avaILDjq#71"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 984 · pop 97"]
+[Result "*"]
+[FEN "6k1/pb2Qp2/6r1/2p5/1PPp4/P2B3P/5nPK/8 b - - 0 36"]
+[SetUp "1"]
+
+36... Rxg2# *
+
+[Event "Vukovic Mate — Lichess puzzle hdgQ5 — Black to move"]
+[Site "https://lichess.org/game/iHEjJBDf#89"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 980 · pop 97"]
+[Result "*"]
+[FEN "8/7p/5p1P/3Pp1p1/6P1/kn2RP2/3r4/1K5R b - - 2 45"]
+[SetUp "1"]
+
+45... Rb2# *
+
+[Event "Vukovic Mate — Lichess puzzle JwTFi — Black to move"]
+[Site "https://lichess.org/game/DmtnRJlO#105"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 975 · pop 97"]
+[Result "*"]
+[FEN "5RQ1/kp5K/pp3r2/5Bbn/4P3/5P2/PP6/8 b - - 4 53"]
+[SetUp "1"]
+
+53... Rh6# *
+
+[Event "Vukovic Mate — Lichess puzzle KBhCZ — Black to move"]
+[Site "https://lichess.org/game/9f0AxdZK#95"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 2049 · pop 96"]
+[Result "*"]
+[FEN "8/5R2/3p4/5p2/1pP1knP1/1P4K1/7r/5R2 b - - 2 48"]
+[SetUp "1"]
+
+48... Rg2+ 49. Kh4 Rxg4# *
+
+[Event "Vukovic Mate — Lichess puzzle McDuV — Black to move"]
+[Site "https://lichess.org/game/PBedLP9U#99"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 3"]
+[Black "rated 1843 · pop 96"]
+[Result "*"]
+[FEN "Q7/7R/4p3/3pn3/6pP/4k1P1/4r3/5K2 b - - 0 50"]
+[SetUp "1"]
+
+50... Rf2+ 51. Ke1 Nd3+ 52. Kd1 Rd2# *
+
+[Event "Vukovic Mate — Lichess puzzle tVic9 — Black to move"]
+[Site "https://lichess.org/game/7Fn3hqKL#91"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 3"]
+[Black "rated 1821 · pop 96"]
+[Result "*"]
+[FEN "8/2R2Rpk/1p2N2p/5n2/PP5P/5b2/1r6/6K1 b - - 0 46"]
+[SetUp "1"]
+
+46... Rg2+ 47. Kf1 Ne3+ 48. Ke1 Re2# *
+
+[Event "Vukovic Mate — Lichess puzzle eclen — Black to move"]
+[Site "https://lichess.org/game/VWNLhCSE#77"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1726 · pop 96"]
+[Result "*"]
+[FEN "6k1/8/1R6/2N5/6pn/4r3/P2r2PK/6R1 b - - 0 39"]
+[SetUp "1"]
+
+39... Rh3# *
+
+[Event "Vukovic Mate — Lichess puzzle qLh9z — White to move"]
+[Site "https://lichess.org/game/rOvXETOR/black#46"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1686 · pop 96"]
+[Result "*"]
+[FEN "r4r1k/pp2bp2/4p2p/3nN2P/3B4/8/PPP1qP2/1K1R2R1 w - - 0 24"]
+[SetUp "1"]
+
+24. Nxf7+ Kh7 25. Rg7# *
+
+[Event "Vukovic Mate — Lichess puzzle bzwwt — White to move"]
+[Site "https://lichess.org/game/trq8pEzj/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1666 · pop 96"]
+[Result "*"]
+[FEN "6k1/3R4/5PNp/8/8/1bpp4/5KPP/2r5 w - - 0 38"]
+[SetUp "1"]
+
+38. Rg7# *
+
+[Event "Vukovic Mate — Lichess puzzle 7uMy3 — White to move"]
+[Site "https://lichess.org/game/Pkn1gFd3/black#78"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1659 · pop 96"]
+[Result "*"]
+[FEN "5k2/6R1/5K2/3p2Nb/3Pp3/8/4r3/8 w - - 6 40"]
+[SetUp "1"]
+
+40. Ne6+ Ke8 41. Re7# *
+
+[Event "Vukovic Mate — Lichess puzzle 3cwVw — White to move"]
+[Site "https://lichess.org/game/Qk351tov/black#94"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1627 · pop 96"]
+[Result "*"]
+[FEN "6k1/7R/6K1/8/5PN1/7P/1r6/q7 w - - 2 48"]
+[SetUp "1"]
+
+48. Nf6+ Kf8 49. Rf7# *
+
+[Event "Vukovic Mate — Lichess puzzle QktvL — White to move"]
+[Site "https://lichess.org/game/FUoBwBWo/black#124"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1557 · pop 96"]
+[Result "*"]
+[FEN "1br5/8/6R1/1p6/3PN2p/2P2K1k/8/8 w - - 14 63"]
+[SetUp "1"]
+
+63. Nf2+ Kh2 64. Rg2# *
+
+[Event "Vukovic Mate — Lichess puzzle 1QpQv — Black to move"]
+[Site "https://lichess.org/game/Zvhb74wy#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1511 · pop 96"]
+[Result "*"]
+[FEN "8/6p1/4k3/npP1p2p/2rbPP1P/K2R2B1/8/3R4 b - - 2 37"]
+[SetUp "1"]
+
+37... Ra4# *
+
+[Event "Vukovic Mate — Lichess puzzle enldU — Black to move"]
+[Site "https://lichess.org/game/jyLSlA0Z#125"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1389 · pop 96"]
+[Result "*"]
+[FEN "8/8/1k6/npr5/1K6/8/1Q6/8 b - - 15 63"]
+[SetUp "1"]
+
+63... Rc4+ 64. Ka3 Ra4# *
+
+[Event "Vukovic Mate — Lichess puzzle TXRYR — Black to move"]
+[Site "https://lichess.org/game/aFcKlmJt#77"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1252 · pop 96"]
+[Result "*"]
+[FEN "6rk/5p2/2p4p/1P2p3/8/3PnQ1P/3R1b2/1BR2nNK b - - 0 39"]
+[SetUp "1"]
+
+39... Rxg1# *
+
+[Event "Vukovic Mate — Lichess puzzle yJD1R — White to move"]
+[Site "https://lichess.org/game/f1psSt0t/black#90"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1182 · pop 96"]
+[Result "*"]
+[FEN "6R1/3r1p1p/3N1P1k/4n3/7P/8/8/6K1 w - - 0 46"]
+[SetUp "1"]
+
+46. Nf5+ Kh5 47. Rg5# *
+
+[Event "Vukovic Mate — Lichess puzzle e38Wn — White to move"]
+[Site "https://lichess.org/game/zd3ZqUAq/black#130"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1148 · pop 96"]
+[Result "*"]
+[FEN "6n1/3Nn3/R7/1p1kB3/p1p5/1b1P4/5K2/7r w - - 0 66"]
+[SetUp "1"]
+
+66. Rd6# *
+
+[Event "Vukovic Mate — Lichess puzzle E2Yle — White to move"]
+[Site "https://lichess.org/game/QuImQ0Uq/black#62"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1130 · pop 96"]
+[Result "*"]
+[FEN "8/pp2rNbk/4r1Rp/8/3p2RK/1P6/P6P/8 w - - 0 32"]
+[SetUp "1"]
+
+32. Rxg7# *
+
+[Event "Vukovic Mate — Lichess puzzle 8jEVh — White to move"]
+[Site "https://lichess.org/game/kQJa5RMU/black#40"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1128 · pop 96"]
+[Result "*"]
+[FEN "k2r1b1r/Bpp3pp/p4n2/1N2p3/2n5/2P2B1P/P4PP1/1R3RK1 w - - 4 21"]
+[SetUp "1"]
+
+21. Nxc7+ Kxa7 22. Rxb7# *
+
+[Event "Vukovic Mate — Lichess puzzle pK4Mr — White to move"]
+[Site "https://lichess.org/game/RUeR30BA/black#38"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1044 · pop 96"]
+[Result "*"]
+[FEN "1r1N1k2/1p3Bbp/p1pp2p1/8/P4P2/6Pb/1PP5/4R1K1 w - - 0 20"]
+[SetUp "1"]
+
+20. Re8# *
+
+[Event "Vukovic Mate — Lichess puzzle kFAWM — Black to move"]
+[Site "https://lichess.org/game/RLyBWxLT#95"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 3"]
+[Black "rated 2023 · pop 95"]
+[Result "*"]
+[FEN "8/R7/5p2/1P2nP2/P7/4k3/r7/5KN1 b - - 0 48"]
+[SetUp "1"]
+
+48... Rf2+ 49. Ke1 Nd3+ 50. Kd1 Rd2# *
+
+[Event "Vukovic Mate — Lichess puzzle ylTrm — Black to move"]
+[Site "https://lichess.org/game/Zg3ZPAOL#75"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 4"]
+[Black "rated 1931 · pop 95"]
+[Result "*"]
+[FEN "3Q4/kp2R3/p7/6p1/5p1p/2N3nP/PP3rPK/4Rr2 b - - 0 38"]
+[SetUp "1"]
+
+38... Rxg2+ 39. Kxg2 f3+ 40. Kh2 Rf2+ 41. Kg1 Rg2# *
+
+[Event "Vukovic Mate — Lichess puzzle JHwdx — White to move"]
+[Site "https://lichess.org/game/zNqsrPSr/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1822 · pop 95"]
+[Result "*"]
+[FEN "r6r/4bNR1/1p2N3/3p3k/p6P/5P2/2P1P3/K2n4 w - - 2 36"]
+[SetUp "1"]
+
+36. Nf4+ Kxh4 37. Rg4# *
+
+[Event "Vukovic Mate — Lichess puzzle vk8th — White to move"]
+[Site "https://lichess.org/game/9yZxMTL5/black#78"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1814 · pop 95"]
+[Result "*"]
+[FEN "8/2r3p1/5b1p/pp6/5k2/1P3PN1/P3R1KP/8 w - - 2 40"]
+[SetUp "1"]
+
+40. Re4+ Kg5 41. Rg4# *
+
+[Event "Vukovic Mate — Lichess puzzle 8rcHS — Black to move"]
+[Site "https://lichess.org/game/2yyADrxv#81"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1685 · pop 95"]
+[Result "*"]
+[FEN "5nkb/1P6/Br1N4/3p2p1/R2n1pQ1/K7/8/8 b - - 0 41"]
+[SetUp "1"]
+
+41... Nc2+ 42. Ka2 Rb2# *
+
+[Event "Vukovic Mate — Lichess puzzle YIuu3 — Black to move"]
+[Site "https://lichess.org/game/0R6JBHyX#67"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1579 · pop 95"]
+[Result "*"]
+[FEN "4R3/5ppk/7p/2p5/2P2B1n/5BnP/r2r4/2R1N1K1 b - - 0 34"]
+[SetUp "1"]
+
+34... Nxf3+ 35. Nxf3 Rg2# *
+
+[Event "Vukovic Mate — Lichess puzzle VMQ8f — Black to move"]
+[Site "https://lichess.org/game/N02phhCl#77"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1564 · pop 95"]
+[Result "*"]
+[FEN "3R4/p3N1pk/2p1pP2/4P2p/7P/5bP1/2n3r1/2R2K2 b - - 4 39"]
+[SetUp "1"]
+
+39... Ne3+ 40. Ke1 Re2# *
+
+[Event "Vukovic Mate — Lichess puzzle U7Px1 — White to move"]
+[Site "https://lichess.org/game/G8i1vOHK/black#56"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1563 · pop 95"]
+[Result "*"]
+[FEN "3r1rk1/pR5p/2p1p2p/8/4B1N1/1P2p3/P1P5/4b2K w - - 0 29"]
+[SetUp "1"]
+
+29. Nxh6+ Kh8 30. Rxh7# *
+
+[Event "Vukovic Mate — Lichess puzzle Hv4wo — White to move"]
+[Site "https://lichess.org/game/b9PjSwr7/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1520 · pop 95"]
+[Result "*"]
+[FEN "2r3r1/5k2/p3pP1p/4P2p/1p3N2/5b1P/1PP2nPK/3R4 w - - 0 36"]
+[SetUp "1"]
+
+36. Rd7+ Kf8 37. Nxe6+ Ke8 38. Re7# *
+
+[Event "Vukovic Mate — Lichess puzzle xrLQq — White to move"]
+[Site "https://lichess.org/game/sJPADQzU/black#102"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1519 · pop 95"]
+[Result "*"]
+[FEN "5k2/7R/p3rNKp/3pp1p1/3r1pP1/bP5P/5P2/8 w - - 2 52"]
+[SetUp "1"]
+
+52. Rf7# *
+
+[Event "Vukovic Mate — Lichess puzzle is7d7 — White to move"]
+[Site "https://lichess.org/game/Nnu0HXI6/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1518 · pop 95"]
+[Result "*"]
+[FEN "7k/5b2/3N2R1/2p2N1p/1p4nP/r4P2/6P1/6K1 w - - 1 34"]
+[SetUp "1"]
+
+34. Nxf7+ Kh7 35. Rg7# *
+
+[Event "Vukovic Mate — Lichess puzzle 8PkOa — Black to move"]
+[Site "https://lichess.org/game/1o891jac#91"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1425 · pop 95"]
+[Result "*"]
+[FEN "Q2R4/2R5/4pp2/7p/2p5/3nk2P/r7/3K4 b - - 0 46"]
+[SetUp "1"]
+
+46... Rd2# *
+
+[Event "Vukovic Mate — Lichess puzzle aKP62 — Black to move"]
+[Site "https://lichess.org/game/QHlysVbt#129"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1391 · pop 95"]
+[Result "*"]
+[FEN "8/2R5/6k1/P2PpN2/4P3/4Pbn1/4r3/6K1 b - - 6 65"]
+[SetUp "1"]
+
+65... Rg2# *
+
+[Event "Vukovic Mate — Lichess puzzle pX79Z — Black to move"]
+[Site "https://lichess.org/game/GZytwrur#93"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1280 · pop 95"]
+[Result "*"]
+[FEN "5q2/1p4rk/2b1P3/p3Qpr1/P4N2/4R2P/1PPR1nPK/8 b - - 6 47"]
+[SetUp "1"]
+
+47... Rxg2+ 48. Nxg2 Rxg2# *
+
+[Event "Vukovic Mate — Lichess puzzle 5l3HC — Black to move"]
+[Site "https://lichess.org/game/RczpvAjY#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1131 · pop 95"]
+[Result "*"]
+[FEN "3b2rk/2p4p/pp1p4/3Pp2n/2P1Pp2/1NN2nBK/PP2B1p1/RR6 b - - 0 33"]
+[SetUp "1"]
+
+33... Rxg3# *
+
+[Event "Vukovic Mate — Lichess puzzle DTSBU — White to move"]
+[Site "https://lichess.org/game/Ln7ESgvj/black#94"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1120 · pop 95"]
+[Result "*"]
+[FEN "4r2k/4NR2/4rPpp/p7/1p6/1P5P/P6K/8 w - - 0 48"]
+[SetUp "1"]
+
+48. Nxg6+ Kg8 49. Rg7# *
+
+[Event "Vukovic Mate — Lichess puzzle 5Xfmn — White to move"]
+[Site "https://lichess.org/game/SbtaXgqD/black#114"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1115 · pop 95"]
+[Result "*"]
+[FEN "8/6R1/4Np1p/4r2k/1pP5/5K2/3r4/8 w - - 1 58"]
+[SetUp "1"]
+
+58. Nf4+ Kh4 59. Rg4# *
+
+[Event "Vukovic Mate — Lichess puzzle yTDqK — White to move"]
+[Site "https://lichess.org/game/sEkhczt4/black#92"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1112 · pop 95"]
+[Result "*"]
+[FEN "5r2/p7/2pP1N2/2n4R/5kP1/7P/5K2/3q4 w - - 6 47"]
+[SetUp "1"]
+
+47. Rf5# *
+
+[Event "Vukovic Mate — Lichess puzzle x3EOq — White to move"]
+[Site "https://lichess.org/game/GDZAi9sG/black#100"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 991 · pop 95"]
+[Result "*"]
+[FEN "1r6/8/5N1k/3PP1RP/5N2/8/5PPK/qr6 w - - 8 51"]
+[SetUp "1"]
+
+51. Rg6# *
+
+[Event "Vukovic Mate — Lichess puzzle d0LIX — White to move"]
+[Site "https://lichess.org/game/j3IsYcQD/black#128"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 936 · pop 95"]
+[Result "*"]
+[FEN "2k5/2b1R3/1KN5/3r4/8/8/8/8 w - - 2 65"]
+[SetUp "1"]
+
+65. Rxc7# *
+
+[Event "Vukovic Mate — Lichess puzzle eaUV0 — White to move"]
+[Site "https://lichess.org/game/tG4TleQ2/black#60"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 767 · pop 95"]
+[Result "*"]
+[FEN "4r2k/pp3p2/7P/2n2pN1/4p3/4K2P/PP6/6R1 w - - 2 31"]
+[SetUp "1"]
+
+31. Nxf7+ Kh7 32. Rg7# *
+
+[Event "Vukovic Mate — Lichess puzzle GyYet — White to move"]
+[Site "https://lichess.org/game/vyKqyj93/black#90"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 6"]
+[Black "rated 2295 · pop 94"]
+[Result "*"]
+[FEN "4k3/4pp2/3p4/2PP4/1P1N2nR/2K5/7p/5r2 w - - 1 46"]
+[SetUp "1"]
+
+46. Rh8+ Kd7 47. c6+ Kc7 48. Nb5+ Kb6 49. Rb8+ Ka6 50. Nc7+ Ka7 51. Rb7# *
+
+[Event "Vukovic Mate — Lichess puzzle 6jVTZ — Black to move"]
+[Site "https://lichess.org/game/e3CCFXU1#67"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 4"]
+[Black "rated 2237 · pop 94"]
+[Result "*"]
+[FEN "5k2/3R3p/4p3/B2pNnN1/3P1n2/7P/2r2P1K/8 b - - 0 34"]
+[SetUp "1"]
+
+34... Rxf2+ 35. Kg1 Rg2+ 36. Kf1 Ne3+ 37. Ke1 Re2# *
+
+[Event "Vukovic Mate — Lichess puzzle U43z7 — White to move"]
+[Site "https://lichess.org/game/vwpPXs0D/black#82"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 2020 · pop 94"]
+[Result "*"]
+[FEN "8/pp6/8/4NR2/3b1P1k/r7/6K1/8 w - - 1 42"]
+[SetUp "1"]
+
+42. Ng6+ Kg4 43. Rg5# *
+
+[Event "Vukovic Mate — Lichess puzzle HSFPs — White to move"]
+[Site "https://lichess.org/game/N2u0ROaM/black#86"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 2013 · pop 94"]
+[Result "*"]
+[FEN "3k4/R7/3NPK1p/5p2/5P2/8/4r2P/2qn4 w - - 0 44"]
+[SetUp "1"]
+
+44. Rd7# *
+
+[Event "Vukovic Mate — Lichess puzzle x5pOf — White to move"]
+[Site "https://lichess.org/game/IFQ2QzLv/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1969 · pop 94"]
+[Result "*"]
+[FEN "4Nrk1/p2pQ2p/b5p1/2pp4/2qb1B2/6P1/P6P/5R1K w - - 0 30"]
+[SetUp "1"]
+
+30. Qxf8+ Kxf8 31. Bd6+ Kg8 32. Rf8# *
+
+[Event "Vukovic Mate — Lichess puzzle QpYv9 — Black to move"]
+[Site "https://lichess.org/game/UToRhSJj#127"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 3"]
+[Black "rated 1951 · pop 94"]
+[Result "*"]
+[FEN "6Q1/8/8/4n3/3p4/4k3/7r/5K2 b - - 0 64"]
+[SetUp "1"]
+
+64... Rf2+ 65. Ke1 Nd3+ 66. Kd1 Rd2# *
+
+[Event "Vukovic Mate — Lichess puzzle ylCo7 — Black to move"]
+[Site "https://lichess.org/game/8FjcuJIk#57"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1923 · pop 94"]
+[Result "*"]
+[FEN "7k/2pP1p1p/2r2p2/8/1p2P3/qn1K2Q1/b3B2P/3R2NR b - - 2 29"]
+[SetUp "1"]
+
+29... Rc3# *
+
+[Event "Vukovic Mate — Lichess puzzle D2n0W — White to move"]
+[Site "https://lichess.org/game/pJzhu9AI/black#92"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1870 · pop 94"]
+[Result "*"]
+[FEN "5k2/1R6/4pNP1/5n1p/1p6/8/1r6/7K w - - 1 47"]
+[SetUp "1"]
+
+47. Rf7# *
+
+[Event "Vukovic Mate — Lichess puzzle Q0Qxo — Black to move"]
+[Site "https://lichess.org/game/E07cb0h9#81"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1868 · pop 94"]
+[Result "*"]
+[FEN "3R3Q/1k6/6p1/p4p2/8/1P1pn3/2P3r1/4K3 b - - 0 41"]
+[SetUp "1"]
+
+41... Re2# *
+
+[Event "Vukovic Mate — Lichess puzzle FpRhT — White to move"]
+[Site "https://lichess.org/game/y9OEhyyJ/black#108"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1831 · pop 94"]
+[Result "*"]
+[FEN "8/8/1p2r3/p1p1P3/P4K1k/1PP1N1R1/4b3/3q4 w - - 2 55"]
+[SetUp "1"]
+
+55. Nf5+ Kh5 56. Rg5# *
+
+[Event "Vukovic Mate — Lichess puzzle zZ2Ls — Black to move"]
+[Site "https://lichess.org/game/Er7TMYAl#85"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1827 · pop 94"]
+[Result "*"]
+[FEN "1R6/1P4pk/8/8/6N1/5Pnp/1r6/6K1 b - - 0 43"]
+[SetUp "1"]
+
+43... Rg2# *
+
+[Event "Vukovic Mate — Lichess puzzle UVfiH — Black to move"]
+[Site "https://lichess.org/game/bh5i0N6L#95"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1764 · pop 94"]
+[Result "*"]
+[FEN "8/6k1/1pB1Q2p/5R2/2P4P/pP1np3/Pr6/3K4 b - - 0 48"]
+[SetUp "1"]
+
+48... Rd2# *
+
+[Event "Vukovic Mate — Lichess puzzle fjFQs — Black to move"]
+[Site "https://lichess.org/game/lMTOYPH5#93"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1657 · pop 94"]
+[Result "*"]
+[FEN "7R/5k2/P1N5/3p1PP1/8/6np/r7/6K1 b - - 5 47"]
+[SetUp "1"]
+
+47... Rg2# *
+
+[Event "Vukovic Mate — Lichess puzzle z0fYH — White to move"]
+[Site "https://lichess.org/game/rZFtSLtS/black#100"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1611 · pop 94"]
+[Result "*"]
+[FEN "2r5/5p1k/4P1n1/p2p2PN/Pp6/1Pr1p3/5PK1/7R w - - 0 51"]
+[SetUp "1"]
+
+51. Nf6+ Kg7 52. Rh7+ Kf8 53. Rxf7# *
+
+[Event "Vukovic Mate — Lichess puzzle leWtC — Black to move"]
+[Site "https://lichess.org/game/e24O0iBf#63"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1580 · pop 94"]
+[Result "*"]
+[FEN "6k1/8/5p1p/1pr5/pn1K4/4PN1P/5PP1/R7 b - - 2 32"]
+[SetUp "1"]
+
+32... Rc4# *
+
+[Event "Vukovic Mate — Lichess puzzle ibsVa — Black to move"]
+[Site "https://lichess.org/game/IyzZWFsW#113"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1551 · pop 94"]
+[Result "*"]
+[FEN "6Q1/8/8/8/4p3/4nk2/7r/4K3 b - - 0 57"]
+[SetUp "1"]
+
+57... Re2# *
+
+[Event "Vukovic Mate — Lichess puzzle DMrdh — White to move"]
+[Site "https://lichess.org/game/fmB1Fcsg/black#84"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1549 · pop 94"]
+[Result "*"]
+[FEN "2r1n2k/5R1p/6pN/p5N1/8/1p4P1/n4P1P/6K1 w - - 2 43"]
+[SetUp "1"]
+
+43. Rxh7# *
+
+[Event "Vukovic Mate — Lichess puzzle 5Bjrv — White to move"]
+[Site "https://lichess.org/game/oRc7X0aA/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1519 · pop 94"]
+[Result "*"]
+[FEN "r5k1/1R3R1p/3p4/3PbN2/6P1/8/3r4/6K1 w - - 1 34"]
+[SetUp "1"]
+
+34. Nh6+ Kh8 35. Rxh7# *
+
+[Event "Vukovic Mate — Lichess puzzle FalHM — White to move"]
+[Site "https://lichess.org/game/yaX422Dm/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1455 · pop 94"]
+[Result "*"]
+[FEN "1r3rk1/1bq1pN2/p3P2p/P1p4p/5P2/2B2R1P/2P3P1/R5K1 w - - 0 28"]
+[SetUp "1"]
+
+28. Rg3+ Kh7 29. Rg7# *
+
+[Event "Vukovic Mate — Lichess puzzle nXIbL — Black to move"]
+[Site "https://lichess.org/game/JnDDAvwQ#39"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1440 · pop 94"]
+[Result "*"]
+[FEN "2kNr3/ppp5/7p/5p2/3n1K2/6P1/PP3P1P/3R3R b - - 0 20"]
+[SetUp "1"]
+
+20... Re4# *
+
+[Event "Vukovic Mate — Lichess puzzle XHByM — Black to move"]
+[Site "https://lichess.org/game/GUwCzFoG#67"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1425 · pop 94"]
+[Result "*"]
+[FEN "1R6/p3P1pk/2p4p/8/8/P2nb1P1/1P3r1P/1R1K4 b - - 0 34"]
+[SetUp "1"]
+
+34... Rd2# *
+
+[Event "Vukovic Mate — Lichess puzzle exOql — Black to move"]
+[Site "https://lichess.org/game/GcjQtIdC#89"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1408 · pop 94"]
+[Result "*"]
+[FEN "R3Q3/6pp/8/8/1B3P2/P4kn1/4r3/6K1 b - - 0 45"]
+[SetUp "1"]
+
+45... Rg2# *
+
+[Event "Vukovic Mate — Lichess puzzle ys4KL — White to move"]
+[Site "https://lichess.org/game/SeqfSb6Y/black#78"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1407 · pop 94"]
+[Result "*"]
+[FEN "7k/1R6/6BN/p1b3p1/6P1/5P2/4K1P1/2rr4 w - - 11 40"]
+[SetUp "1"]
+
+40. Rh7# *
+
+[Event "Vukovic Mate — Lichess puzzle W3u42 — Black to move"]
+[Site "https://lichess.org/game/BUeMJU9S#91"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1405 · pop 94"]
+[Result "*"]
+[FEN "8/p4k2/1p5p/5n1K/P1pP1N2/2P2P2/6r1/4R2R b - - 0 46"]
+[SetUp "1"]
+
+46... Rg5# *
+
+[Event "Vukovic Mate — Lichess puzzle aOm7k — White to move"]
+[Site "https://lichess.org/game/7Z3CyFPT/black#80"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1368 · pop 94"]
+[Result "*"]
+[FEN "8/3p1N1k/p3p3/1p1bB1R1/8/8/2r3P1/7K w - - 2 41"]
+[SetUp "1"]
+
+41. Rg7# *
+
+[Event "Vukovic Mate — Lichess puzzle CYZM1 — Black to move"]
+[Site "https://lichess.org/game/LL2GhN47#89"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1341 · pop 94"]
+[Result "*"]
+[FEN "3Q1n2/4R1b1/6pk/1Bp5/P4Pn1/6rp/8/3R3K b - - 0 45"]
+[SetUp "1"]
+
+45... Nf2+ 46. Kh2 Rg2# *
+
+[Event "Vukovic Mate — Lichess puzzle PEjh8 — White to move"]
+[Site "https://lichess.org/game/abJ4nGOZ/black#104"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1292 · pop 94"]
+[Result "*"]
+[FEN "3R4/pp6/2k1N3/3pP3/P2P2r1/3K4/1b6/8 w - - 3 53"]
+[SetUp "1"]
+
+53. Rd6# *
+
+[Event "Vukovic Mate — Lichess puzzle EHbCA — Black to move"]
+[Site "https://lichess.org/game/EtYk4eE6#97"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1237 · pop 94"]
+[Result "*"]
+[FEN "8/8/8/1R2Pn1K/5k2/5P1P/6r1/8 b - - 2 49"]
+[SetUp "1"]
+
+49... Rg5# *
+
+[Event "Vukovic Mate — Lichess puzzle BYRbC — White to move"]
+[Site "https://lichess.org/game/3zyZi1nZ/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1157 · pop 94"]
+[Result "*"]
+[FEN "3rr1k1/2R3p1/p2np1Np/5p2/4nP2/7P/PB4P1/5R1K w - - 4 37"]
+[SetUp "1"]
+
+37. Rxg7# *
+
+[Event "Vukovic Mate — Lichess puzzle QIGWu — Black to move"]
+[Site "https://lichess.org/game/lDLKnxCE#67"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1152 · pop 94"]
+[Result "*"]
+[FEN "8/1p3p1k/6rp/pB1p4/3P1Q2/P2P3p/1P3n1K/4R3 b - - 0 34"]
+[SetUp "1"]
+
+34... Rg2# *
+
+[Event "Vukovic Mate — Lichess puzzle JJpvk — Black to move"]
+[Site "https://lichess.org/game/5F8EbQoc#115"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1144 · pop 94"]
+[Result "*"]
+[FEN "7R/5k2/8/3p4/6rp/P1B2n1K/1P6/8 b - - 5 58"]
+[SetUp "1"]
+
+58... Rg3# *
+
+[Event "Vukovic Mate — Lichess puzzle cJ6vS — White to move"]
+[Site "https://lichess.org/game/wwDfp5P9/black#86"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1140 · pop 94"]
+[Result "*"]
+[FEN "5N2/4R3/p3Pk2/1p6/5Ppr/2r5/3n4/4R1K1 w - - 3 44"]
+[SetUp "1"]
+
+44. Rf7# *
+
+[Event "Vukovic Mate — Lichess puzzle uFNWK — Black to move"]
+[Site "https://lichess.org/game/m0FA8p5W#77"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1096 · pop 94"]
+[Result "*"]
+[FEN "2B5/p7/4ppp1/2K1n1k1/1P6/P1R1P1P1/3r4/8 b - - 9 39"]
+[SetUp "1"]
+
+39... Rd5# *
+
+[Event "Vukovic Mate — Lichess puzzle zYLfE — Black to move"]
+[Site "https://lichess.org/game/oHCHszGF#93"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 927 · pop 94"]
+[Result "*"]
+[FEN "8/8/7p/p1P1p3/P3B2p/1nk2P1P/3r4/1K2R3 b - - 0 47"]
+[SetUp "1"]
+
+47... Rb2# *
+
+[Event "Vukovic Mate — Lichess puzzle TYVxK — White to move"]
+[Site "https://lichess.org/game/M4MNz041/black#84"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 840 · pop 94"]
+[Result "*"]
+[FEN "5N1k/7P/5pR1/pp6/2n5/1KP4P/5r2/8 w - - 2 43"]
+[SetUp "1"]
+
+43. Rg8# *
+
+[Event "Vukovic Mate — Lichess puzzle VvpfT — White to move"]
+[Site "https://lichess.org/game/5TqO5Aym/black#56"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1987 · pop 93"]
+[Result "*"]
+[FEN "8/1p3pb1/2n1p2p/1r1rPkpP/1PR1R3/5NB1/5PPK/8 w - - 1 29"]
+[SetUp "1"]
+
+29. Rf4+ gxf4 30. Rxf4# *
+
+[Event "Vukovic Mate — Lichess puzzle NrM2D — White to move"]
+[Site "https://lichess.org/game/YYeuwySx/black#88"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1980 · pop 93"]
+[Result "*"]
+[FEN "5r2/R2RNk2/6p1/1r2p2n/4P1K1/2P5/1P5p/8 w - - 2 45"]
+[SetUp "1"]
+
+45. Nf5+ Kg8 46. Nh6+ Kh8 47. Rh7# *
+
+[Event "Vukovic Mate — Lichess puzzle Qb3ah — Black to move"]
+[Site "https://lichess.org/game/moppUHEx#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1915 · pop 93"]
+[Result "*"]
+[FEN "5k2/1R6/4P3/4N3/4nn2/7P/r5P1/7K b - - 3 37"]
+[SetUp "1"]
+
+37... Ng3+ 38. Kg1 Rxg2# *
+
+[Event "Vukovic Mate — Lichess puzzle 4E0Bu — Black to move"]
+[Site "https://lichess.org/game/kCVqX53s#99"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1825 · pop 93"]
+[Result "*"]
+[FEN "5k2/8/8/7P/2N3R1/1pn2P2/7r/2K5 b - - 1 50"]
+[SetUp "1"]
+
+50... Rc2# *
+
+[Event "Vukovic Mate — Lichess puzzle ldbKw — White to move"]
+[Site "https://lichess.org/game/wCUYNaSb/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1782 · pop 93"]
+[Result "*"]
+[FEN "2k5/3R4/2P5/1p1N2p1/7p/P5bK/1Pr5/8 w - - 7 37"]
+[SetUp "1"]
+
+37. Nb6+ Kb8 38. Rb7# *
+
+[Event "Vukovic Mate — Lichess puzzle DkHdL — White to move"]
+[Site "https://lichess.org/game/YMbKFE2T/black#112"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1771 · pop 93"]
+[Result "*"]
+[FEN "3k4/2R5/3NP1p1/3p4/3P2p1/b6r/4K3/2q5 w - - 2 57"]
+[SetUp "1"]
+
+57. Rd7# *
+
+[Event "Vukovic Mate — Lichess puzzle FWZuT — Black to move"]
+[Site "https://lichess.org/game/Dmud3kZR#97"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1765 · pop 93"]
+[Result "*"]
+[FEN "8/8/p7/P5Rp/5B2/3knP2/7r/4K3 b - - 0 49"]
+[SetUp "1"]
+
+49... Re2# *
+
+[Event "Vukovic Mate — Lichess puzzle Qfa8Q — White to move"]
+[Site "https://lichess.org/game/GPD6CVzH/black#84"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1709 · pop 93"]
+[Result "*"]
+[FEN "6k1/p4R2/3p1PN1/1p4P1/8/1KP5/PP6/2r4q w - - 1 43"]
+[SetUp "1"]
+
+43. Rg7# *
+
+[Event "Vukovic Mate — Lichess puzzle cmQXT — Black to move"]
+[Site "https://lichess.org/game/3SApoPQc#113"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1697 · pop 93"]
+[Result "*"]
+[FEN "5R2/8/8/3P4/6B1/5nk1/3r4/5K2 b - - 0 57"]
+[SetUp "1"]
+
+57... Rf2# *
+
+[Event "Vukovic Mate — Lichess puzzle T9cV4 — Black to move"]
+[Site "https://lichess.org/game/id5zSElC#77"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1695 · pop 93"]
+[Result "*"]
+[FEN "7k/1R6/4N3/3P4/2P5/1pn3PP/r7/2K5 b - - 1 39"]
+[SetUp "1"]
+
+39... Rc2# *
+
+[Event "Vukovic Mate — Lichess puzzle aK2fu — Black to move"]
+[Site "https://lichess.org/game/zoyzyCws#93"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1687 · pop 93"]
+[Result "*"]
+[FEN "8/7R/kp6/p2N1NP1/5P2/3nP3/PP4r1/3K1n2 b - - 2 47"]
+[SetUp "1"]
+
+47... Rd2# *
+
+[Event "Vukovic Mate — Lichess puzzle Fa5Ah — White to move"]
+[Site "https://lichess.org/game/kLZb9dZ2/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1680 · pop 93"]
+[Result "*"]
+[FEN "2k2br1/1R1n1p2/p1N1p2p/4B1p1/8/8/1P3P1P/1K6 w - - 3 30"]
+[SetUp "1"]
+
+30. Rc7# *

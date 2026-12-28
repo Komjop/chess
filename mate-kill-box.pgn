@@ -1,0 +1,1319 @@
+[Event "Kill Box Mate — Lichess puzzle mpMwf — White to move"]
+[Site "https://lichess.org/game/vpCCYPZ7/black#48"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1159 · pop 100"]
+[Result "*"]
+[FEN "r7/4Rp1p/1q1pNkp1/3n4/1p6/7P/1PPQ1PP1/6K1 w - - 2 25"]
+[SetUp "1"]
+
+25. Qg5# *
+
+[Event "Kill Box Mate — Lichess puzzle RNgNf — White to move"]
+[Site "https://lichess.org/game/aLQ7fsrV/black#94"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1109 · pop 100"]
+[Result "*"]
+[FEN "7r/1p2R3/p1pP1kp1/2q2p2/7P/5KQ1/8/8 w - - 2 48"]
+[SetUp "1"]
+
+48. Qg5# *
+
+[Event "Kill Box Mate — Lichess puzzle eYd0j — White to move"]
+[Site "https://lichess.org/game/Q0gFAm5V/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1107 · pop 100"]
+[Result "*"]
+[FEN "r4r1k/7n/2pp2pQ/8/1p2P3/1pqP1R2/6PP/5R1K w - - 2 28"]
+[SetUp "1"]
+
+28. Rxf8+ Rxf8 29. Rxf8# *
+
+[Event "Kill Box Mate — Lichess puzzle LqkwF — Black to move"]
+[Site "https://lichess.org/game/XvrwueaR#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1076 · pop 100"]
+[Result "*"]
+[FEN "6rk/2pQ3n/3p4/3Pp3/4Pp2/1P1Pq3/PB2N2R/4K3 b - - 3 37"]
+[SetUp "1"]
+
+37... Rg1# *
+
+[Event "Kill Box Mate — Lichess puzzle 0h6dR — Black to move"]
+[Site "https://lichess.org/game/KP3imL4k#87"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1060 · pop 100"]
+[Result "*"]
+[FEN "6Q1/1p2k1P1/p7/P2p1r2/3BpP2/1P2P3/6RK/5q2 b - - 4 44"]
+[SetUp "1"]
+
+44... Rh5+ 45. Kg3 Qf3# *
+
+[Event "Kill Box Mate — Lichess puzzle 3vIYO — Black to move"]
+[Site "https://lichess.org/game/YTKT6NnP#55"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1053 · pop 100"]
+[Result "*"]
+[FEN "2r5/pp2B1kp/4b1N1/5pQ1/3p1P2/1P1Bq3/P3N3/4K3 b - - 2 28"]
+[SetUp "1"]
+
+28... Rc1# *
+
+[Event "Kill Box Mate — Lichess puzzle uIOfD — White to move"]
+[Site "https://lichess.org/game/utnpZQt1/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 983 · pop 100"]
+[Result "*"]
+[FEN "4R3/1p1r1kp1/7p/p1p2P2/P1qb4/5Q1P/6P1/7K w - - 2 38"]
+[SetUp "1"]
+
+38. Qh5+ g6 39. Qxg6# *
+
+[Event "Kill Box Mate — Lichess puzzle SxoSh — White to move"]
+[Site "https://lichess.org/game/LLLp7tSk/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 936 · pop 100"]
+[Result "*"]
+[FEN "6k1/6r1/6Q1/1p1q4/p1p5/8/6PP/4R2K w - - 2 36"]
+[SetUp "1"]
+
+36. Re8# *
+
+[Event "Kill Box Mate — Lichess puzzle etMYk — Black to move"]
+[Site "https://lichess.org/game/P0Er7rmw#57"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 926 · pop 100"]
+[Result "*"]
+[FEN "2N4k/p4ppp/8/1Q6/2n1p1q1/2P1P1B1/P4PK1/2R2R1r b - - 0 29"]
+[SetUp "1"]
+
+29... Qf3# *
+
+[Event "Kill Box Mate — Lichess puzzle rpK7o — White to move"]
+[Site "https://lichess.org/game/Dcbdwasd/black#80"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 915 · pop 100"]
+[Result "*"]
+[FEN "R7/1p1q1p1k/p1p1nQpp/P7/1b6/8/5PPK/8 w - - 0 41"]
+[SetUp "1"]
+
+41. Rh8# *
+
+[Event "Kill Box Mate — Lichess puzzle KmcJd — White to move"]
+[Site "https://lichess.org/game/T35y4ivI/black#76"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 900 · pop 100"]
+[Result "*"]
+[FEN "6r1/ppp2R2/6k1/3P2b1/1q1P2P1/4P3/P3K2Q/8 w - - 2 39"]
+[SetUp "1"]
+
+39. Qh5# *
+
+[Event "Kill Box Mate — Lichess puzzle NwE6J — Black to move"]
+[Site "https://lichess.org/game/Xw9vfa6x#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 891 · pop 100"]
+[Result "*"]
+[FEN "8/5pkp/6p1/1Bp5/1p6/3Q1qPP/1P1R3K/r7 b - - 5 37"]
+[SetUp "1"]
+
+37... Rh1# *
+
+[Event "Kill Box Mate — Lichess puzzle UGUzf — White to move"]
+[Site "https://lichess.org/game/60DK9lu7/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 856 · pop 100"]
+[Result "*"]
+[FEN "6k1/pp4q1/6Q1/3p1p2/2rP4/P7/1P3P2/4R1K1 w - - 1 36"]
+[SetUp "1"]
+
+36. Re8# *
+
+[Event "Kill Box Mate — Lichess puzzle QIBrZ — White to move"]
+[Site "https://lichess.org/game/vlIozWqd/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 848 · pop 100"]
+[Result "*"]
+[FEN "5k2/6p1/2p2pQ1/p2q2P1/P7/1r5P/K1P5/4R3 w - - 0 34"]
+[SetUp "1"]
+
+34. Re8# *
+
+[Event "Kill Box Mate — Lichess puzzle reZuQ — Black to move"]
+[Site "https://lichess.org/game/XWnrBRoA#81"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 841 · pop 100"]
+[Result "*"]
+[FEN "7r/p7/1k1p1p2/2pQ4/P1P1R3/1P3qP1/5P2/4R1K1 b - - 0 41"]
+[SetUp "1"]
+
+41... Rh1# *
+
+[Event "Kill Box Mate — Lichess puzzle sqHXr — White to move"]
+[Site "https://lichess.org/game/0baWCOIo/black#50"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 840 · pop 100"]
+[Result "*"]
+[FEN "4k1r1/1pp2p2/pq2pQ2/8/1P2b2r/P7/2P2PPP/3R1RK1 w - - 0 26"]
+[SetUp "1"]
+
+26. Rd8# *
+
+[Event "Kill Box Mate — Lichess puzzle 0Wyva — White to move"]
+[Site "https://lichess.org/game/2CPMsCaD/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 772 · pop 100"]
+[Result "*"]
+[FEN "r1b2k2/2pn2q1/p5Q1/1p1n1P2/3P4/8/PPP3PP/4R1K1 w - - 0 30"]
+[SetUp "1"]
+
+30. Re8# *
+
+[Event "Kill Box Mate — Lichess puzzle qWWws — Black to move"]
+[Site "https://lichess.org/game/tMToHq40#75"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 754 · pop 100"]
+[Result "*"]
+[FEN "8/4r1pk/p5R1/1p6/8/2PQ2Pq/PP5P/7K b - - 2 38"]
+[SetUp "1"]
+
+38... Re1+ 39. Qf1 Rxf1# *
+
+[Event "Kill Box Mate — Lichess puzzle wIwJY — White to move"]
+[Site "https://lichess.org/game/hzNdnJZM/black#56"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 697 · pop 100"]
+[Result "*"]
+[FEN "r5k1/p4r1p/6pQ/3p2b1/1pq5/2P1R3/PP3PPP/4R1K1 w - - 0 29"]
+[SetUp "1"]
+
+29. Re8+ Rxe8 30. Rxe8+ Rf8 31. Rxf8# *
+
+[Event "Kill Box Mate — Lichess puzzle L0gNt — White to move"]
+[Site "https://lichess.org/game/Pjqv0gau/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 500 · pop 100"]
+[Result "*"]
+[FEN "3qk1r1/2r2p1p/5Q2/4P3/1p6/8/P5PP/3R3K w - - 0 37"]
+[SetUp "1"]
+
+37. Rxd8# *
+
+[Event "Kill Box Mate — Lichess puzzle Io9ch — White to move"]
+[Site "https://lichess.org/game/V2pUVXL0/black#90"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1044 · pop 99"]
+[Result "*"]
+[FEN "4k3/5pKp/p3pQp1/1pr1q3/6P1/1P1R1P2/P7/8 w - - 11 46"]
+[SetUp "1"]
+
+46. Rd8# *
+
+[Event "Kill Box Mate — Lichess puzzle ZVTGA — White to move"]
+[Site "https://lichess.org/game/tjJDBBJr/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 948 · pop 99"]
+[Result "*"]
+[FEN "4R3/pp3kp1/2p4p/1q5P/6p1/5bP1/PPQ5/6K1 w - - 12 34"]
+[SetUp "1"]
+
+34. Qg6# *
+
+[Event "Kill Box Mate — Lichess puzzle 75iRS — White to move"]
+[Site "https://lichess.org/game/Bm9R6IQW/black#76"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 792 · pop 99"]
+[Result "*"]
+[FEN "5r2/1R4pB/2pk1p1p/3p1Q2/3P1P2/4P3/q4r1P/7K w - - 2 39"]
+[SetUp "1"]
+
+39. Rd7# *
+
+[Event "Kill Box Mate — Lichess puzzle StgVZ — White to move"]
+[Site "https://lichess.org/game/e0Y5YjCC/black#92"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1234 · pop 98"]
+[Result "*"]
+[FEN "8/4rq1p/3R4/4QbkP/1P2p1p1/4P1P1/2P2PK1/8 w - - 0 47"]
+[SetUp "1"]
+
+47. Qf4+ Kxh5 48. Rh6# *
+
+[Event "Kill Box Mate — Lichess puzzle OKTZ5 — Black to move"]
+[Site "https://lichess.org/game/NTFNZlRX#43"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1115 · pop 98"]
+[Result "*"]
+[FEN "2kB4/ppq2p2/2p1n3/5B2/3P4/2P2K2/PP5r/R2Q1Rb1 b - - 6 22"]
+[SetUp "1"]
+
+22... Qf4# *
+
+[Event "Kill Box Mate — Lichess puzzle 1WyCl — White to move"]
+[Site "https://lichess.org/game/DXZ9dV57/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1014 · pop 98"]
+[Result "*"]
+[FEN "R7/7k/4pQb1/3pPn2/2pP4/2P5/3K1P2/1q3r2 w - - 4 37"]
+[SetUp "1"]
+
+37. Rh8# *
+
+[Event "Kill Box Mate — Lichess puzzle quTqV — White to move"]
+[Site "https://lichess.org/game/GJno9zGP/black#50"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 996 · pop 98"]
+[Result "*"]
+[FEN "r4r1R/1p3pk1/1q2p3/p1b3P1/P1n5/2P2Q2/1P1B1P2/2KR4 w - - 0 26"]
+[SetUp "1"]
+
+26. Qf6# *
+
+[Event "Kill Box Mate — Lichess puzzle OTSAS — White to move"]
+[Site "https://lichess.org/game/maoDhGM5/black#100"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 715 · pop 98"]
+[Result "*"]
+[FEN "2r2bk1/5p2/4pQp1/p5P1/8/2r5/5PK1/7R w - - 13 51"]
+[SetUp "1"]
+
+51. Rh8# *
+
+[Event "Kill Box Mate — Lichess puzzle NR5Of — Black to move"]
+[Site "https://lichess.org/game/R61I964O#79"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1966 · pop 97"]
+[Result "*"]
+[FEN "6k1/1p4p1/6p1/2P3Q1/7P/r5N1/RK2R3/3q4 b - - 3 40"]
+[SetUp "1"]
+
+40... Rb3# *
+
+[Event "Kill Box Mate — Lichess puzzle m6vU2 — White to move"]
+[Site "https://lichess.org/game/Evp9wqJf/black#78"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1764 · pop 97"]
+[Result "*"]
+[FEN "6k1/4rp2/5RpQ/pp1pq2p/2p1n2P/5RP1/6K1/8 w - - 2 40"]
+[SetUp "1"]
+
+40. Rxg6+ fxg6 41. Rf8# *
+
+[Event "Kill Box Mate — Lichess puzzle 8AG1L — Black to move"]
+[Site "https://lichess.org/game/PnqT6fIO#63"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1542 · pop 97"]
+[Result "*"]
+[FEN "3B3k/pp4bp/4Q1p1/4p2q/4P3/P6r/1P3PK1/2R2R2 b - - 1 32"]
+[SetUp "1"]
+
+32... Qf3+ 33. Kg1 Rh1# *
+
+[Event "Kill Box Mate — Lichess puzzle MO3FF — White to move"]
+[Site "https://lichess.org/game/jz3GKwKC/black#46"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1534 · pop 97"]
+[Result "*"]
+[FEN "r2q4/pb5R/1p2p1k1/2n5/3p4/6b1/PPP1QPP1/2K5 w - - 0 24"]
+[SetUp "1"]
+
+24. Qh5+ Kf6 25. Rf7# *
+
+[Event "Kill Box Mate — Lichess puzzle s9beO — Black to move"]
+[Site "https://lichess.org/game/98UiE8MJ#67"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1474 · pop 97"]
+[Result "*"]
+[FEN "6k1/3n4/pp1p2Pq/2pP4/P1P2QR1/1PN5/4N1K1/7r b - - 0 34"]
+[SetUp "1"]
+
+34... Qh3+ 35. Kf2 Rf1# *
+
+[Event "Kill Box Mate — Lichess puzzle daFYE — Black to move"]
+[Site "https://lichess.org/game/t3jwQwgC#87"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1454 · pop 97"]
+[Result "*"]
+[FEN "8/8/8/2Q5/k2B4/2Pq3P/5KP1/7r b - - 6 44"]
+[SetUp "1"]
+
+44... Rf1# *
+
+[Event "Kill Box Mate — Lichess puzzle X4URw — White to move"]
+[Site "https://lichess.org/game/1SbchAvc/black#64"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1416 · pop 97"]
+[Result "*"]
+[FEN "3r4/p4Rb1/1p5k/2p1p3/6P1/3q3P/PP3Q1K/8 w - - 0 33"]
+[SetUp "1"]
+
+33. Qh4+ Kg6 34. Qh5# *
+
+[Event "Kill Box Mate — Lichess puzzle 3NVu2 — White to move"]
+[Site "https://lichess.org/game/dUbNxlbq/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1414 · pop 97"]
+[Result "*"]
+[FEN "4rn2/pRR5/3kbQ1K/3p1p2/5P2/3q3P/P5P1/2r5 w - - 4 36"]
+[SetUp "1"]
+
+36. Qe5# *
+
+[Event "Kill Box Mate — Lichess puzzle hv5nu — Black to move"]
+[Site "https://lichess.org/game/GPp1YujP#91"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1366 · pop 97"]
+[Result "*"]
+[FEN "4q1k1/7p/3p4/2pP1p2/2P2P1P/P1Q1BKP1/1PB1r3/8 b - - 6 46"]
+[SetUp "1"]
+
+46... Qh5+ 47. g4 Qxg4# *
+
+[Event "Kill Box Mate — Lichess puzzle EHEfY — Black to move"]
+[Site "https://lichess.org/game/uJ1kqq7e#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1359 · pop 97"]
+[Result "*"]
+[FEN "5r1k/pp4p1/2p3Q1/8/2PP4/8/PP6/4q1RK b - - 3 30"]
+[SetUp "1"]
+
+30... Qh4+ 31. Kg2 Rf2# *
+
+[Event "Kill Box Mate — Lichess puzzle Q3YdX — White to move"]
+[Site "https://lichess.org/game/rQKzl29j/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1344 · pop 97"]
+[Result "*"]
+[FEN "5Q2/p4p1p/1nq3p1/1p6/6kP/1PP3P1/P4R1K/4r3 w - - 0 37"]
+[SetUp "1"]
+
+37. Rf4+ Kh5 38. g4+ Kxh4 39. Qh6# *
+
+[Event "Kill Box Mate — Lichess puzzle WeSDi — Black to move"]
+[Site "https://lichess.org/game/vqY9I0rW#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1305 · pop 97"]
+[Result "*"]
+[FEN "8/R2Q1Rpk/1p4qp/2p5/8/2P3P1/P3r3/6K1 b - - 0 33"]
+[SetUp "1"]
+
+33... Qxg3+ 34. Kf1 Re1# *
+
+[Event "Kill Box Mate — Lichess puzzle LryOB — White to move"]
+[Site "https://lichess.org/game/uoCTV8d6/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1162 · pop 97"]
+[Result "*"]
+[FEN "5Q2/7p/6p1/pp6/2r2RPk/P7/q1P5/6K1 w - - 0 34"]
+[SetUp "1"]
+
+34. Qh6+ Kg3 35. Qh2# *
+
+[Event "Kill Box Mate — Lichess puzzle hhvKt — White to move"]
+[Site "https://lichess.org/game/iStOSCno/black#68"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1161 · pop 97"]
+[Result "*"]
+[FEN "6k1/p1r4p/4p2Q/6P1/2r1qp2/bN6/P7/K2R3R w - - 2 35"]
+[SetUp "1"]
+
+35. Rd8+ Bf8 36. Rxf8# *
+
+[Event "Kill Box Mate — Lichess puzzle 9qABW — White to move"]
+[Site "https://lichess.org/game/tZ0IV6D8/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1097 · pop 97"]
+[Result "*"]
+[FEN "1r1k4/3n4/p2Q4/4p1q1/8/8/PpP3PP/5RK1 w - - 1 30"]
+[SetUp "1"]
+
+30. Rf8# *
+
+[Event "Kill Box Mate — Lichess puzzle dSjT1 — Black to move"]
+[Site "https://lichess.org/game/Fcd25NzT#49"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1083 · pop 97"]
+[Result "*"]
+[FEN "4nk2/1bq2p2/3p2p1/1p1P4/r7/2P1N1Q1/5PP1/2KRR3 b - - 0 25"]
+[SetUp "1"]
+
+25... Qxc3+ 26. Nc2 Ra1# *
+
+[Event "Kill Box Mate — Lichess puzzle qs4t6 — Black to move"]
+[Site "https://lichess.org/game/Ei6gEl7Q#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1055 · pop 97"]
+[Result "*"]
+[FEN "6k1/1pp2pp1/1n1p4/3Pr3/p1PRP3/P4qNK/1P2Q2P/1B6 b - - 3 37"]
+[SetUp "1"]
+
+37... Rh5# *
+
+[Event "Kill Box Mate — Lichess puzzle l7qIQ — Black to move"]
+[Site "https://lichess.org/game/LRigXYNK#81"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1049 · pop 97"]
+[Result "*"]
+[FEN "8/p3kB2/1p2Pq2/2pQ4/P1P1p2P/6P1/5PK1/2r5 b - - 1 41"]
+[SetUp "1"]
+
+41... Qf3+ 42. Kh3 Rh1# *
+
+[Event "Kill Box Mate — Lichess puzzle by76l — White to move"]
+[Site "https://lichess.org/game/0sJIT6SB/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1046 · pop 97"]
+[Result "*"]
+[FEN "4r3/5pk1/b7/p2p2P1/2qP4/2P2Q2/4rP2/3K3R w - - 0 36"]
+[SetUp "1"]
+
+36. Qf6+ Kg8 37. Rh8# *
+
+[Event "Kill Box Mate — Lichess puzzle AeMBX — White to move"]
+[Site "https://lichess.org/game/dM9QAYae/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 970 · pop 97"]
+[Result "*"]
+[FEN "3r2k1/7q/3rp2Q/p3p3/1pp1P1nP/8/PPP2RP1/5R1K w - - 0 28"]
+[SetUp "1"]
+
+28. Rf8+ Rxf8 29. Rxf8# *
+
+[Event "Kill Box Mate — Lichess puzzle prcEZ — White to move"]
+[Site "https://lichess.org/game/AadtpwAK/black#82"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 969 · pop 97"]
+[Result "*"]
+[FEN "4R3/pr1q2kp/1n2Q1p1/6P1/5P2/5K1P/8/8 w - - 1 42"]
+[SetUp "1"]
+
+42. Rg8# *
+
+[Event "Kill Box Mate — Lichess puzzle xXdFD — Black to move"]
+[Site "https://lichess.org/game/C1UXpuz7#81"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 906 · pop 97"]
+[Result "*"]
+[FEN "6k1/5p2/4NQp1/p6p/Pp2PP2/2r3q1/4R1P1/5K2 b - - 2 41"]
+[SetUp "1"]
+
+41... Rc1+ 42. Re1 Rxe1# *
+
+[Event "Kill Box Mate — Lichess puzzle OFfjd — White to move"]
+[Site "https://lichess.org/game/cD0ZT43J/black#60"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 891 · pop 97"]
+[Result "*"]
+[FEN "3r1r1k/pp5n/2b4Q/8/4q3/1B1p4/PP3RPP/5RK1 w - - 1 31"]
+[SetUp "1"]
+
+31. Rxf8+ Rxf8 32. Rxf8# *
+
+[Event "Kill Box Mate — Lichess puzzle YTxjm — White to move"]
+[Site "https://lichess.org/game/EnaRCvHl/black#68"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 847 · pop 97"]
+[Result "*"]
+[FEN "2k1rqr1/3b4/2pQ4/7p/PR1P2nN/2P3P1/6B1/5N1K w - - 2 35"]
+[SetUp "1"]
+
+35. Rb8# *
+
+[Event "Kill Box Mate — Lichess puzzle LLRzs — White to move"]
+[Site "https://lichess.org/game/2ZaKsrhM/black#92"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 786 · pop 97"]
+[Result "*"]
+[FEN "3q4/1R6/5b1k/4nQp1/3p2P1/5P2/5PK1/8 w - - 2 47"]
+[SetUp "1"]
+
+47. Rh7# *
+
+[Event "Kill Box Mate — Lichess puzzle Fr2vL — White to move"]
+[Site "https://lichess.org/game/0sSJlY7b/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 784 · pop 97"]
+[Result "*"]
+[FEN "3Q1q1k/7p/3p3R/3Pp1p1/2r1P3/3p2PP/8/5K2 w - - 6 37"]
+[SetUp "1"]
+
+37. Qxf8# *
+
+[Event "Kill Box Mate — Lichess puzzle OqoHc — White to move"]
+[Site "https://lichess.org/game/hPOGctr6/black#86"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 771 · pop 97"]
+[Result "*"]
+[FEN "8/8/3p3R/1p1kpp2/PQ1pb2p/1P6/1r3rPK/8 w - - 0 44"]
+[SetUp "1"]
+
+44. Rxd6# *
+
+[Event "Kill Box Mate — Lichess puzzle iyaG2 — White to move"]
+[Site "https://lichess.org/game/C8H8H3RP/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 622 · pop 97"]
+[Result "*"]
+[FEN "3rk3/5p2/1P2pQb1/2q4r/5P1p/7P/3R2P1/7K w - - 0 37"]
+[SetUp "1"]
+
+37. Rxd8# *
+
+[Event "Kill Box Mate — Lichess puzzle Iiaml — White to move"]
+[Site "https://lichess.org/game/BDKH3jGN/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1811 · pop 96"]
+[Result "*"]
+[FEN "5k2/1p3n2/2p1R1QR/2P1P2p/1P3p1q/7P/5PPK/r2r4 w - - 13 36"]
+[SetUp "1"]
+
+36. Rh8+ Nxh8 37. Re8# *
+
+[Event "Kill Box Mate — Lichess puzzle isVsd — White to move"]
+[Site "https://lichess.org/game/rYHXxnNT/black#52"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1668 · pop 96"]
+[Result "*"]
+[FEN "3q3r/3bpQ2/3p3k/p5r1/4PPp1/P7/1PP5/2KR4 w - - 0 27"]
+[SetUp "1"]
+
+27. Rh1+ Rh5 28. Rxh5# *
+
+[Event "Kill Box Mate — Lichess puzzle UuQAR — White to move"]
+[Site "https://lichess.org/game/saJ7l01r/black#68"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1652 · pop 96"]
+[Result "*"]
+[FEN "4b1k1/1r3p2/5RpQ/2pPr3/2PpP3/p2q2P1/P6P/5RK1 w - - 0 35"]
+[SetUp "1"]
+
+35. Rxg6+ fxg6 36. Rf8# *
+
+[Event "Kill Box Mate — Lichess puzzle nEw7R — White to move"]
+[Site "https://lichess.org/game/LnkGstzE/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1602 · pop 96"]
+[Result "*"]
+[FEN "7R/2p1r1k1/2Q5/3r1q2/3Pp3/1Pp5/2KP1P2/8 w - - 0 38"]
+[SetUp "1"]
+
+38. Qh6+ Kf7 39. Rf8# *
+
+[Event "Kill Box Mate — Lichess puzzle mmiZI — Black to move"]
+[Site "https://lichess.org/game/t0vvFY6M#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 3"]
+[Black "rated 1563 · pop 96"]
+[Result "*"]
+[FEN "k5r1/ppR2p2/q7/4Q3/1P1Pp3/4P3/P2K1P2/8 b - - 8 37"]
+[SetUp "1"]
+
+37... Qd3+ 38. Kc1 Rg1+ 39. Kb2 Rb1# *
+
+[Event "Kill Box Mate — Lichess puzzle o3vNK — Black to move"]
+[Site "https://lichess.org/game/gBUamFGV#83"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1510 · pop 96"]
+[Result "*"]
+[FEN "3Q4/pk4p1/6r1/2qpPK2/5P2/P4B2/3B2P1/8 b - - 14 42"]
+[SetUp "1"]
+
+42... Qc2+ 43. Be4 Qxe4# *
+
+[Event "Kill Box Mate — Lichess puzzle KlHmg — Black to move"]
+[Site "https://lichess.org/game/k6WqXu6p#83"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1481 · pop 96"]
+[Result "*"]
+[FEN "r5k1/5b2/2p4p/1p4pP/4Q3/3q1P2/1R2R1P1/2K5 b - - 1 42"]
+[SetUp "1"]
+
+42... Ra1+ 43. Rb1 Rxb1# *
+
+[Event "Kill Box Mate — Lichess puzzle bZ3WE — White to move"]
+[Site "https://lichess.org/game/Hqar3Euw/black#80"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1466 · pop 96"]
+[Result "*"]
+[FEN "2kn4/4r3/1Q6/7r/4qP2/2P1P1P1/1P4Pp/3R3K w - - 0 41"]
+[SetUp "1"]
+
+41. Rxd8# *
+
+[Event "Kill Box Mate — Lichess puzzle rkMwp — White to move"]
+[Site "https://lichess.org/game/Ut056vwi/black#88"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1437 · pop 96"]
+[Result "*"]
+[FEN "3rk2b/p3q3/6R1/8/4p1Q1/1P6/P2p1PP1/6K1 w - - 0 45"]
+[SetUp "1"]
+
+45. Rg8+ Qf8 46. Qe6# *
+
+[Event "Kill Box Mate — Lichess puzzle pa63n — White to move"]
+[Site "https://lichess.org/game/5MiwH4AW/black#44"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1429 · pop 96"]
+[Result "*"]
+[FEN "r2q1r2/pp3R2/2p3k1/3pP1bp/2nP4/5Q2/PP4PP/R2N2K1 w - - 2 23"]
+[SetUp "1"]
+
+23. Qf5+ Kh6 24. Rh7# *
+
+[Event "Kill Box Mate — Lichess puzzle YeCGi — White to move"]
+[Site "https://lichess.org/game/NW05VEZN/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1425 · pop 96"]
+[Result "*"]
+[FEN "1r6/4R3/2p2kpb/p1Bp1p2/5P2/P1P3QP/3q4/6K1 w - - 2 36"]
+[SetUp "1"]
+
+36. Qh4+ Bg5 37. Qxg5# *
+
+[Event "Kill Box Mate — Lichess puzzle cAJys — White to move"]
+[Site "https://lichess.org/game/lh8JLykD/black#44"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1361 · pop 96"]
+[Result "*"]
+[FEN "3r1b1r/R4p2/RnkPp2p/1q1p4/3P1p2/2P3QP/1P3PP1/6K1 w - - 2 23"]
+[SetUp "1"]
+
+23. Rc7+ Kxd6 24. Qxf4+ e5 25. Qxe5# *
+
+[Event "Kill Box Mate — Lichess puzzle Yovnz — White to move"]
+[Site "https://lichess.org/game/P6X1TtYD/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1299 · pop 96"]
+[Result "*"]
+[FEN "8/p3r1k1/6p1/6P1/3pq3/P4Q2/1Pn5/1K5R w - - 7 37"]
+[SetUp "1"]
+
+37. Qf6+ Kg8 38. Rh8# *
+
+[Event "Kill Box Mate — Lichess puzzle 9Cx6H — White to move"]
+[Site "https://lichess.org/game/viaXyGmg/black#64"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1272 · pop 96"]
+[Result "*"]
+[FEN "4k3/1p2p2p/3p1p2/5P2/1P2P2P/PQ6/5qr1/1KR5 w - - 0 33"]
+[SetUp "1"]
+
+33. Rc8+ Kd7 34. Qe6# *
+
+[Event "Kill Box Mate — Lichess puzzle vXYvQ — White to move"]
+[Site "https://lichess.org/game/98eJGlXQ/black#64"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1239 · pop 96"]
+[Result "*"]
+[FEN "1R6/5p1k/4bQp1/2r1q1r1/8/2p5/6PP/6RK w - - 2 33"]
+[SetUp "1"]
+
+33. Rh8# *
+
+[Event "Kill Box Mate — Lichess puzzle ZRuEM — White to move"]
+[Site "https://lichess.org/game/JigBfIYZ/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1232 · pop 96"]
+[Result "*"]
+[FEN "3r2k1/2q5/5bpp/8/1rp5/7P/1PQ1RPP1/4R1K1 w - - 0 28"]
+[SetUp "1"]
+
+28. Qxg6+ Qg7 29. Re8+ Rxe8 30. Rxe8# *
+
+[Event "Kill Box Mate — Lichess puzzle Cr1zG — Black to move"]
+[Site "https://lichess.org/game/XsQFbf30#67"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1193 · pop 96"]
+[Result "*"]
+[FEN "5k2/pp4r1/2p1pp2/7Q/3P3P/4q3/P3R3/3RK3 b - - 5 34"]
+[SetUp "1"]
+
+34... Rg1# *
+
+[Event "Kill Box Mate — Lichess puzzle cFjh9 — White to move"]
+[Site "https://lichess.org/game/BwMxjdK4/black#82"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1190 · pop 96"]
+[Result "*"]
+[FEN "4r1k1/1p1q1pP1/8/p5P1/P7/3p1Q2/6K1/7R w - - 0 42"]
+[SetUp "1"]
+
+42. Rh8+ Kxg7 43. Qf6# *
+
+[Event "Kill Box Mate — Lichess puzzle eSL4b — White to move"]
+[Site "https://lichess.org/game/TKNsULP8/black#60"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1174 · pop 96"]
+[Result "*"]
+[FEN "8/pp1r1p1k/2p1qQp1/8/2R5/1PP5/PKP2P2/8 w - - 6 31"]
+[SetUp "1"]
+
+31. Rh4+ Kg8 32. Rh8# *
+
+[Event "Kill Box Mate — Lichess puzzle Y3kAl — White to move"]
+[Site "https://lichess.org/game/kfg15DIg/black#82"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1141 · pop 96"]
+[Result "*"]
+[FEN "8/5Q2/p5pp/6k1/2P2R2/3rq3/8/7K w - - 0 42"]
+[SetUp "1"]
+
+42. Qf6+ Kh5 43. Rh4# *
+
+[Event "Kill Box Mate — Lichess puzzle ZAhcn — Black to move"]
+[Site "https://lichess.org/game/fFDmRpu9#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1029 · pop 96"]
+[Result "*"]
+[FEN "7k/N4pN1/Pp3n2/3P2q1/3P1p1p/1Q3P1P/1P1R1KP1/4r3 b - - 2 37"]
+[SetUp "1"]
+
+37... Qg3# *
+
+[Event "Kill Box Mate — Lichess puzzle VGyv3 — White to move"]
+[Site "https://lichess.org/game/u126Xp8n/black#60"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1028 · pop 96"]
+[Result "*"]
+[FEN "4r3/pp1kbQ2/5p2/1q1P1P1p/1p6/1P3P2/P6P/1KR5 w - - 0 31"]
+[SetUp "1"]
+
+31. Qe6+ Kd8 32. Rc8# *
+
+[Event "Kill Box Mate — Lichess puzzle OcOam — White to move"]
+[Site "https://lichess.org/game/VrlOTCFf/black#90"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 989 · pop 96"]
+[Result "*"]
+[FEN "1r2qrk1/1pp5/3p1Q1R/p7/2P4P/1P4P1/P4K2/B3n3 w - - 1 46"]
+[SetUp "1"]
+
+46. Rh8# *
+
+[Event "Kill Box Mate — Lichess puzzle t1fAv — White to move"]
+[Site "https://lichess.org/game/JlbDKuVt/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 964 · pop 96"]
+[Result "*"]
+[FEN "2b2nk1/5R1p/p2P2pQ/p1p1p1q1/1rP5/1P5P/6P1/6K1 w - - 0 34"]
+[SetUp "1"]
+
+34. Rxf8# *
+
+[Event "Kill Box Mate — Lichess puzzle 5skNe — White to move"]
+[Site "https://lichess.org/game/WxP0PK1x/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 934 · pop 96"]
+[Result "*"]
+[FEN "5rk1/pp6/3pbQp1/2q3B1/4P3/5K2/1P6/7R w - - 7 34"]
+[SetUp "1"]
+
+34. Rh8# *
+
+[Event "Kill Box Mate — Lichess puzzle P2Bze — Black to move"]
+[Site "https://lichess.org/game/eDrJjduo#63"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 934 · pop 96"]
+[Result "*"]
+[FEN "3q3k/6b1/1QRp2np/3Pp3/4P1P1/6KB/1P1B1r2/8 b - - 0 32"]
+[SetUp "1"]
+
+32... Qh4# *
+
+[Event "Kill Box Mate — Lichess puzzle NSdms — White to move"]
+[Site "https://lichess.org/game/KykZod9Q/black#76"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 912 · pop 96"]
+[Result "*"]
+[FEN "6k1/7r/p2pq1pQ/1p4p1/1r6/2N3P1/8/B4R1K w - - 4 39"]
+[SetUp "1"]
+
+39. Rf8# *
+
+[Event "Kill Box Mate — Lichess puzzle u8lWy — White to move"]
+[Site "https://lichess.org/game/MlLjCheb/black#60"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 878 · pop 96"]
+[Result "*"]
+[FEN "rr3k2/4qp1Q/2p1pR2/p1PpP1pP/3P4/pP2P3/P7/6K1 w - - 3 31"]
+[SetUp "1"]
+
+31. Qh8# *
+
+[Event "Kill Box Mate — Lichess puzzle A8HWp — White to move"]
+[Site "https://lichess.org/game/ZGyDlS3L/black#62"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 802 · pop 96"]
+[Result "*"]
+[FEN "R4bk1/7r/1p2q1pQ/5p2/4p2P/3b2P1/P4PB1/6K1 w - - 1 32"]
+[SetUp "1"]
+
+32. Rxf8# *
+
+[Event "Kill Box Mate — Lichess puzzle 95vKF — White to move"]
+[Site "https://lichess.org/game/aMm4INBM/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 755 · pop 96"]
+[Result "*"]
+[FEN "2R4r/1p3p1k/pP2pQb1/P2pP3/3q4/5B2/5PK1/8 w - - 5 37"]
+[SetUp "1"]
+
+37. Rxh8# *
+
+[Event "Kill Box Mate — Lichess puzzle w6NSK — White to move"]
+[Site "https://lichess.org/game/hkwp227q/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 752 · pop 96"]
+[Result "*"]
+[FEN "4r1k1/pp3p2/3B1QpR/3p4/3pq3/4P3/1Pr1B2K/8 w - - 3 28"]
+[SetUp "1"]
+
+28. Rh8# *
+
+[Event "Kill Box Mate — Lichess puzzle G82FZ — White to move"]
+[Site "https://lichess.org/game/S1owe46z/black#60"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 713 · pop 96"]
+[Result "*"]
+[FEN "5rk1/pp5p/6pQ/3qp3/3p4/8/PPP5/1K3R2 w - - 0 31"]
+[SetUp "1"]
+
+31. Rxf8# *
+
+[Event "Kill Box Mate — Lichess puzzle kyTZD — White to move"]
+[Site "https://lichess.org/game/jzAAGmW3/black#78"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 685 · pop 96"]
+[Result "*"]
+[FEN "5kb1/1p4p1/p4pQp/r7/8/5BPP/3q1P1K/4R3 w - - 6 40"]
+[SetUp "1"]
+
+40. Re8# *
+
+[Event "Kill Box Mate — Lichess puzzle SX1FX — White to move"]
+[Site "https://lichess.org/game/7R5jpeiW/black#64"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 622 · pop 96"]
+[Result "*"]
+[FEN "5r1k/7r/1q2p2Q/p5pP/3P2P1/1P6/P7/1K3R2 w - - 1 33"]
+[SetUp "1"]
+
+33. Rxf8# *
+
+[Event "Kill Box Mate — Lichess puzzle Dw2kd — Black to move"]
+[Site "https://lichess.org/game/6aw6KxmB#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 604 · pop 96"]
+[Result "*"]
+[FEN "4r1k1/Q5p1/1p5p/3R4/5p2/2P3qP/PP4P1/4NK2 b - - 0 30"]
+[SetUp "1"]
+
+30... Rxe1# *
+
+[Event "Kill Box Mate — Lichess puzzle CHyeJ — Black to move"]
+[Site "https://lichess.org/game/J1pkNofH#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1999 · pop 95"]
+[Result "*"]
+[FEN "5rk1/1p4p1/p5qp/P7/3QN3/7K/1P4R1/4R3 b - - 0 33"]
+[SetUp "1"]
+
+33... Qh5+ 34. Kg3 Rf3# *
+
+[Event "Kill Box Mate — Lichess puzzle b5bBZ — Black to move"]
+[Site "https://lichess.org/game/dU42qG2j#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 3"]
+[Black "rated 1922 · pop 95"]
+[Result "*"]
+[FEN "2r3k1/p5b1/3p4/1N1P3n/1p1BP3/1K3Q2/PP5q/6R1 b - - 0 37"]
+[SetUp "1"]
+
+37... Qc2+ 38. Kxb4 Rc4+ 39. Ka3 Ra4# *
+
+[Event "Kill Box Mate — Lichess puzzle pXiNy — White to move"]
+[Site "https://lichess.org/game/AHSaxJuh/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1870 · pop 95"]
+[Result "*"]
+[FEN "b5k1/2qr4/p3pRpQ/4P3/2pPP3/6P1/P1p4P/1r3BK1 w - - 0 34"]
+[SetUp "1"]
+
+34. Rf8# *
+
+[Event "Kill Box Mate — Lichess puzzle M0td4 — Black to move"]
+[Site "https://lichess.org/game/sz9AIN35#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1826 · pop 95"]
+[Result "*"]
+[FEN "2r5/ppr3k1/5ppp/8/4Q2P/2P1P1R1/1PKR1P2/q7 b - - 0 33"]
+[SetUp "1"]
+
+33... Rxc3+ 34. bxc3 Rxc3# *
+
+[Event "Kill Box Mate — Lichess puzzle slkF9 — White to move"]
+[Site "https://lichess.org/game/cBS54i9Z/black#100"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1779 · pop 95"]
+[Result "*"]
+[FEN "5q2/3R4/7k/4p1p1/2P1P1P1/4Q3/2r2PK1/1q6 w - - 0 51"]
+[SetUp "1"]
+
+51. Qh3+ Kg6 52. Qh7+ Kf6 53. Qf5# *
+
+[Event "Kill Box Mate — Lichess puzzle YgJUf — White to move"]
+[Site "https://lichess.org/game/cSiT1FaT/black#138"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1760 · pop 95"]
+[Result "*"]
+[FEN "5n2/6k1/p3p1b1/1p1pP1QR/5P2/P3PK2/1q6/8 w - - 0 70"]
+[SetUp "1"]
+
+70. Qf6+ Kg8 71. Rh8# *
+
+[Event "Kill Box Mate — Lichess puzzle 1Jzrg — White to move"]
+[Site "https://lichess.org/game/PXhAejeB/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1708 · pop 95"]
+[Result "*"]
+[FEN "5k2/2p4r/1b4Qp/3bN1n1/8/3P3P/5rP1/4R2K w - - 0 37"]
+[SetUp "1"]
+
+37. Nd7+ Rxd7 38. Re8# *
+
+[Event "Kill Box Mate — Lichess puzzle x5e27 — White to move"]
+[Site "https://lichess.org/game/4fDKIPUv/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1645 · pop 95"]
+[Result "*"]
+[FEN "4k3/pp2n3/3b1p1r/P7/3q2r1/5KP1/QP2RP2/2R5 w - - 0 37"]
+[SetUp "1"]
+
+37. Rc8+ Kd7 38. Qe6# *
+
+[Event "Kill Box Mate — Lichess puzzle Ql4hc — White to move"]
+[Site "https://lichess.org/game/LSszE34M/black#76"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1559 · pop 95"]
+[Result "*"]
+[FEN "1r3k1b/2r5/4Q3/2P2p2/8/5p2/P4q2/6RK w - - 0 39"]
+[SetUp "1"]
+
+39. Rg8# *
+
+[Event "Kill Box Mate — Lichess puzzle IVUjo — Black to move"]
+[Site "https://lichess.org/game/sh9lxkKg#77"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1546 · pop 95"]
+[Result "*"]
+[FEN "3Nk3/4N1pp/p3Qq2/1p2n3/1P5P/P5P1/4RPK1/2r5 b - - 0 39"]
+[SetUp "1"]
+
+39... Qf3+ 40. Kh3 Rh1# *
+
+[Event "Kill Box Mate — Lichess puzzle Co2yO — Black to move"]
+[Site "https://lichess.org/game/bYdNw2ZR#71"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1515 · pop 95"]
+[Result "*"]
+[FEN "1kr5/5p2/1p1P2p1/p3Q1P1/7P/qP6/5RB1/1K6 b - - 0 36"]
+[SetUp "1"]
+
+36... Rc1# *
+
+[Event "Kill Box Mate — Lichess puzzle tigML — White to move"]
+[Site "https://lichess.org/game/mbyyoEm5/black#56"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1504 · pop 95"]
+[Result "*"]
+[FEN "5k1r/ppr2p2/4p3/q3P3/3RpPQ1/2P4p/PP5P/6K1 w - - 0 29"]
+[SetUp "1"]
+
+29. Rd8+ Ke7 30. Qg5+ f6 31. Qxf6# *
+
+[Event "Kill Box Mate — Lichess puzzle HS4GY — Black to move"]
+[Site "https://lichess.org/game/a9ajGh0a#79"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1407 · pop 95"]
+[Result "*"]
+[FEN "5k2/pQ4p1/5p2/6rP/1P6/P3qB2/2R4P/5K2 b - - 10 40"]
+[SetUp "1"]
+
+40... Rg1# *
+
+[Event "Kill Box Mate — Lichess puzzle amuEl — Black to move"]
+[Site "https://lichess.org/game/vejJbFPH#81"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1402 · pop 95"]
+[Result "*"]
+[FEN "8/5pkp/6p1/p2Q4/1p5P/1P3qP1/P2R1P1K/4r3 b - - 22 41"]
+[SetUp "1"]
+
+41... Rh1# *
+
+[Event "Kill Box Mate — Lichess puzzle MEmUu — Black to move"]
+[Site "https://lichess.org/game/ojbYceWS#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 3"]
+[Black "rated 1378 · pop 95"]
+[Result "*"]
+[FEN "6rk/1B3p1p/p2p4/4bP2/Pp1p3Q/1P5P/2qN1P2/R2R1K2 b - - 0 33"]
+[SetUp "1"]
+
+33... Qd3+ 34. Ke1 Rg1+ 35. Nf1 Rxf1# *
+
+[Event "Kill Box Mate — Lichess puzzle 18l5B — Black to move"]
+[Site "https://lichess.org/game/N82SmjX0#75"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1361 · pop 95"]
+[Result "*"]
+[FEN "1r6/2k1p3/p2p4/N3P3/2pq4/6Q1/P1K3P1/2R5 b - - 5 38"]
+[SetUp "1"]
+
+38... Rb2# *
+
+[Event "Kill Box Mate — Lichess puzzle UyiZr — White to move"]
+[Site "https://lichess.org/game/hrmT4Wr0/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1347 · pop 95"]
+[Result "*"]
+[FEN "1r2r3/3q3R/2p1kp2/pp1p2p1/P2P2P1/2PQ1P2/2P2K2/8 w - - 0 36"]
+[SetUp "1"]
+
+36. Qf5+ Kd6 37. Rxd7# *
+
+[Event "Kill Box Mate — Lichess puzzle EeNmt — White to move"]
+[Site "https://lichess.org/game/wF4gSiTz/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1322 · pop 95"]
+[Result "*"]
+[FEN "r1b2rk1/5p2/3ppQ1R/4q3/1p2P3/1p1P4/PP4PP/3R3K w - - 1 30"]
+[SetUp "1"]
+
+30. Rh8# *
+
+[Event "Kill Box Mate — Lichess puzzle rSugF — White to move"]
+[Site "https://lichess.org/game/Yyf7QMkw/black#56"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1237 · pop 95"]
+[Result "*"]
+[FEN "r7/r3qp2/1p2pQp1/1Bn1P2k/P2R4/5P2/1P3P1P/6K1 w - - 0 29"]
+[SetUp "1"]
+
+29. Rh4# *

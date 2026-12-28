@@ -1,0 +1,1319 @@
+[Event "Blind Swine Mate — Lichess puzzle XA17n — Black to move"]
+[Site "https://lichess.org/game/rLLHv96z#61"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1192 · pop 100"]
+[Result "*"]
+[FEN "5rk1/1p4pp/2p1b3/p3p1N1/2P4Q/PP2R1P1/1B4KP/R4r2 b - - 0 31"]
+[SetUp "1"]
+
+31... R8f2# *
+
+[Event "Blind Swine Mate — Lichess puzzle 6RCFx — Black to move"]
+[Site "https://lichess.org/game/3PHUKuxY#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1125 · pop 100"]
+[Result "*"]
+[FEN "7k/p7/8/3p3p/3P1p1r/1R4rB/PP5K/5R2 b - - 3 33"]
+[SetUp "1"]
+
+33... Rhxh3# *
+
+[Event "Blind Swine Mate — Lichess puzzle oZqzt — Black to move"]
+[Site "https://lichess.org/game/fZgKWRUn#83"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1121 · pop 100"]
+[Result "*"]
+[FEN "5rk1/6p1/p6R/1p6/6RP/2P3K1/1P3r2/8 b - - 4 42"]
+[SetUp "1"]
+
+42... R8f3# *
+
+[Event "Blind Swine Mate — Lichess puzzle Yoo2L — Black to move"]
+[Site "https://lichess.org/game/7HZcg3fu#47"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1021 · pop 100"]
+[Result "*"]
+[FEN "2k2b2/1p1r1N1p/1Bp2Q2/1N2p3/8/5P1p/PP4r1/3R3K b - - 0 24"]
+[SetUp "1"]
+
+24... Rxd1+ 25. Bg1 Rdxg1# *
+
+[Event "Blind Swine Mate — Lichess puzzle tg5Ag — Black to move"]
+[Site "https://lichess.org/game/o1qGoSGS#69"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1008 · pop 100"]
+[Result "*"]
+[FEN "2k5/8/2p5/ppb2N2/4BP2/P7/1B1r3r/3NKR2 b - - 0 35"]
+[SetUp "1"]
+
+35... Rhe2# *
+
+[Event "Blind Swine Mate — Lichess puzzle W7h99 — White to move"]
+[Site "https://lichess.org/game/5cZQ94Wi/black#86"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1003 · pop 100"]
+[Result "*"]
+[FEN "4rk2/2R3Rp/6p1/5p2/8/1r2P3/4K1PP/8 w - - 4 44"]
+[SetUp "1"]
+
+44. Rcf7# *
+
+[Event "Blind Swine Mate — Lichess puzzle dB40r — White to move"]
+[Site "https://lichess.org/game/c13X5QGA/black#52"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 997 · pop 100"]
+[Result "*"]
+[FEN "r7/p1p4k/bp2prRq/3pNp2/3P4/3PP3/1P3P2/1K5R w - - 0 27"]
+[SetUp "1"]
+
+27. Rhxh6# *
+
+[Event "Blind Swine Mate — Lichess puzzle qIwNc — White to move"]
+[Site "https://lichess.org/game/Bn6hj34l/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 983 · pop 100"]
+[Result "*"]
+[FEN "7r/3R1pb1/1pk1p1b1/1pp3K1/6P1/4B2P/1P6/3R4 w - - 12 37"]
+[SetUp "1"]
+
+37. R1d6# *
+
+[Event "Blind Swine Mate — Lichess puzzle hAOw1 — White to move"]
+[Site "https://lichess.org/game/RdO5J80M/black#64"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 982 · pop 100"]
+[Result "*"]
+[FEN "3k4/p1Rb1r2/3B1ppp/4p3/3p4/3q4/P4PPP/1R4K1 w - - 0 33"]
+[SetUp "1"]
+
+33. Rb8+ Bc8 34. Rbxc8# *
+
+[Event "Blind Swine Mate — Lichess puzzle pCCSR — White to move"]
+[Site "https://lichess.org/game/fwwbTP0c/black#84"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 974 · pop 100"]
+[Result "*"]
+[FEN "7r/pp4kP/r3nRP1/4P1P1/7K/1P1p4/8/5R2 w - - 1 43"]
+[SetUp "1"]
+
+43. Rf7+ Kxg6 44. R1f6# *
+
+[Event "Blind Swine Mate — Lichess puzzle a5teF — White to move"]
+[Site "https://lichess.org/game/ycWMhGNU/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 956 · pop 100"]
+[Result "*"]
+[FEN "k7/pR2pp1p/2r3p1/8/3r4/7P/4KPP1/R7 w - - 0 34"]
+[SetUp "1"]
+
+34. Raxa7# *
+
+[Event "Blind Swine Mate — Lichess puzzle lLlE2 — White to move"]
+[Site "https://lichess.org/game/aj8H5mBg/black#50"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 950 · pop 100"]
+[Result "*"]
+[FEN "5r2/p1p4k/1pnpr1Rp/4Pp2/2B2P2/b1P5/P2B1q2/1K5R w - - 0 26"]
+[SetUp "1"]
+
+26. Rhxh6# *
+
+[Event "Blind Swine Mate — Lichess puzzle pPlYl — White to move"]
+[Site "https://lichess.org/game/q0P5TDUP/black#112"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 946 · pop 100"]
+[Result "*"]
+[FEN "8/4R3/5kp1/2p2p1p/1p5P/3r2PK/P2r4/4R3 w - - 5 57"]
+[SetUp "1"]
+
+57. R1e6# *
+
+[Event "Blind Swine Mate — Lichess puzzle s0K3u — White to move"]
+[Site "https://lichess.org/game/Nair5knF/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 929 · pop 100"]
+[Result "*"]
+[FEN "8/8/p2R4/1p2k1p1/4p3/2q3PP/P7/1K1R4 w - - 2 38"]
+[SetUp "1"]
+
+38. R1d5# *
+
+[Event "Blind Swine Mate — Lichess puzzle 5DDBS — White to move"]
+[Site "https://lichess.org/game/pErYLsxe/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 929 · pop 100"]
+[Result "*"]
+[FEN "8/1pr2p2/k1r4p/1R5R/8/7P/5PP1/6K1 w - - 6 36"]
+[SetUp "1"]
+
+36. Ra5+ Kb6 37. Rhb5# *
+
+[Event "Blind Swine Mate — Lichess puzzle sEv9f — White to move"]
+[Site "https://lichess.org/game/9QDYN5xy/black#76"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 922 · pop 100"]
+[Result "*"]
+[FEN "2krr3/pR3R2/8/4p3/8/6p1/P4PK1/8 w - - 2 39"]
+[SetUp "1"]
+
+39. Rfc7# *
+
+[Event "Blind Swine Mate — Lichess puzzle mki7l — Black to move"]
+[Site "https://lichess.org/game/i2K2ThZo#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 911 · pop 100"]
+[Result "*"]
+[FEN "8/pp4p1/6k1/1R6/7P/P7/1P1r2r1/4RK2 b - - 1 30"]
+[SetUp "1"]
+
+30... Rdf2# *
+
+[Event "Blind Swine Mate — Lichess puzzle wwuAB — Black to move"]
+[Site "https://lichess.org/game/5SrGL2rI#75"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 880 · pop 100"]
+[Result "*"]
+[FEN "8/6k1/2R5/5rpR/1P4P1/4P1K1/5r2/8 b - - 1 38"]
+[SetUp "1"]
+
+38... R5f3# *
+
+[Event "Blind Swine Mate — Lichess puzzle ur1Qy — White to move"]
+[Site "https://lichess.org/game/CuhqwhFs/black#76"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 799 · pop 100"]
+[Result "*"]
+[FEN "2k5/1p6/p1p1K3/2P3p1/8/1PPRPn1r/5r2/3R4 w - - 0 39"]
+[SetUp "1"]
+
+39. Rd8+ Kc7 40. R1d7# *
+
+[Event "Blind Swine Mate — Lichess puzzle UCKF3 — White to move"]
+[Site "https://lichess.org/game/ZRaETqi2/black#68"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 790 · pop 100"]
+[Result "*"]
+[FEN "5k2/1p2q3/p1n1p2r/3pPp2/3P4/2N3R1/PP4RP/6K1 w - - 0 35"]
+[SetUp "1"]
+
+35. Rg8+ Kf7 36. R2g7# *
+
+[Event "Blind Swine Mate — Lichess puzzle E9XsX — White to move"]
+[Site "https://lichess.org/game/MaqaNrkz/black#46"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1679 · pop 99"]
+[Result "*"]
+[FEN "2r3k1/1p3pb1/pq2p1p1/3pP3/7Q/2n1PP2/Pr2BK1R/7R w - - 2 24"]
+[SetUp "1"]
+
+24. Qh8+ Bxh8 25. Rxh8+ Kg7 26. R1h7# *
+
+[Event "Blind Swine Mate — Lichess puzzle FAA8K — White to move"]
+[Site "https://lichess.org/game/uGRDakRk/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1168 · pop 99"]
+[Result "*"]
+[FEN "4r1R1/5pbk/pp2pp1p/4q3/2P5/5P1P/PP6/6RK w - - 0 36"]
+[SetUp "1"]
+
+36. R1xg7# *
+
+[Event "Blind Swine Mate — Lichess puzzle ze1We — Black to move"]
+[Site "https://lichess.org/game/9p6OoqPm#69"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1146 · pop 99"]
+[Result "*"]
+[FEN "8/pp5p/6p1/5kP1/2P5/1P2RK2/P2r2r1/4R3 b - - 0 35"]
+[SetUp "1"]
+
+35... Rdf2# *
+
+[Event "Blind Swine Mate — Lichess puzzle bCD0Q — White to move"]
+[Site "https://lichess.org/game/Jv68vM39/black#42"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1122 · pop 99"]
+[Result "*"]
+[FEN "r2R3r/pp2k1pp/4pp2/1BP3B1/1b2b3/8/P4PPP/3R2K1 w - - 0 22"]
+[SetUp "1"]
+
+22. R1d7# *
+
+[Event "Blind Swine Mate — Lichess puzzle 0Sx2F — White to move"]
+[Site "https://lichess.org/game/DT5Ab6AF/black#90"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1110 · pop 99"]
+[Result "*"]
+[FEN "4rk2/1R4R1/6Pp/4rp2/p7/2P2K2/1P6/8 w - - 1 46"]
+[SetUp "1"]
+
+46. Rbf7# *
+
+[Event "Blind Swine Mate — Lichess puzzle dyY0y — Black to move"]
+[Site "https://lichess.org/game/9wiNZS0r#81"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1110 · pop 99"]
+[Result "*"]
+[FEN "6k1/r5p1/5p2/1p2PB2/1P6/1K2R3/r7/6R1 b - - 0 41"]
+[SetUp "1"]
+
+41... R7a3# *
+
+[Event "Blind Swine Mate — Lichess puzzle 0qsca — White to move"]
+[Site "https://lichess.org/game/kDHeiqxy/black#50"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1095 · pop 99"]
+[Result "*"]
+[FEN "r2q1r1R/pp2b1k1/2p2pp1/8/2P1n3/4p3/PQ1PK1P1/7R w - - 0 26"]
+[SetUp "1"]
+
+26. R1h7# *
+
+[Event "Blind Swine Mate — Lichess puzzle Dm32M — White to move"]
+[Site "https://lichess.org/game/rDfi8CVS/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1081 · pop 99"]
+[Result "*"]
+[FEN "4rk2/1p1R2Rp/1rp3p1/8/p3p3/1P2P1P1/P6P/6K1 w - - 2 30"]
+[SetUp "1"]
+
+30. Rdf7# *
+
+[Event "Blind Swine Mate — Lichess puzzle iLngN — Black to move"]
+[Site "https://lichess.org/game/PbNLZORP#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 999 · pop 99"]
+[Result "*"]
+[FEN "8/p4r1k/1p6/6R1/3P2NP/2P3K1/PP3r2/8 b - - 0 33"]
+[SetUp "1"]
+
+33... R7f3# *
+
+[Event "Blind Swine Mate — Lichess puzzle 914pW — White to move"]
+[Site "https://lichess.org/game/bI0EbwTQ/black#68"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 978 · pop 99"]
+[Result "*"]
+[FEN "7r/5pp1/7p/6b1/4n1P1/3rB3/PP2kPK1/2R2R2 w - - 6 35"]
+[SetUp "1"]
+
+35. Rce1# *
+
+[Event "Blind Swine Mate — Lichess puzzle Nw85R — White to move"]
+[Site "https://lichess.org/game/UivRoZ4r/black#78"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 962 · pop 99"]
+[Result "*"]
+[FEN "2R4R/p4rk1/1b3r2/1p6/7P/3P4/P1P2P2/5K2 w - - 6 40"]
+[SetUp "1"]
+
+40. Rcg8# *
+
+[Event "Blind Swine Mate — Lichess puzzle JD7b1 — White to move"]
+[Site "https://lichess.org/game/QLrZbQyK/black#62"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 935 · pop 99"]
+[Result "*"]
+[FEN "4R3/5k1p/pp3rp1/3q4/2pP1Pp1/2P5/PP5P/4R1K1 w - - 0 32"]
+[SetUp "1"]
+
+32. R1e7# *
+
+[Event "Blind Swine Mate — Lichess puzzle Jk3fA — White to move"]
+[Site "https://lichess.org/game/mZOx0VlT/black#78"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 931 · pop 99"]
+[Result "*"]
+[FEN "8/p2R3p/2k5/b1p5/P7/3R2PK/3p1r2/8 w - - 4 40"]
+[SetUp "1"]
+
+40. R3d6# *
+
+[Event "Blind Swine Mate — Lichess puzzle FHVs2 — White to move"]
+[Site "https://lichess.org/game/wlHMaL0q/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 897 · pop 99"]
+[Result "*"]
+[FEN "8/6R1/p6k/1p3p1p/8/6RP/qP4PK/8 w - - 0 30"]
+[SetUp "1"]
+
+30. R3g6# *
+
+[Event "Blind Swine Mate — Lichess puzzle TbaVI — White to move"]
+[Site "https://lichess.org/game/jUmo3Dwm/black#100"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1393 · pop 98"]
+[Result "*"]
+[FEN "1r4r1/8/3Rp3/8/P3kPP1/3R2K1/3p4/2q5 w - - 0 51"]
+[SetUp "1"]
+
+51. R6d4# *
+
+[Event "Blind Swine Mate — Lichess puzzle NfDcQ — Black to move"]
+[Site "https://lichess.org/game/WyKQLrfC#53"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1273 · pop 98"]
+[Result "*"]
+[FEN "6k1/pp3p2/6p1/6Bp/2Q3rP/5P1K/P5r1/1R3R2 b - - 0 27"]
+[SetUp "1"]
+
+27... R4g3# *
+
+[Event "Blind Swine Mate — Lichess puzzle AUImv — Black to move"]
+[Site "https://lichess.org/game/nS140gle#75"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1264 · pop 98"]
+[Result "*"]
+[FEN "8/8/4k1P1/ppP1N3/5P2/1PK1P2p/r2r3P/7R b - - 0 38"]
+[SetUp "1"]
+
+38... Rac2# *
+
+[Event "Blind Swine Mate — Lichess puzzle TTCkU — White to move"]
+[Site "https://lichess.org/game/Af8w0e1N/black#36"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1216 · pop 98"]
+[Result "*"]
+[FEN "1b5r/pprR1p1p/4kpp1/4p3/4P3/4N3/PPP2PPP/2KR4 w - - 2 19"]
+[SetUp "1"]
+
+19. R1d6# *
+
+[Event "Blind Swine Mate — Lichess puzzle mhIUS — Black to move"]
+[Site "https://lichess.org/game/ch3LZtkk#47"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1154 · pop 98"]
+[Result "*"]
+[FEN "8/1pk2p2/p5p1/4N3/8/2P1PB2/PP2KP2/R1Br2r1 b - - 0 24"]
+[SetUp "1"]
+
+24... Rge1# *
+
+[Event "Blind Swine Mate — Lichess puzzle CRgds — Black to move"]
+[Site "https://lichess.org/game/zRxosWam#101"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1147 · pop 98"]
+[Result "*"]
+[FEN "3Q3r/6k1/2p3p1/p1P1p1P1/P1R1PnK1/7r/3R4/3B4 b - - 0 51"]
+[SetUp "1"]
+
+51... R8h4# *
+
+[Event "Blind Swine Mate — Lichess puzzle 2AK8g — White to move"]
+[Site "https://lichess.org/game/jbnqmW1D/black#96"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1137 · pop 98"]
+[Result "*"]
+[FEN "4rk2/1R4R1/2p2p1p/4p3/4p2P/3PP2K/r7/8 w - - 0 49"]
+[SetUp "1"]
+
+49. Rbf7# *
+
+[Event "Blind Swine Mate — Lichess puzzle h4W7v — Black to move"]
+[Site "https://lichess.org/game/dTBslUSn#79"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1109 · pop 98"]
+[Result "*"]
+[FEN "8/3Q2pk/P7/3P3p/8/1P3KP1/4r2r/8 b - - 1 40"]
+[SetUp "1"]
+
+40... Rhf2# *
+
+[Event "Blind Swine Mate — Lichess puzzle N2yb2 — Black to move"]
+[Site "https://lichess.org/game/XHohNGN6#51"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1072 · pop 98"]
+[Result "*"]
+[FEN "8/pp2kp2/8/2p5/4P3/2PP1R1r/PP4rP/5R1K b - - 0 26"]
+[SetUp "1"]
+
+26... Rhxh2# *
+
+[Event "Blind Swine Mate — Lichess puzzle zmujn — White to move"]
+[Site "https://lichess.org/game/QqzWhiZt/black#86"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1019 · pop 98"]
+[Result "*"]
+[FEN "4rk2/1R4R1/5p1p/6pP/8/6P1/3prPK1/8 w - - 2 44"]
+[SetUp "1"]
+
+44. Rbf7# *
+
+[Event "Blind Swine Mate — Lichess puzzle sm9jK — Black to move"]
+[Site "https://lichess.org/game/vfkgTHaf#95"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1014 · pop 98"]
+[Result "*"]
+[FEN "6k1/6r1/p7/1p5Q/7P/2P4K/PP4r1/8 b - - 0 48"]
+[SetUp "1"]
+
+48... R7g3# *
+
+[Event "Blind Swine Mate — Lichess puzzle bIGap — White to move"]
+[Site "https://lichess.org/game/eiljrSnx/black#48"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 966 · pop 98"]
+[Result "*"]
+[FEN "r3q2r/7k/p2p1pRp/npp1pP2/4P2R/2PP3P/PPB1KP2/8 w - - 0 25"]
+[SetUp "1"]
+
+25. Rhxh6# *
+
+[Event "Blind Swine Mate — Lichess puzzle qZEcQ — White to move"]
+[Site "https://lichess.org/game/nrorMJXn/black#80"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 963 · pop 98"]
+[Result "*"]
+[FEN "4rk2/p1R3R1/7p/1p6/rP6/7P/6P1/6K1 w - - 3 41"]
+[SetUp "1"]
+
+41. Rcf7# *
+
+[Event "Blind Swine Mate — Lichess puzzle DYcc8 — Black to move"]
+[Site "https://lichess.org/game/k3fLvyL3#103"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 951 · pop 98"]
+[Result "*"]
+[FEN "5k2/p7/P1p4p/5pP1/3R4/3R1KPP/2r1r3/8 b - - 0 52"]
+[SetUp "1"]
+
+52... Rf2+ 53. Ke3 Rce2# *
+
+[Event "Blind Swine Mate — Lichess puzzle gmT3h — Black to move"]
+[Site "https://lichess.org/game/3kQiTBKF#123"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 944 · pop 98"]
+[Result "*"]
+[FEN "8/8/7k/2p5/2B4P/1P4P1/r5r1/4RK2 b - - 8 62"]
+[SetUp "1"]
+
+62... Raf2# *
+
+[Event "Blind Swine Mate — Lichess puzzle 3zXdL — Black to move"]
+[Site "https://lichess.org/game/9b0o6gP5#55"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 938 · pop 98"]
+[Result "*"]
+[FEN "6k1/p1p3p1/2p4p/4N2b/2P5/1P2RPP1/r5rP/4RK2 b - - 4 28"]
+[SetUp "1"]
+
+28... Raf2# *
+
+[Event "Blind Swine Mate — Lichess puzzle sxJcW — Black to move"]
+[Site "https://lichess.org/game/h9wexpKI#97"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 936 · pop 98"]
+[Result "*"]
+[FEN "7B/1k6/2r1p1p1/p1Pr1p1p/PpK2P1P/1P4P1/4R3/4R3 b - - 0 49"]
+[SetUp "1"]
+
+49... Rcxc5# *
+
+[Event "Blind Swine Mate — Lichess puzzle LyaCi — Black to move"]
+[Site "https://lichess.org/game/lu5LH8gn#61"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 869 · pop 98"]
+[Result "*"]
+[FEN "8/1p2RR1p/k1p3p1/r1B5/1bP5/rP4P1/2B1P2P/1K6 b - - 0 31"]
+[SetUp "1"]
+
+31... Ra1+ 32. Kb2 R5a2# *
+
+[Event "Blind Swine Mate — Lichess puzzle ml2E5 — White to move"]
+[Site "https://lichess.org/game/Vt9Jc0TN/black#96"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 847 · pop 98"]
+[Result "*"]
+[FEN "5R2/6k1/p2p2p1/1p2b2p/1Pr1P1q1/P7/3Q4/5R1K w - - 7 49"]
+[SetUp "1"]
+
+49. R1f7# *
+
+[Event "Blind Swine Mate — Lichess puzzle Ekw4M — Black to move"]
+[Site "https://lichess.org/game/xj6bpTQT#71"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 840 · pop 98"]
+[Result "*"]
+[FEN "r7/5p2/r2p1k2/4p3/1p2P1P1/1P3P2/2P5/1K1R3R b - - 1 36"]
+[SetUp "1"]
+
+36... Ra1+ 37. Kb2 R8a2# *
+
+[Event "Blind Swine Mate — Lichess puzzle ams4L — Black to move"]
+[Site "https://lichess.org/game/RBXJ81hI#141"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 835 · pop 98"]
+[Result "*"]
+[FEN "2k5/8/1r6/Q7/P7/K7/1r6/8 b - - 2 71"]
+[SetUp "1"]
+
+71... R6b3# *
+
+[Event "Blind Swine Mate — Lichess puzzle RzxGE — Black to move"]
+[Site "https://lichess.org/game/HZf6zkkx#43"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 658 · pop 98"]
+[Result "*"]
+[FEN "6k1/pp4p1/7p/2pp4/4R3/2P5/PP3rPP/R1B1rNK1 b - - 0 22"]
+[SetUp "1"]
+
+22... Rexf1# *
+
+[Event "Blind Swine Mate — Lichess puzzle MmTxj — White to move"]
+[Site "https://lichess.org/game/hJSLmpFe/black#88"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 2060 · pop 97"]
+[Result "*"]
+[FEN "2r5/2Prpp2/3k2pp/8/5P2/2R1K1P1/6P1/2R5 w - - 1 45"]
+[SetUp "1"]
+
+45. Rc6+ Kd5 46. R1c5# *
+
+[Event "Blind Swine Mate — Lichess puzzle NFoKR — White to move"]
+[Site "https://lichess.org/game/Ek7kpNnj/black#44"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1827 · pop 97"]
+[Result "*"]
+[FEN "r1b1R3/pp1r1kb1/6pp/5pB1/8/3p2P1/PP3PBP/4R1K1 w - - 0 23"]
+[SetUp "1"]
+
+23. Bd5+ Rxd5 24. R1e7# *
+
+[Event "Blind Swine Mate — Lichess puzzle Uok1M — White to move"]
+[Site "https://lichess.org/game/vwZUNoNx/black#50"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1761 · pop 97"]
+[Result "*"]
+[FEN "4r1k1/pp3p2/2b1pb2/2p3PR/5r2/3B4/PPP4R/2K5 w - - 0 26"]
+[SetUp "1"]
+
+26. gxf6 Rxf6 27. Rh8+ Kg7 28. R2h7# *
+
+[Event "Blind Swine Mate — Lichess puzzle qfbc7 — White to move"]
+[Site "https://lichess.org/game/fHUjZs6i/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1635 · pop 97"]
+[Result "*"]
+[FEN "r1r3k1/5pb1/6p1/4p1p1/pp2N1P1/4PP1Q/qPp4R/2K4R w - - 0 30"]
+[SetUp "1"]
+
+30. Qh8+ Bxh8 31. Rxh8+ Kg7 32. R1h7# *
+
+[Event "Blind Swine Mate — Lichess puzzle lHF0c — White to move"]
+[Site "https://lichess.org/game/5OXSoi0V/black#60"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1616 · pop 97"]
+[Result "*"]
+[FEN "r1rq2k1/5pb1/4p1p1/pp2P1P1/3p1P1Q/P6R/1Pp2PK1/7R w - - 0 31"]
+[SetUp "1"]
+
+31. Qh8+ Bxh8 32. Rxh8+ Kg7 33. R1h7# *
+
+[Event "Blind Swine Mate — Lichess puzzle rS9NP — Black to move"]
+[Site "https://lichess.org/game/MCarIFhq#93"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1557 · pop 97"]
+[Result "*"]
+[FEN "8/6p1/4k3/p3B1r1/P4K2/1P1P2r1/2P5/4R3 b - - 2 47"]
+[SetUp "1"]
+
+47... R5g4# *
+
+[Event "Blind Swine Mate — Lichess puzzle n6QtB — White to move"]
+[Site "https://lichess.org/game/4JqM7aBp/black#124"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1467 · pop 97"]
+[Result "*"]
+[FEN "6n1/6R1/7k/3ppP2/8/1qp5/8/K1R5 w - - 0 63"]
+[SetUp "1"]
+
+63. Rg6+ Kh7 64. Rh1+ Nh6 65. Rhxh6# *
+
+[Event "Blind Swine Mate — Lichess puzzle PRYx9 — Black to move"]
+[Site "https://lichess.org/game/eT4DAq6B#133"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1390 · pop 97"]
+[Result "*"]
+[FEN "1R5Q/2p5/1p6/2k5/p3K3/P2r1r2/1P6/8 b - - 0 67"]
+[SetUp "1"]
+
+67... Rde3# *
+
+[Event "Blind Swine Mate — Lichess puzzle yqMMk — White to move"]
+[Site "https://lichess.org/game/8pWTlvVh/black#46"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1308 · pop 97"]
+[Result "*"]
+[FEN "r7/p2Rr2p/1pk2bp1/2p1p3/2P5/5P2/PP4PP/2KR4 w - - 2 24"]
+[SetUp "1"]
+
+24. R1d6# *
+
+[Event "Blind Swine Mate — Lichess puzzle ukNQg — Black to move"]
+[Site "https://lichess.org/game/XkCdBjHD#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1277 · pop 97"]
+[Result "*"]
+[FEN "6rk/1pp5/3p4/p7/2P4P/P6R/1P3PQK/3R2r1 b - - 0 37"]
+[SetUp "1"]
+
+37... R8xg2# *
+
+[Event "Blind Swine Mate — Lichess puzzle RwsFf — Black to move"]
+[Site "https://lichess.org/game/QUpecv1E#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1270 · pop 97"]
+[Result "*"]
+[FEN "8/1pr3k1/6pp/p3p3/4P1PP/PP1K1R2/2r2R2/8 b - - 0 33"]
+[SetUp "1"]
+
+33... R7c3# *
+
+[Event "Blind Swine Mate — Lichess puzzle 74Fvv — Black to move"]
+[Site "https://lichess.org/game/tJ5w4dGB#89"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1232 · pop 97"]
+[Result "*"]
+[FEN "6k1/1p3pp1/4p3/pP1pP2P/1b1P2P1/4RK2/4r1r1/1N1Q4 b - - 2 45"]
+[SetUp "1"]
+
+45... Ref2# *
+
+[Event "Blind Swine Mate — Lichess puzzle oBY92 — White to move"]
+[Site "https://lichess.org/game/VEyXrXLE/black#60"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1219 · pop 97"]
+[Result "*"]
+[FEN "r7/5ppp/rR6/2kpp3/2p5/2P1P3/3K1PPP/1R6 w - - 0 31"]
+[SetUp "1"]
+
+31. R1b5# *
+
+[Event "Blind Swine Mate — Lichess puzzle mWFXQ — Black to move"]
+[Site "https://lichess.org/game/kSnTE7MI#37"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1197 · pop 97"]
+[Result "*"]
+[FEN "2kr4/pp3p1p/2b3p1/4p3/4P3/2N1KP2/PP1r2PP/R2R4 b - - 3 19"]
+[SetUp "1"]
+
+19... R8d3# *
+
+[Event "Blind Swine Mate — Lichess puzzle 7Oq8Q — Black to move"]
+[Site "https://lichess.org/game/Q8xPj0uC#101"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1196 · pop 97"]
+[Result "*"]
+[FEN "b6r/5k1r/PR6/3pq1p1/2pNp1Q1/4P1P1/5P2/4R1K1 b - - 5 51"]
+[SetUp "1"]
+
+51... Rh1+ 52. Kg2 R8h2# *
+
+[Event "Blind Swine Mate — Lichess puzzle lBq4V — Black to move"]
+[Site "https://lichess.org/game/9c89aPWt#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1185 · pop 97"]
+[Result "*"]
+[FEN "7r/1pp1n1k1/3pPb2/1QP1p3/1P2Pp2/2N2P2/6K1/2RR3r b - - 0 30"]
+[SetUp "1"]
+
+30... R8h2# *
+
+[Event "Blind Swine Mate — Lichess puzzle IreA4 — Black to move"]
+[Site "https://lichess.org/game/oaIKOoDp#67"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1169 · pop 97"]
+[Result "*"]
+[FEN "4r3/1p1k4/3P2p1/p6p/2PR1P2/1P3KP1/P2Rr2P/8 b - - 4 34"]
+[SetUp "1"]
+
+34... R8e3# *
+
+[Event "Blind Swine Mate — Lichess puzzle Zs903 — White to move"]
+[Site "https://lichess.org/game/YtqTUMkp/black#82"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1107 · pop 97"]
+[Result "*"]
+[FEN "4rk2/R5R1/6p1/r5P1/7p/1P6/8/1K6 w - - 2 42"]
+[SetUp "1"]
+
+42. Raf7# *
+
+[Event "Blind Swine Mate — Lichess puzzle 2yH9z — White to move"]
+[Site "https://lichess.org/game/qHM15ARv/black#92"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1083 · pop 97"]
+[Result "*"]
+[FEN "8/2p4r/1p1p4/p2Pnk2/P1P2pRp/1P3R1K/8/8 w - - 2 47"]
+[SetUp "1"]
+
+47. Rfxf4# *
+
+[Event "Blind Swine Mate — Lichess puzzle Eazps — White to move"]
+[Site "https://lichess.org/game/8pjw2iU4/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1076 · pop 97"]
+[Result "*"]
+[FEN "r5kb/3n1p2/1q2p1p1/3pP1P1/p2pbB2/P4BP1/2r2PKR/7R w - - 0 28"]
+[SetUp "1"]
+
+28. Rxh8+ Kg7 29. R1h7# *
+
+[Event "Blind Swine Mate — Lichess puzzle St6Z6 — White to move"]
+[Site "https://lichess.org/game/Ogud3f8u/black#104"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1069 · pop 97"]
+[Result "*"]
+[FEN "8/8/3R1pp1/2k5/p1p1Pp2/PpP2Pr1/1P3KPr/3R4 w - - 1 53"]
+[SetUp "1"]
+
+53. R1d5# *
+
+[Event "Blind Swine Mate — Lichess puzzle mfIYa — White to move"]
+[Site "https://lichess.org/game/1LKMODCz/black#106"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 992 · pop 97"]
+[Result "*"]
+[FEN "4rk2/2R3R1/pp2p3/4P3/P4P2/3p2P1/4r3/6K1 w - - 0 54"]
+[SetUp "1"]
+
+54. Rcf7# *
+
+[Event "Blind Swine Mate — Lichess puzzle dwTJC — Black to move"]
+[Site "https://lichess.org/game/unVNvcBu#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 989 · pop 97"]
+[Result "*"]
+[FEN "2k4r/npp5/4p2r/P2p1N2/3P2p1/2P3P1/3N1P2/R3R1K1 b - - 0 30"]
+[SetUp "1"]
+
+30... Rh1+ 31. Kg2 R8h2# *
+
+[Event "Blind Swine Mate — Lichess puzzle uJLKD — White to move"]
+[Site "https://lichess.org/game/JGzx6oG0/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 980 · pop 97"]
+[Result "*"]
+[FEN "2R3R1/3kp3/p3p3/1p1pb3/4r3/1KP3p1/PP6/8 w - - 0 34"]
+[SetUp "1"]
+
+34. Rgd8# *
+
+[Event "Blind Swine Mate — Lichess puzzle gdBwf — White to move"]
+[Site "https://lichess.org/game/SdJn6NI1/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 975 · pop 97"]
+[Result "*"]
+[FEN "r5k1/1b3p2/p4rpR/2p1p3/Pp2P3/5P2/1PP1B3/2K4R w - - 0 30"]
+[SetUp "1"]
+
+30. Rh8+ Kg7 31. R1h7# *
+
+[Event "Blind Swine Mate — Lichess puzzle kVY2v — Black to move"]
+[Site "https://lichess.org/game/FZWHKmnK#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 973 · pop 97"]
+[Result "*"]
+[FEN "6k1/5pp1/2R4p/3p4/3NP3/4P3/r5rP/4RK2 b - - 1 30"]
+[SetUp "1"]
+
+30... Raf2# *
+
+[Event "Blind Swine Mate — Lichess puzzle TjYNr — White to move"]
+[Site "https://lichess.org/game/Lawoc5CB/black#126"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 972 · pop 97"]
+[Result "*"]
+[FEN "8/4R3/1p1k3p/2p5/2Pr4/8/3r2P1/4R1K1 w - - 3 64"]
+[SetUp "1"]
+
+64. R1e6# *
+
+[Event "Blind Swine Mate — Lichess puzzle OcZsh — White to move"]
+[Site "https://lichess.org/game/Ra1NzqWL/black#76"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 966 · pop 97"]
+[Result "*"]
+[FEN "8/8/2R1pp2/3k2p1/p2P3r/P3K3/1r3PP1/2R5 w - - 4 39"]
+[SetUp "1"]
+
+39. R1c5# *
+
+[Event "Blind Swine Mate — Lichess puzzle lXJfY — Black to move"]
+[Site "https://lichess.org/game/lAATkII9#91"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 959 · pop 97"]
+[Result "*"]
+[FEN "5k2/p3p3/Pp3p2/2pPN2B/2P5/1P2R3/r5r1/4RK2 b - - 0 46"]
+[SetUp "1"]
+
+46... Raf2# *
+
+[Event "Blind Swine Mate — Lichess puzzle E1U0P — Black to move"]
+[Site "https://lichess.org/game/GQzh6GPb#61"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 943 · pop 97"]
+[Result "*"]
+[FEN "6k1/5p2/6p1/3pP2p/3P1P2/2Q5/r5rP/2R1RK2 b - - 1 31"]
+[SetUp "1"]
+
+31... Raf2# *
+
+[Event "Blind Swine Mate — Lichess puzzle mGsQ3 — Black to move"]
+[Site "https://lichess.org/game/64syvVMf#109"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 935 · pop 97"]
+[Result "*"]
+[FEN "8/7R/2p2k2/8/2P5/7P/2r3r1/4RK2 b - - 8 55"]
+[SetUp "1"]
+
+55... Rcf2# *
+
+[Event "Blind Swine Mate — Lichess puzzle MCoUG — White to move"]
+[Site "https://lichess.org/game/atqybfot/black#76"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 933 · pop 97"]
+[Result "*"]
+[FEN "4k3/3R1r2/4p1p1/4P3/4rn1P/p7/K7/3R1B2 w - - 0 39"]
+[SetUp "1"]
+
+39. Rd8+ Ke7 40. R1d7# *
+
+[Event "Blind Swine Mate — Lichess puzzle CZNyJ — Black to move"]
+[Site "https://lichess.org/game/yMDEoxGL#107"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 891 · pop 97"]
+[Result "*"]
+[FEN "8/8/7p/1r2r1k1/1pKR2P1/1PpR4/2P5/8 b - - 3 54"]
+[SetUp "1"]
+
+54... Rec5# *
+
+[Event "Blind Swine Mate — Lichess puzzle K61Xp — Black to move"]
+[Site "https://lichess.org/game/CuXjhxzC#77"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 3"]
+[Black "rated 1922 · pop 96"]
+[Result "*"]
+[FEN "2Q3r1/1P6/3p1k2/P3pp2/8/3BbP2/6rP/5K2 b - - 0 39"]
+[SetUp "1"]
+
+39... Rf2+ 40. Ke1 Rg1+ 41. Bf1 Rgxf1# *
+
+[Event "Blind Swine Mate — Lichess puzzle opnVy — White to move"]
+[Site "https://lichess.org/game/4Zq1yTJe/black#82"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1679 · pop 96"]
+[Result "*"]
+[FEN "8/3R3r/2r1kpb1/1p2p1p1/p3N1P1/P1P2P2/1P6/2KR4 w - - 7 42"]
+[SetUp "1"]
+
+42. Nc5+ Rxc5 43. R1d6# *
+
+[Event "Blind Swine Mate — Lichess puzzle Tnsds — White to move"]
+[Site "https://lichess.org/game/fNe11TdV/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1653 · pop 96"]
+[Result "*"]
+[FEN "4r2k/1p1r1n1n/6p1/q1p1p1P1/p2pP3/P2P3R/BPP2K2/2B4R w - - 0 37"]
+[SetUp "1"]
+
+37. Rxh7+ Kg8 38. Rh8+ Kg7 39. R1h7# *
+
+[Event "Blind Swine Mate — Lichess puzzle IcQUA — White to move"]
+[Site "https://lichess.org/game/4l97jOmU/black#80"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1642 · pop 96"]
+[Result "*"]
+[FEN "4r3/p5R1/1p2r3/8/3B1kpR/2P2p2/1PK5/4q3 w - - 0 41"]
+[SetUp "1"]
+
+41. Rhxg4+ Kf5 42. R7g5# *
+
+[Event "Blind Swine Mate — Lichess puzzle o7Iyf — White to move"]
+[Site "https://lichess.org/game/YHY3X7Q5/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1625 · pop 96"]
+[Result "*"]
+[FEN "6k1/pp3bb1/4q1p1/3pP3/3P4/1r4PQ/5PKR/7R w - - 5 38"]
+[SetUp "1"]
+
+38. Qh8+ Bxh8 39. Rxh8+ Kg7 40. R1h7# *
+
+[Event "Blind Swine Mate — Lichess puzzle wEjPr — Black to move"]
+[Site "https://lichess.org/game/hiHbpGIm#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 3"]
+[Black "rated 1587 · pop 96"]
+[Result "*"]
+[FEN "7k/ppp1P1r1/3p4/1P5q/2P1Ppp1/4b1r1/P1Q1N1BN/1R4RK b - - 0 30"]
+[SetUp "1"]
+
+30... Qxh2+ 31. Kxh2 Rh7+ 32. Bh3 Rhxh3# *
+
+[Event "Blind Swine Mate — Lichess puzzle ncLrI — Black to move"]
+[Site "https://lichess.org/game/n3PBVTsn#79"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1549 · pop 96"]
+[Result "*"]
+[FEN "7r/b3P1k1/2N2p2/pPP5/5pP1/5P1r/8/2RR2K1 b - - 0 40"]
+[SetUp "1"]
+
+40... Rh1+ 41. Kg2 R8h2# *
+
+[Event "Blind Swine Mate — Lichess puzzle fQsIi — Black to move"]
+[Site "https://lichess.org/game/U5S8GQDA#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 3"]
+[Black "rated 1535 · pop 96"]
+[Result "*"]
+[FEN "7r/pp4k1/4p3/3p2r1/3P4/2P1RpP1/PPR2P2/6K1 b - - 1 30"]
+[SetUp "1"]
+
+30... Rgh5 31. Rxf3 Rh1+ 32. Kg2 R8h2# *
+
+[Event "Blind Swine Mate — Lichess puzzle RUxoh — Black to move"]
+[Site "https://lichess.org/game/v2qo9I2f#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1524 · pop 96"]
+[Result "*"]
+[FEN "3rk3/p4p2/1p4p1/2p1PPB1/n1P1K1PP/P1Pr4/2R5/2R5 b - - 2 37"]
+[SetUp "1"]
+
+37... Nxc3+ 38. Rxc3 R8d4# *
+
+[Event "Blind Swine Mate — Lichess puzzle EkWvm — White to move"]
+[Site "https://lichess.org/game/DVEOJ0PD/black#46"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1484 · pop 96"]
+[Result "*"]
+[FEN "r3q1k1/pp3r2/4p1pR/3pP3/b1pP4/P1P5/2PBKPP1/7R w - - 0 24"]
+[SetUp "1"]
+
+24. Rh8+ Kg7 25. R1h7# *
+
+[Event "Blind Swine Mate — Lichess puzzle FkfG9 — Black to move"]
+[Site "https://lichess.org/game/a8shYKf6#63"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1482 · pop 96"]
+[Result "*"]
+[FEN "8/2b2rkp/p3Q1p1/1p2p3/4N2q/P5PP/1PP3K1/3RRr2 b - - 2 32"]
+[SetUp "1"]
+
+32... Qxe4+ 33. Rxe4 R7f2# *
+
+[Event "Blind Swine Mate — Lichess puzzle 42JbW — White to move"]
+[Site "https://lichess.org/game/6QCm18MH/black#76"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1418 · pop 96"]
+[Result "*"]
+[FEN "4r2k/p4p1r/2p2p2/2p2P2/P2b3R/1P1P2PR/2P3KP/2q2B2 w - - 0 39"]
+[SetUp "1"]
+
+39. Rxh7+ Kg8 40. Rh8+ Kg7 41. R3h7# *
+
+[Event "Blind Swine Mate — Lichess puzzle 81mTh — Black to move"]
+[Site "https://lichess.org/game/ax9eGHiq#53"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 3"]
+[Black "rated 1408 · pop 96"]
+[Result "*"]
+[FEN "2k4r/ppp5/5p2/3q4/5Q2/P2P1NRr/4PP1P/R6K b - - 0 27"]
+[SetUp "1"]
+
+27... Rxh2+ 28. Kg1 Rh1+ 29. Kg2 R8h2# *
+
+[Event "Blind Swine Mate — Lichess puzzle O889q — Black to move"]
+[Site "https://lichess.org/game/7osRdS8r#57"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1378 · pop 96"]
+[Result "*"]
+[FEN "2r3k1/1p4pp/p3bp2/4p3/4P1PP/1P1KBP2/P1r5/2R2R2 b - - 3 29"]
+[SetUp "1"]
+
+29... R8c3# *
+
+[Event "Blind Swine Mate — Lichess puzzle oN0PU — White to move"]
+[Site "https://lichess.org/game/Ilkq48KL/black#78"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1368 · pop 96"]
+[Result "*"]
+[FEN "3r4/p5p1/3r1nk1/2p2R1R/P1Bb1PP1/3P1K2/8/8 w - - 8 40"]
+[SetUp "1"]
+
+40. Rfg5# *
+
+[Event "Blind Swine Mate — Lichess puzzle RTM5n — Black to move"]
+[Site "https://lichess.org/game/g5IVCWAN#61"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 4"]
+[Black "rated 1296 · pop 96"]
+[Result "*"]
+[FEN "1r4k1/3npp2/B2p2p1/3P2Pp/n2QPP1P/2P3R1/1r6/K1NR4 b - - 0 31"]
+[SetUp "1"]
+
+31... Rb1+ 32. Ka2 R8b2+ 33. Ka3 Ra1+ 34. Na2 Raxa2# *
+
+[Event "Blind Swine Mate — Lichess puzzle pPFC4 — White to move"]
+[Site "https://lichess.org/game/F1hRoIeG/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1296 · pop 96"]
+[Result "*"]
+[FEN "2r3Rr/1p2k3/4p3/pP1pP2q/Pb1P3P/4P3/5KQ1/6R1 w - - 0 37"]
+[SetUp "1"]
+
+37. Qg7+ Qf7+ 38. Qxf7+ Kxf7 39. R1g7# *
+
+[Event "Blind Swine Mate — Lichess puzzle zSYCS — Black to move"]
+[Site "https://lichess.org/game/E1U3dtar#85"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1272 · pop 96"]
+[Result "*"]
+[FEN "3R4/1p3pp1/6kp/1P3n2/2pN4/2P3B1/3r2rP/4RK2 b - - 12 43"]
+[SetUp "1"]
+
+43... Nxg3+ 44. hxg3 Rdf2# *
+
+[Event "Blind Swine Mate — Lichess puzzle UNPGF — White to move"]
+[Site "https://lichess.org/game/09BC25BE/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1269 · pop 96"]
+[Result "*"]
+[FEN "6R1/2pbbk1p/8/3P1p2/1P2pq2/p1B1N3/P5RP/7K w - - 2 36"]
+[SetUp "1"]
+
+36. R2g7# *
+
+[Event "Blind Swine Mate — Lichess puzzle qKaE4 — White to move"]
+[Site "https://lichess.org/game/KORlJlni/black#56"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1264 · pop 96"]
+[Result "*"]
+[FEN "7r/R2N2pp/2pn1p2/1k2p3/R3P3/1r6/4KPPP/8 w - - 0 29"]
+[SetUp "1"]
+
+29. R7a5# *
+
+[Event "Blind Swine Mate — Lichess puzzle cPy1y — Black to move"]
+[Site "https://lichess.org/game/fy5yshl7#51"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1256 · pop 96"]
+[Result "*"]
+[FEN "7r/p2Rb2r/5pk1/5p2/5B2/5PP1/PP3P2/2R3K1 b - - 0 26"]
+[SetUp "1"]
+
+26... Rh1+ 27. Kg2 R8h2# *

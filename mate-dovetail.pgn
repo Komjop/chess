@@ -1,0 +1,1319 @@
+[Event "Dovetail Mate — Lichess puzzle PZM54 — Black to move"]
+[Site "https://lichess.org/game/emV8WN3G#127"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1759 · pop 100"]
+[Result "*"]
+[FEN "4Q3/3P1Kpk/8/p1q5/8/P7/1P3P2/8 b - - 12 64"]
+[SetUp "1"]
+
+64... Qf5+ 65. Ke7 Qf6# *
+
+[Event "Dovetail Mate — Lichess puzzle aIrvF — White to move"]
+[Site "https://lichess.org/game/XhwCY5td/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1506 · pop 100"]
+[Result "*"]
+[FEN "r1R5/3Pkppp/4p3/p3qn2/8/8/3B1PPP/3K4 w - - 0 34"]
+[SetUp "1"]
+
+34. d8=Q# *
+
+[Event "Dovetail Mate — Lichess puzzle OIJCM — White to move"]
+[Site "https://lichess.org/game/HuUNRRBh/black#38"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1454 · pop 100"]
+[Result "*"]
+[FEN "r1b4r/pp1k3p/2p2P2/3p3Q/4p3/1Pq3P1/P1P4P/R4RK1 w - - 1 20"]
+[SetUp "1"]
+
+20. Qf7+ Kd6 21. Qe7# *
+
+[Event "Dovetail Mate — Lichess puzzle QDJGk — White to move"]
+[Site "https://lichess.org/game/nXNUSG9M/black#80"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1453 · pop 100"]
+[Result "*"]
+[FEN "8/5p2/p3q1p1/1p2kp2/8/1PP4P/KP3QP1/8 w - - 5 41"]
+[SetUp "1"]
+
+41. Qd4# *
+
+[Event "Dovetail Mate — Lichess puzzle nG20C — Black to move"]
+[Site "https://lichess.org/game/1fEAn0Pl#83"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1415 · pop 100"]
+[Result "*"]
+[FEN "8/3Q3p/2PK1pk1/8/4P3/2q5/8/8 b - - 12 42"]
+[SetUp "1"]
+
+42... Qe5# *
+
+[Event "Dovetail Mate — Lichess puzzle MwuyV — Black to move"]
+[Site "https://lichess.org/game/BPANJ35Z#139"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1412 · pop 100"]
+[Result "*"]
+[FEN "8/1Q6/PK1p4/3Pp1k1/4P1p1/2q5/8/8 b - - 9 70"]
+[SetUp "1"]
+
+70... Qc5# *
+
+[Event "Dovetail Mate — Lichess puzzle ApLhK — White to move"]
+[Site "https://lichess.org/game/3az5FfaC/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1333 · pop 100"]
+[Result "*"]
+[FEN "4r3/8/pq2P2p/5kp1/1P1rR3/2Q4P/5P2/5K2 w - - 0 38"]
+[SetUp "1"]
+
+38. Qf3+ Kg6 39. Qf7# *
+
+[Event "Dovetail Mate — Lichess puzzle CvM1W — Black to move"]
+[Site "https://lichess.org/game/689PN1Rh#39"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1183 · pop 100"]
+[Result "*"]
+[FEN "N1b5/pp2kpp1/7p/8/3QK3/4P3/P4qPP/5B1R b - - 0 20"]
+[SetUp "1"]
+
+20... Qf5# *
+
+[Event "Dovetail Mate — Lichess puzzle 9r2JV — White to move"]
+[Site "https://lichess.org/game/ClwGzfCI/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1153 · pop 100"]
+[Result "*"]
+[FEN "2Q5/p1p3kp/6p1/3P1p1n/1B1b4/4q1P1/PP4BP/7K w - - 5 28"]
+[SetUp "1"]
+
+28. Qf8# *
+
+[Event "Dovetail Mate — Lichess puzzle 5lWg6 — White to move"]
+[Site "https://lichess.org/game/zH9vVvG5/black#56"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1151 · pop 100"]
+[Result "*"]
+[FEN "8/p4p2/5kp1/8/4Q3/P7/1r3qPP/4R2K w - - 0 29"]
+[SetUp "1"]
+
+29. Qe5# *
+
+[Event "Dovetail Mate — Lichess puzzle CnBAa — White to move"]
+[Site "https://lichess.org/game/ueQE6BG8/black#78"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1145 · pop 100"]
+[Result "*"]
+[FEN "1r4r1/pk4P1/4Q3/q2Pp3/8/1pN5/1P4K1/8 w - - 2 40"]
+[SetUp "1"]
+
+40. Qc6# *
+
+[Event "Dovetail Mate — Lichess puzzle vwlfE — White to move"]
+[Site "https://lichess.org/game/1601GMX6/black#78"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1142 · pop 100"]
+[Result "*"]
+[FEN "8/6Qp/2p2p2/3pqk2/8/KP5P/P1r5/8 w - - 2 40"]
+[SetUp "1"]
+
+40. Qg4# *
+
+[Event "Dovetail Mate — Lichess puzzle xkDVX — White to move"]
+[Site "https://lichess.org/game/SeWoFFXl/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1123 · pop 100"]
+[Result "*"]
+[FEN "r7/pp1b3Q/1q1P1kp1/5p2/8/3p4/PP4PP/R6K w - - 0 28"]
+[SetUp "1"]
+
+28. Qe7# *
+
+[Event "Dovetail Mate — Lichess puzzle z0a9z — Black to move"]
+[Site "https://lichess.org/game/8qyWucks#69"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1122 · pop 100"]
+[Result "*"]
+[FEN "3Q1rk1/2Q2pp1/1Bp5/3p3p/8/PK6/1P3P1P/2q5 b - - 0 35"]
+[SetUp "1"]
+
+35... Qc4# *
+
+[Event "Dovetail Mate — Lichess puzzle yzRo5 — Black to move"]
+[Site "https://lichess.org/game/6zPIhgd1#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1103 · pop 100"]
+[Result "*"]
+[FEN "3q2k1/1p3pp1/p6p/5P1P/2Q4R/2P5/PPK5/4r3 b - - 2 33"]
+[SetUp "1"]
+
+33... Qd1# *
+
+[Event "Dovetail Mate — Lichess puzzle MzKIT — Black to move"]
+[Site "https://lichess.org/game/gaWMUU5s#81"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1099 · pop 100"]
+[Result "*"]
+[FEN "6k1/p3b3/4P2p/1b1P1Q1P/1P1q4/P4RK1/6P1/8 b - - 4 41"]
+[SetUp "1"]
+
+41... Qh4# *
+
+[Event "Dovetail Mate — Lichess puzzle Rbu2n — Black to move"]
+[Site "https://lichess.org/game/Ym8rsJYO#45"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1088 · pop 100"]
+[Result "*"]
+[FEN "r5k1/pp3p1p/2p3p1/3bB3/2BP1P2/2P3q1/P1PQK3/4R3 b - - 8 23"]
+[SetUp "1"]
+
+23... Qf3# *
+
+[Event "Dovetail Mate — Lichess puzzle OfkOz — White to move"]
+[Site "https://lichess.org/game/6iTZ94na/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1074 · pop 100"]
+[Result "*"]
+[FEN "5b2/pp1Q4/2pqP1kp/6p1/3P4/7K/6P1/8 w - - 0 37"]
+[SetUp "1"]
+
+37. Qf7# *
+
+[Event "Dovetail Mate — Lichess puzzle siaXw — White to move"]
+[Site "https://lichess.org/game/nP7DcTpg/black#132"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1073 · pop 100"]
+[Result "*"]
+[FEN "8/8/8/3Q4/6K1/8/3bk3/4q3 w - - 3 67"]
+[SetUp "1"]
+
+67. Qf3# *
+
+[Event "Dovetail Mate — Lichess puzzle UF4ox — White to move"]
+[Site "https://lichess.org/game/V0HOG191/black#98"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1066 · pop 100"]
+[Result "*"]
+[FEN "8/5p1p/5kp1/2Q5/3P4/p2K3P/1q3PP1/8 w - - 0 50"]
+[SetUp "1"]
+
+50. Qe5# *
+
+[Event "Dovetail Mate — Lichess puzzle DxV3G — White to move"]
+[Site "https://lichess.org/game/h91E0F2D/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1034 · pop 100"]
+[Result "*"]
+[FEN "5Q2/2b3pp/4p3/3pk3/2n5/P5PP/1P3P1K/3q4 w - - 2 36"]
+[SetUp "1"]
+
+36. Qf4# *
+
+[Event "Dovetail Mate — Lichess puzzle NOLx8 — Black to move"]
+[Site "https://lichess.org/game/n4HktpKD#81"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1007 · pop 100"]
+[Result "*"]
+[FEN "8/ppQ5/k7/4P3/2KP4/2P1B3/4NP2/1q6 b - - 6 41"]
+[SetUp "1"]
+
+41... Qb5# *
+
+[Event "Dovetail Mate — Lichess puzzle LyT0B — White to move"]
+[Site "https://lichess.org/game/E2QiXt8n/black#116"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 976 · pop 100"]
+[Result "*"]
+[FEN "8/8/4p3/3pk3/1Q6/P2p2K1/P4P2/7q w - - 20 59"]
+[SetUp "1"]
+
+59. Qf4# *
+
+[Event "Dovetail Mate — Lichess puzzle EMZnF — White to move"]
+[Site "https://lichess.org/game/RzRt4mks/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 964 · pop 100"]
+[Result "*"]
+[FEN "3R4/p1r3kp/4q1p1/1p3p2/8/Q5P1/P4P1P/6K1 w - - 1 36"]
+[SetUp "1"]
+
+36. Qf8# *
+
+[Event "Dovetail Mate — Lichess puzzle 1uLL4 — Black to move"]
+[Site "https://lichess.org/game/rLjzZHEH#79"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 962 · pop 100"]
+[Result "*"]
+[FEN "4R3/p4pkp/2Q3p1/3p4/1P6/PP4P1/4p1KP/3q4 b - - 3 40"]
+[SetUp "1"]
+
+40... Qf1# *
+
+[Event "Dovetail Mate — Lichess puzzle FySVc — Black to move"]
+[Site "https://lichess.org/game/vYhSzXLW#109"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 960 · pop 100"]
+[Result "*"]
+[FEN "6q1/4Q3/2k2P2/p3PK1p/P7/8/8/8 b - - 6 55"]
+[SetUp "1"]
+
+55... Qg4# *
+
+[Event "Dovetail Mate — Lichess puzzle k5Niu — White to move"]
+[Site "https://lichess.org/game/JB3tH4ca/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 958 · pop 100"]
+[Result "*"]
+[FEN "5r2/pp2qk2/7p/2p5/4B3/3P2Q1/PP6/6K1 w - - 0 37"]
+[SetUp "1"]
+
+37. Qg6# *
+
+[Event "Dovetail Mate — Lichess puzzle 8tznC — Black to move"]
+[Site "https://lichess.org/game/9xR7iJLA#63"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 957 · pop 100"]
+[Result "*"]
+[FEN "8/R4p1p/4p1pk/1q6/1p1QPP2/6P1/P5KP/r4R2 b - - 0 32"]
+[SetUp "1"]
+
+32... Qxf1# *
+
+[Event "Dovetail Mate — Lichess puzzle bRCgG — White to move"]
+[Site "https://lichess.org/game/nqjYWwVG/black#90"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 956 · pop 100"]
+[Result "*"]
+[FEN "8/pp6/7Q/2P1kp2/1P2p3/5q2/P4P1K/8 w - - 1 46"]
+[SetUp "1"]
+
+46. Qd6# *
+
+[Event "Dovetail Mate — Lichess puzzle RFzds — Black to move"]
+[Site "https://lichess.org/game/HqbUZjhK#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 954 · pop 100"]
+[Result "*"]
+[FEN "6k1/p4ppp/8/3Q1q2/8/6P1/P1PR2KP/1r6 b - - 2 30"]
+[SetUp "1"]
+
+30... Qf1# *
+
+[Event "Dovetail Mate — Lichess puzzle 2sLTB — Black to move"]
+[Site "https://lichess.org/game/MpbGBBNG#71"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 946 · pop 100"]
+[Result "*"]
+[FEN "5k2/p5p1/1q5p/3PK3/4Q3/8/6PP/8 b - - 6 36"]
+[SetUp "1"]
+
+36... Qf6# *
+
+[Event "Dovetail Mate — Lichess puzzle 7NYC5 — Black to move"]
+[Site "https://lichess.org/game/eGfsSdQ5#119"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 946 · pop 100"]
+[Result "*"]
+[FEN "4Q3/3PK1pk/1q4p1/8/5PP1/7P/8/8 b - - 14 60"]
+[SetUp "1"]
+
+60... Qf6# *
+
+[Event "Dovetail Mate — Lichess puzzle tLgxq — Black to move"]
+[Site "https://lichess.org/game/Xrh59r7I#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 932 · pop 100"]
+[Result "*"]
+[FEN "3r4/pp4B1/1np3p1/7k/1QP1P2P/1P5q/P3KP2/4R3 b - - 3 33"]
+[SetUp "1"]
+
+33... Qd3# *
+
+[Event "Dovetail Mate — Lichess puzzle eNQKZ — White to move"]
+[Site "https://lichess.org/game/PvEm2WgC/black#84"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 928 · pop 100"]
+[Result "*"]
+[FEN "1R6/pp1r1kpp/5r2/2P2b2/1P2Q3/7q/P4R1P/5NK1 w - - 0 43"]
+[SetUp "1"]
+
+43. Qe8# *
+
+[Event "Dovetail Mate — Lichess puzzle ksdpk — White to move"]
+[Site "https://lichess.org/game/mucyoiEO/black#120"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 926 · pop 100"]
+[Result "*"]
+[FEN "8/4Q3/8/3r1p2/2pk4/6P1/3r1PK1/8 w - - 10 61"]
+[SetUp "1"]
+
+61. Qe3# *
+
+[Event "Dovetail Mate — Lichess puzzle baQt7 — White to move"]
+[Site "https://lichess.org/game/ioctCsma/black#118"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 915 · pop 100"]
+[Result "*"]
+[FEN "8/8/4r1p1/p2rk2p/7P/6PK/5Q2/8 w - - 34 60"]
+[SetUp "1"]
+
+60. Qf4# *
+
+[Event "Dovetail Mate — Lichess puzzle BcSGg — White to move"]
+[Site "https://lichess.org/game/KgrUr4Xo/black#78"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 903 · pop 100"]
+[Result "*"]
+[FEN "Q7/6kp/6p1/2B2p2/3Pb3/2P3b1/7r/6K1 w - - 2 40"]
+[SetUp "1"]
+
+40. Qf8# *
+
+[Event "Dovetail Mate — Lichess puzzle bVg4A — White to move"]
+[Site "https://lichess.org/game/pbRDBPvy/black#94"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 900 · pop 100"]
+[Result "*"]
+[FEN "6Q1/8/p4b1p/Pp2pk2/1Pp5/2r4P/8/6K1 w - - 5 48"]
+[SetUp "1"]
+
+48. Qg4# *
+
+[Event "Dovetail Mate — Lichess puzzle 0nact — White to move"]
+[Site "https://lichess.org/game/YRwU8iml/black#64"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 896 · pop 100"]
+[Result "*"]
+[FEN "4r3/p3kp1p/1n5Q/5p2/2p5/7P/P1q2PP1/3R2K1 w - - 6 33"]
+[SetUp "1"]
+
+33. Qd6# *
+
+[Event "Dovetail Mate — Lichess puzzle MFLqA — White to move"]
+[Site "https://lichess.org/game/tqZy6nBM/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 895 · pop 100"]
+[Result "*"]
+[FEN "6r1/5pk1/3Q4/3pp3/8/P3PN1R/6q1/3K1b2 w - - 4 34"]
+[SetUp "1"]
+
+34. Qh6# *
+
+[Event "Dovetail Mate — Lichess puzzle RQM4Z — White to move"]
+[Site "https://lichess.org/game/rtrDganZ/black#118"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 875 · pop 100"]
+[Result "*"]
+[FEN "8/8/p2rp3/Q4p2/1prk1P2/3p2K1/6P1/8 w - - 2 60"]
+[SetUp "1"]
+
+60. Qe5# *
+
+[Event "Dovetail Mate — Lichess puzzle WpGPN — Black to move"]
+[Site "https://lichess.org/game/BPrqK8vW#53"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 869 · pop 100"]
+[Result "*"]
+[FEN "2r3k1/p2p2pp/4p3/1bPpPp2/1PqN1P2/P5P1/2QR2KP/8 b - - 4 27"]
+[SetUp "1"]
+
+27... Qf1# *
+
+[Event "Dovetail Mate — Lichess puzzle Qjj3k — Black to move"]
+[Site "https://lichess.org/game/8lyJSYKY#83"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 864 · pop 100"]
+[Result "*"]
+[FEN "2n2q2/2k1B1RQ/3p4/1PpP2P1/2P5/6P1/6KP/r7 b - - 2 42"]
+[SetUp "1"]
+
+42... Qf1# *
+
+[Event "Dovetail Mate — Lichess puzzle DZmAp — White to move"]
+[Site "https://lichess.org/game/nck7d78W/black#84"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 857 · pop 100"]
+[Result "*"]
+[FEN "5Q2/8/p5p1/1p2p2p/3pk3/1P5P/1Pq3PK/8 w - - 8 43"]
+[SetUp "1"]
+
+43. Qf3# *
+
+[Event "Dovetail Mate — Lichess puzzle L1CDo — White to move"]
+[Site "https://lichess.org/game/2QGE4SyG/black#82"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 856 · pop 100"]
+[Result "*"]
+[FEN "3r4/2pk2p1/Q4p2/2q1pP1p/P3P1bP/6P1/8/7K w - - 1 42"]
+[SetUp "1"]
+
+42. Qe6# *
+
+[Event "Dovetail Mate — Lichess puzzle csbKa — White to move"]
+[Site "https://lichess.org/game/YDSWVuKT/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 855 · pop 100"]
+[Result "*"]
+[FEN "8/3r1p2/4bk2/2Q5/7P/6P1/1P1r2PK/8 w - - 3 36"]
+[SetUp "1"]
+
+36. Qg5# *
+
+[Event "Dovetail Mate — Lichess puzzle 3Bhm2 — Black to move"]
+[Site "https://lichess.org/game/VrXpqr2t#107"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 825 · pop 100"]
+[Result "*"]
+[FEN "3k1q2/2p5/1p1p2Q1/pP1Pp1KP/P1P1P3/8/8/8 b - - 22 54"]
+[SetUp "1"]
+
+54... Qf4# *
+
+[Event "Dovetail Mate — Lichess puzzle L5NeP — White to move"]
+[Site "https://lichess.org/game/jwd7cRjL/black#86"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 779 · pop 100"]
+[Result "*"]
+[FEN "8/1p1q2p1/pk5p/4Qp1P/3P4/8/5PP1/6K1 w - - 1 44"]
+[SetUp "1"]
+
+44. Qc5# *
+
+[Event "Dovetail Mate — Lichess puzzle 4OYsa — White to move"]
+[Site "https://lichess.org/game/jL93rCFC/black#100"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 761 · pop 100"]
+[Result "*"]
+[FEN "5Q2/8/6p1/6kp/3P4/2P1K3/8/3q4 w - - 4 51"]
+[SetUp "1"]
+
+51. Qf4# *
+
+[Event "Dovetail Mate — Lichess puzzle lTiRu — White to move"]
+[Site "https://lichess.org/game/2qpKyxx2/black#68"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1564 · pop 99"]
+[Result "*"]
+[FEN "4r3/r2qk3/7Q/6p1/ppPp2P1/3P4/PP4KP/5R2 w - - 0 35"]
+[SetUp "1"]
+
+35. Qf6# *
+
+[Event "Dovetail Mate — Lichess puzzle Op5nt — White to move"]
+[Site "https://lichess.org/game/4PAtFq3o/black#48"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 999 · pop 99"]
+[Result "*"]
+[FEN "r1b2r2/pp1qbk2/2p3pQ/5p2/7P/1P1P4/1PP2P2/R3K1R1 w Q - 0 25"]
+[SetUp "1"]
+
+25. Qxg6# *
+
+[Event "Dovetail Mate — Lichess puzzle doT5N — Black to move"]
+[Site "https://lichess.org/game/uTucp1Cm#95"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 923 · pop 99"]
+[Result "*"]
+[FEN "8/6k1/3p2p1/3Pp3/1Pp5/2P4q/4KP2/4Q3 b - - 5 48"]
+[SetUp "1"]
+
+48... Qd3# *
+
+[Event "Dovetail Mate — Lichess puzzle prKrX — White to move"]
+[Site "https://lichess.org/game/IIKRV1YL/black#80"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 884 · pop 99"]
+[Result "*"]
+[FEN "r1b1q3/1pk5/p3p3/8/3QN3/5PP1/PP4K1/8 w - - 1 41"]
+[SetUp "1"]
+
+41. Qd6# *
+
+[Event "Dovetail Mate — Lichess puzzle WCOhj — White to move"]
+[Site "https://lichess.org/game/eOTaJvkj/black#24"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1575 · pop 98"]
+[Result "*"]
+[FEN "rn1q2nr/pppkp3/6Q1/3p2bp/3P3R/2P2P2/PP3P2/RN2KB2 w Q - 2 13"]
+[SetUp "1"]
+
+13. Bh3+ e6 14. Qxe6# *
+
+[Event "Dovetail Mate — Lichess puzzle smNUG — White to move"]
+[Site "https://lichess.org/game/O4BvMl6n/black#88"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1250 · pop 98"]
+[Result "*"]
+[FEN "1R6/5p1p/q3p1p1/3pk3/7P/6P1/3Q1PK1/r7 w - - 2 45"]
+[SetUp "1"]
+
+45. Qf4# *
+
+[Event "Dovetail Mate — Lichess puzzle T7Kyh — White to move"]
+[Site "https://lichess.org/game/j2kqnUiM/black#48"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1249 · pop 98"]
+[Result "*"]
+[FEN "1k6/p6p/1p4n1/2b1n3/4b3/7Q/PP3rPP/3R3K w - - 4 25"]
+[SetUp "1"]
+
+25. Rd8+ Kb7 26. Qc8# *
+
+[Event "Dovetail Mate — Lichess puzzle iKX6v — Black to move"]
+[Site "https://lichess.org/game/dhaKvgna#81"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1202 · pop 98"]
+[Result "*"]
+[FEN "7Q/p5P1/8/5p2/2N1k3/1P6/PKp5/6r1 b - - 0 41"]
+[SetUp "1"]
+
+41... c1=Q# *
+
+[Event "Dovetail Mate — Lichess puzzle aGswM — Black to move"]
+[Site "https://lichess.org/game/pOtZ5eo3#81"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1157 · pop 98"]
+[Result "*"]
+[FEN "1q2r2k/2R3p1/2Q1P2p/2KB4/8/4P1P1/8/4b3 b - - 5 41"]
+[SetUp "1"]
+
+41... Qb4# *
+
+[Event "Dovetail Mate — Lichess puzzle Kjiyh — Black to move"]
+[Site "https://lichess.org/game/Ry8oKU1X#63"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1084 · pop 98"]
+[Result "*"]
+[FEN "1r6/p2k1pbp/3Pp1p1/1P4P1/1p3P1P/1P5N/3KQ3/q2RR3 b - - 2 32"]
+[SetUp "1"]
+
+32... Qc3# *
+
+[Event "Dovetail Mate — Lichess puzzle RUQZE — Black to move"]
+[Site "https://lichess.org/game/CHWOuwxY#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1062 · pop 98"]
+[Result "*"]
+[FEN "7r/2R2pk1/3P1bp1/1pQ1p3/b3P2q/4BB2/5PP1/5K2 b - - 6 37"]
+[SetUp "1"]
+
+37... Qh1+ 38. Ke2 Qd1# *
+
+[Event "Dovetail Mate — Lichess puzzle ulifE — Black to move"]
+[Site "https://lichess.org/game/df4X1J2L#173"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 996 · pop 98"]
+[Result "*"]
+[FEN "8/5q2/8/4P3/3PK2R/6P1/5Pk1/8 b - - 6 87"]
+[SetUp "1"]
+
+87... Qf3# *
+
+[Event "Dovetail Mate — Lichess puzzle jg1Tc — Black to move"]
+[Site "https://lichess.org/game/18ABe95k#85"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 987 · pop 98"]
+[Result "*"]
+[FEN "6Q1/2p4p/1b1p3k/3P4/2P3R1/6KP/P3N3/5q2 b - - 6 43"]
+[SetUp "1"]
+
+43... Qf2# *
+
+[Event "Dovetail Mate — Lichess puzzle O44zW — Black to move"]
+[Site "https://lichess.org/game/FgECfXgh#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 947 · pop 98"]
+[Result "*"]
+[FEN "1k6/5B2/p4P2/1pp1P3/2p4P/7q/PP2KP2/4R3 b - - 4 30"]
+[SetUp "1"]
+
+30... Qd3# *
+
+[Event "Dovetail Mate — Lichess puzzle WUWXj — White to move"]
+[Site "https://lichess.org/game/0QAV1hUW/black#62"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 931 · pop 98"]
+[Result "*"]
+[FEN "8/1pp5/6kp/p3q1p1/PbB5/3P1QP1/1P4PK/8 w - - 3 32"]
+[SetUp "1"]
+
+32. Qf7# *
+
+[Event "Dovetail Mate — Lichess puzzle 9woHD — Black to move"]
+[Site "https://lichess.org/game/ccgAe91l#93"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 929 · pop 98"]
+[Result "*"]
+[FEN "8/2k5/P1Pp3p/2bPp2P/4Pp2/4qPp1/1KB3P1/1Q3R2 b - - 8 47"]
+[SetUp "1"]
+
+47... Qa3# *
+
+[Event "Dovetail Mate — Lichess puzzle Cwu3a — Black to move"]
+[Site "https://lichess.org/game/lVKDu2Aq#85"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 922 · pop 98"]
+[Result "*"]
+[FEN "3r2k1/5pp1/8/3P3p/4QP2/4R1P1/P3p1KP/3q4 b - - 3 43"]
+[SetUp "1"]
+
+43... Qf1# *
+
+[Event "Dovetail Mate — Lichess puzzle QrdE6 — Black to move"]
+[Site "https://lichess.org/game/fQpXLgOH#89"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 829 · pop 98"]
+[Result "*"]
+[FEN "k3q3/pp1R1p2/8/PP1Q4/2PK2P1/7r/8/8 b - - 4 45"]
+[SetUp "1"]
+
+45... Qe3# *
+
+[Event "Dovetail Mate — Lichess puzzle BaolV — White to move"]
+[Site "https://lichess.org/game/r5PISbOe/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1730 · pop 97"]
+[Result "*"]
+[FEN "4r3/3qkp2/7Q/4p3/1p6/7P/5BP1/6K1 w - - 5 38"]
+[SetUp "1"]
+
+38. Bh4+ f6 39. Qxf6# *
+
+[Event "Dovetail Mate — Lichess puzzle dmPkH — White to move"]
+[Site "https://lichess.org/game/BXWkUtup/black#68"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1512 · pop 97"]
+[Result "*"]
+[FEN "8/1p6/p2Qpkp1/P2q3p/1P5P/6P1/5P2/6K1 w - - 2 35"]
+[SetUp "1"]
+
+35. Qf8+ Ke5 36. Qf4# *
+
+[Event "Dovetail Mate — Lichess puzzle Rju7M — Black to move"]
+[Site "https://lichess.org/game/rzd1GAt5#51"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1494 · pop 97"]
+[Result "*"]
+[FEN "4r2k/p6p/6p1/3Q4/7P/2q5/Pb3KP1/3R1R2 b - - 5 26"]
+[SetUp "1"]
+
+26... Qe3# *
+
+[Event "Dovetail Mate — Lichess puzzle KhND9 — Black to move"]
+[Site "https://lichess.org/game/QXt16oJv#115"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1494 · pop 97"]
+[Result "*"]
+[FEN "3Q4/2PK1pk1/6p1/7p/2q4P/6P1/5P2/8 b - - 22 58"]
+[SetUp "1"]
+
+58... Qe6# *
+
+[Event "Dovetail Mate — Lichess puzzle ALvfS — White to move"]
+[Site "https://lichess.org/game/58Wg5svF/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1150 · pop 97"]
+[Result "*"]
+[FEN "4r3/1p2kp2/2p4Q/p1Pn4/1q6/5NP1/P1B2P1P/6K1 w - - 1 28"]
+[SetUp "1"]
+
+28. Qd6# *
+
+[Event "Dovetail Mate — Lichess puzzle R3zVJ — White to move"]
+[Site "https://lichess.org/game/a0nHQTo6/black#124"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1131 · pop 97"]
+[Result "*"]
+[FEN "8/8/4p3/Q7/P3pk1P/5q2/8/4K3 w - - 1 63"]
+[SetUp "1"]
+
+63. Qg5# *
+
+[Event "Dovetail Mate — Lichess puzzle VcCUe — Black to move"]
+[Site "https://lichess.org/game/HvCcTHrz#69"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1101 · pop 97"]
+[Result "*"]
+[FEN "3r4/1Q3p1k/4n1p1/qN5p/P7/1P3P2/2R3PP/5K2 b - - 2 35"]
+[SetUp "1"]
+
+35... Rd1+ 36. Kf2 Qe1# *
+
+[Event "Dovetail Mate — Lichess puzzle eKwmj — White to move"]
+[Site "https://lichess.org/game/54IsiE8y/black#106"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1059 · pop 97"]
+[Result "*"]
+[FEN "5Q2/8/6b1/3B2kp/1p2p3/2q1P3/8/5K2 w - - 6 54"]
+[SetUp "1"]
+
+54. Qf4# *
+
+[Event "Dovetail Mate — Lichess puzzle S5M28 — White to move"]
+[Site "https://lichess.org/game/9gVMjg5f/black#84"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 997 · pop 97"]
+[Result "*"]
+[FEN "3Q4/1p5p/p5p1/2P1kp2/4p3/1q5P/5PK1/8 w - - 6 43"]
+[SetUp "1"]
+
+43. Qd6# *
+
+[Event "Dovetail Mate — Lichess puzzle 6OTsE — Black to move"]
+[Site "https://lichess.org/game/diB8D77c#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 981 · pop 97"]
+[Result "*"]
+[FEN "7Q/3b3p/4p3/3P1p2/5kP1/q4P2/2PK4/3R1B1R b - - 0 30"]
+[SetUp "1"]
+
+30... Qe3# *
+
+[Event "Dovetail Mate — Lichess puzzle OFSmP — Black to move"]
+[Site "https://lichess.org/game/XevKxygh#77"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 972 · pop 97"]
+[Result "*"]
+[FEN "8/1Q3ppk/7p/8/4PK2/5P1P/1P4q1/8 b - - 0 39"]
+[SetUp "1"]
+
+39... Qg5# *
+
+[Event "Dovetail Mate — Lichess puzzle yibq8 — Black to move"]
+[Site "https://lichess.org/game/PulRyrW2#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 928 · pop 97"]
+[Result "*"]
+[FEN "1k6/2p4p/4p1pP/2q1BP2/5P2/1P1Qb1P1/PK6/8 b - - 0 30"]
+[SetUp "1"]
+
+30... Qc1# *
+
+[Event "Dovetail Mate — Lichess puzzle 5SoLu — Black to move"]
+[Site "https://lichess.org/game/WNJ4aZEd#61"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 924 · pop 97"]
+[Result "*"]
+[FEN "4r2k/pp4p1/7p/8/6QP/2q1B3/5KP1/1b1R1B1R b - - 0 31"]
+[SetUp "1"]
+
+31... Qxe3# *
+
+[Event "Dovetail Mate — Lichess puzzle T3zrH — Black to move"]
+[Site "https://lichess.org/game/XupcoV6U#97"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 916 · pop 97"]
+[Result "*"]
+[FEN "8/R7/6pk/7p/P1B4q/1P2PK2/5P2/8 b - - 0 49"]
+[SetUp "1"]
+
+49... Qg4# *
+
+[Event "Dovetail Mate — Lichess puzzle UIKOz — White to move"]
+[Site "https://lichess.org/game/5UNNat54/black#80"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 896 · pop 97"]
+[Result "*"]
+[FEN "5Q2/8/4p3/p2qk3/8/6PP/7K/8 w - - 4 41"]
+[SetUp "1"]
+
+41. Qf4# *
+
+[Event "Dovetail Mate — Lichess puzzle 2xmNR — White to move"]
+[Site "https://lichess.org/game/gEfFbtQE/black#64"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 875 · pop 97"]
+[Result "*"]
+[FEN "r7/1pp5/4P1p1/pP1P1bk1/3Q4/K7/P3q3/7R w - - 2 33"]
+[SetUp "1"]
+
+33. Qh4# *
+
+[Event "Dovetail Mate — Lichess puzzle Yae6P — White to move"]
+[Site "https://lichess.org/game/Gjh5hU8w/black#96"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 868 · pop 97"]
+[Result "*"]
+[FEN "5Q2/6p1/3rr1kp/4p3/3pP3/3P3P/2P3PK/8 w - - 26 49"]
+[SetUp "1"]
+
+49. Qf5# *
+
+[Event "Dovetail Mate — Lichess puzzle Zf4yO — White to move"]
+[Site "https://lichess.org/game/k2x2AGkq/black#84"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1935 · pop 96"]
+[Result "*"]
+[FEN "5rk1/1b2q3/6Bp/2pp4/1p1n2Q1/pP1P2R1/P4PK1/4r3 w - - 0 43"]
+[SetUp "1"]
+
+43. Bf7+ Kxf7 44. Qg6# *
+
+[Event "Dovetail Mate — Lichess puzzle L4ULv — White to move"]
+[Site "https://lichess.org/game/Vmw6UxHt/black#124"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1657 · pop 96"]
+[Result "*"]
+[FEN "8/5p2/8/4Q3/8/P7/KP1kp3/3q4 w - - 3 63"]
+[SetUp "1"]
+
+63. Qc3# *
+
+[Event "Dovetail Mate — Lichess puzzle bhQWf — White to move"]
+[Site "https://lichess.org/game/7PxN2lZ1/black#106"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1445 · pop 96"]
+[Result "*"]
+[FEN "8/8/7p/P2Q1p2/8/8/3pk1PK/4q3 w - - 8 54"]
+[SetUp "1"]
+
+54. Qf3# *
+
+[Event "Dovetail Mate — Lichess puzzle 0Atvh — White to move"]
+[Site "https://lichess.org/game/Yzza1n16/black#88"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1408 · pop 96"]
+[Result "*"]
+[FEN "4Q3/pp5r/2p2p2/5kq1/8/8/PPP3p1/1K2R3 w - - 0 45"]
+[SetUp "1"]
+
+45. Qe4# *
+
+[Event "Dovetail Mate — Lichess puzzle NMCG9 — Black to move"]
+[Site "https://lichess.org/game/0mwM2qDN#121"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1344 · pop 96"]
+[Result "*"]
+[FEN "8/p3Q3/1p1PK1pk/1Pp5/7P/P4q2/8/8 b - - 8 61"]
+[SetUp "1"]
+
+61... Qf5# *
+
+[Event "Dovetail Mate — Lichess puzzle gF8tf — Black to move"]
+[Site "https://lichess.org/game/U1yaogKZ#89"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1258 · pop 96"]
+[Result "*"]
+[FEN "6k1/6pp/R1p2p2/8/1P2N3/5P1P/4pKP1/3r4 b - - 0 45"]
+[SetUp "1"]
+
+45... e1=Q# *
+
+[Event "Dovetail Mate — Lichess puzzle blrjp — White to move"]
+[Site "https://lichess.org/game/e4OetJ1Y/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1181 · pop 96"]
+[Result "*"]
+[FEN "2Q5/6pk/3p2np/5B2/1P2P3/bP5P/3q2P1/7K w - - 2 38"]
+[SetUp "1"]
+
+38. Bxg6+ Kxg6 39. Qf5# *
+
+[Event "Dovetail Mate — Lichess puzzle 6gCEt — Black to move"]
+[Site "https://lichess.org/game/i39HicqY#97"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1155 · pop 96"]
+[Result "*"]
+[FEN "5rk1/p2Q1pp1/1p2p3/3pP3/3P2KP/2P3R1/PP3q2/8 b - - 8 49"]
+[SetUp "1"]
+
+49... Qf5# *
+
+[Event "Dovetail Mate — Lichess puzzle qQuqA — Black to move"]
+[Site "https://lichess.org/game/UHfWPnEW#121"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1123 · pop 96"]
+[Result "*"]
+[FEN "6k1/5p2/4p1p1/5qP1/PQK5/1PP5/8/8 b - - 10 61"]
+[SetUp "1"]
+
+61... Qd5# *
+
+[Event "Dovetail Mate — Lichess puzzle CccMp — White to move"]
+[Site "https://lichess.org/game/B7p22xOJ/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1105 · pop 96"]
+[Result "*"]
+[FEN "8/p2Q3p/4rk1P/2p1pp2/1p6/3P2K1/P2q4/7R w - - 2 36"]
+[SetUp "1"]
+
+36. Qg7# *
+
+[Event "Dovetail Mate — Lichess puzzle jC7So — Black to move"]
+[Site "https://lichess.org/game/XaKvya9O#113"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 999 · pop 96"]
+[Result "*"]
+[FEN "8/1p3p1k/8/3P3p/1p1KP3/1P4q1/P3Q3/8 b - - 5 57"]
+[SetUp "1"]
+
+57... Qc3# *
+
+[Event "Dovetail Mate — Lichess puzzle Vbjpa — Black to move"]
+[Site "https://lichess.org/game/cM2Z6nq4#127"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 994 · pop 96"]
+[Result "*"]
+[FEN "1q6/4k3/8/PRK5/2B5/1P6/8/8 b - - 8 64"]
+[SetUp "1"]
+
+64... Qd6# *
+
+[Event "Dovetail Mate — Lichess puzzle nc4t0 — White to move"]
+[Site "https://lichess.org/game/n4Xsni1f/black#86"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 988 · pop 96"]
+[Result "*"]
+[FEN "8/1Q6/1ppk2p1/p2q1pBp/P7/7P/1b3PP1/6K1 w - - 0 44"]
+[SetUp "1"]
+
+44. Qe7# *
+
+[Event "Dovetail Mate — Lichess puzzle DO8gE — White to move"]
+[Site "https://lichess.org/game/pcw81OxN/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 977 · pop 96"]
+[Result "*"]
+[FEN "r2q2r1/1p4p1/pk6/4Q2B/3P1n2/P7/1P3PPP/2R3K1 w - - 4 30"]
+[SetUp "1"]
+
+30. Qc5# *
+
+[Event "Dovetail Mate — Lichess puzzle wHPsD — White to move"]
+[Site "https://lichess.org/game/spLAJlsK/black#78"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 972 · pop 96"]
+[Result "*"]
+[FEN "b1Q5/6kp/6p1/1pBqb3/1P6/2p2P1P/6P1/6K1 w - - 2 40"]
+[SetUp "1"]
+
+40. Qf8# *
+
+[Event "Dovetail Mate — Lichess puzzle lAIns — Black to move"]
+[Site "https://lichess.org/game/Xdkns1Ye#81"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 963 · pop 96"]
+[Result "*"]
+[FEN "8/4Q1pp/4p1k1/4P1P1/5P2/6B1/4p1KP/3q4 b - - 1 41"]
+[SetUp "1"]
+
+41... Qf1# *
+
+[Event "Dovetail Mate — Lichess puzzle gS4Pz — White to move"]
+[Site "https://lichess.org/game/CjJMZtUH/black#108"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 951 · pop 96"]
+[Result "*"]
+[FEN "3Q4/8/4r3/4kp2/1K5p/2P5/1P6/5q2 w - - 9 55"]
+[SetUp "1"]
+
+55. Qd4# *
+
+[Event "Dovetail Mate — Lichess puzzle DGUdj — Black to move"]
+[Site "https://lichess.org/game/iLb5yMEL#91"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 941 · pop 96"]
+[Result "*"]
+[FEN "2k5/4pq2/2P1p3/2Q1P3/6KP/6P1/5P2/8 b - - 2 46"]
+[SetUp "1"]
+
+46... Qf5# *
+
+[Event "Dovetail Mate — Lichess puzzle lN757 — White to move"]
+[Site "https://lichess.org/game/NTp3ZjD7/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 939 · pop 96"]
+[Result "*"]
+[FEN "3Q4/8/1p2p1p1/p3kq1p/8/2P5/PK6/8 w - - 6 38"]
+[SetUp "1"]
+
+38. Qd4# *
+
+[Event "Dovetail Mate — Lichess puzzle NGPPq — White to move"]
+[Site "https://lichess.org/game/GjrLeyD5/black#92"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 937 · pop 96"]
+[Result "*"]
+[FEN "3R4/r4kp1/5p2/8/4Q3/7P/q5P1/7K w - - 2 47"]
+[SetUp "1"]
+
+47. Qe8# *
+
+[Event "Dovetail Mate — Lichess puzzle vvYfo — White to move"]
+[Site "https://lichess.org/game/jZ0PEt6C/black#68"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 933 · pop 96"]
+[Result "*"]
+[FEN "2r1r3/p3kp2/7Q/1p1R1p2/2p1qP2/4P3/1P4PP/6K1 w - - 5 35"]
+[SetUp "1"]
+
+35. Qd6# *
+
+[Event "Dovetail Mate — Lichess puzzle tUsVv — Black to move"]
+[Site "https://lichess.org/game/4R6882HG#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 914 · pop 96"]
+[Result "*"]
+[FEN "5q2/2p4k/b2P2pp/p2P4/Np6/1P4P1/P2Q2KP/8 b - - 0 30"]
+[SetUp "1"]
+
+30... Qf1# *
+
+[Event "Dovetail Mate — Lichess puzzle xKZF4 — White to move"]
+[Site "https://lichess.org/game/0CFRo5Di/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 913 · pop 96"]
+[Result "*"]
+[FEN "3r4/5p1p/4bk2/2Q5/2P4P/1P4P1/P2r1P2/6K1 w - - 1 36"]
+[SetUp "1"]
+
+36. Qg5# *
+
+[Event "Dovetail Mate — Lichess puzzle v2U2Z — White to move"]
+[Site "https://lichess.org/game/hqEnkmCQ/black#60"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 837 · pop 96"]
+[Result "*"]
+[FEN "8/1p4kp/pP1B2p1/2pq4/3b4/7P/1P4P1/5Q1K w - - 0 31"]
+[SetUp "1"]
+
+31. Qf8# *
+
+[Event "Dovetail Mate — Lichess puzzle ZUWbq — White to move"]
+[Site "https://lichess.org/game/Bz7biOLQ/black#38"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1953 · pop 95"]
+[Result "*"]
+[FEN "3q3r/ppr1k1pp/7n/4p2Q/4P3/1BP1b3/PP1p2PP/R2K1R2 w - - 0 20"]
+[SetUp "1"]
+
+20. Qxe5+ Kd7 21. Qe6# *
+
+[Event "Dovetail Mate — Lichess puzzle gvuVF — White to move"]
+[Site "https://lichess.org/game/DbzHdC7M/black#42"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1890 · pop 95"]
+[Result "*"]
+[FEN "r1b3rk/bpp1qp2/p7/8/PP1pnB2/2P2Q1P/2B2PP1/R5K1 w - - 0 22"]
+[SetUp "1"]
+
+22. Qh5+ Kg7 23. Qh6# *

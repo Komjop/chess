@@ -1,0 +1,1319 @@
+[Event "Epaulette Mate — Lichess puzzle tU09H — White to move"]
+[Site "https://lichess.org/game/Cbz8gD9Q/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1466 · pop 100"]
+[Result "*"]
+[FEN "3rkr2/1pp1n2R/3P4/p1p1p1P1/2P1Nq2/3Q1P2/PP6/1K6 w - - 1 28"]
+[SetUp "1"]
+
+28. Rxe7# *
+
+[Event "Epaulette Mate — Lichess puzzle kc4RQ — White to move"]
+[Site "https://lichess.org/game/mgBW3csX/black#44"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1371 · pop 100"]
+[Result "*"]
+[FEN "r2qr3/p1p1kp2/1pPpbn1Q/8/2P5/3B4/P4PPP/R3R1K1 w - - 1 23"]
+[SetUp "1"]
+
+23. Rxe6+ fxe6 24. Qg7# *
+
+[Event "Epaulette Mate — Lichess puzzle mny3E — White to move"]
+[Site "https://lichess.org/game/1LyniB1r/black#44"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1318 · pop 100"]
+[Result "*"]
+[FEN "r2r4/1k3ppp/p3p3/8/8/2R5/P4PPP/3R2K1 w - - 1 23"]
+[SetUp "1"]
+
+23. Rb1+ Ka7 24. Rc7# *
+
+[Event "Epaulette Mate — Lichess puzzle 3vUt8 — White to move"]
+[Site "https://lichess.org/game/Dv0YpXKN/black#80"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1308 · pop 100"]
+[Result "*"]
+[FEN "5r2/4p3/3p4/8/R7/pPknr3/P1P5/K2R4 w - - 0 41"]
+[SetUp "1"]
+
+41. Rc4# *
+
+[Event "Epaulette Mate — Lichess puzzle niHc9 — Black to move"]
+[Site "https://lichess.org/game/xAKqjqnL#71"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1242 · pop 100"]
+[Result "*"]
+[FEN "8/4k2p/2R2pp1/2PpP2P/p4KP1/Pr6/8/8 b - - 2 36"]
+[SetUp "1"]
+
+36... g5+ 37. Kf5 Rf3# *
+
+[Event "Epaulette Mate — Lichess puzzle bYkzy — Black to move"]
+[Site "https://lichess.org/game/jKWo6htf#93"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1209 · pop 100"]
+[Result "*"]
+[FEN "5r2/5Pk1/1R1R2p1/3p1pPp/3P3K/4Q2P/P4P2/6rq b - - 4 47"]
+[SetUp "1"]
+
+47... Rg4# *
+
+[Event "Epaulette Mate — Lichess puzzle SM5f3 — White to move"]
+[Site "https://lichess.org/game/Wd2KEr7B/black#84"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1206 · pop 100"]
+[Result "*"]
+[FEN "8/7R/1p2pp2/2bb1p2/3r1Pk1/6P1/5P2/4R1K1 w - - 1 43"]
+[SetUp "1"]
+
+43. Rh4+ Kf3 44. Re3# *
+
+[Event "Epaulette Mate — Lichess puzzle JtjsE — Black to move"]
+[Site "https://lichess.org/game/jcPzahmH#85"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1196 · pop 100"]
+[Result "*"]
+[FEN "8/6pk/3P2n1/p3PQ2/Pp4P1/4qRKP/8/8 b - - 4 43"]
+[SetUp "1"]
+
+43... Qg1# *
+
+[Event "Epaulette Mate — Lichess puzzle pSZ9M — White to move"]
+[Site "https://lichess.org/game/zyhTYLGO/black#34"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1194 · pop 100"]
+[Result "*"]
+[FEN "r2qr2Q/p1p1k1p1/b3p1B1/2bpP1p1/8/2N1P3/P4PPP/R3K2R w KQ - 2 18"]
+[SetUp "1"]
+
+18. Qxg7# *
+
+[Event "Epaulette Mate — Lichess puzzle nFZPq — White to move"]
+[Site "https://lichess.org/game/3WTuOQKR/black#76"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1182 · pop 100"]
+[Result "*"]
+[FEN "8/1R6/3pB1p1/1pbP3k/4K3/7P/5r2/8 w - - 6 39"]
+[SetUp "1"]
+
+39. Rh7+ Kg5 40. h4+ Kf6 41. Rf7# *
+
+[Event "Epaulette Mate — Lichess puzzle LXq9B — Black to move"]
+[Site "https://lichess.org/game/P4elWdnV#85"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1171 · pop 100"]
+[Result "*"]
+[FEN "8/p4p2/2Q3b1/q1pPpPk1/8/P2PKP2/2P5/5N2 b - - 0 43"]
+[SetUp "1"]
+
+43... Qe1# *
+
+[Event "Epaulette Mate — Lichess puzzle DPfIF — White to move"]
+[Site "https://lichess.org/game/VDgcXQEw/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1168 · pop 100"]
+[Result "*"]
+[FEN "2rr4/2q1p2n/2k3BQ/p1p5/Pp6/1P4P1/2P2P1P/3R2K1 w - - 1 30"]
+[SetUp "1"]
+
+30. Be4# *
+
+[Event "Epaulette Mate — Lichess puzzle WFKKh — Black to move"]
+[Site "https://lichess.org/game/xcSLU6sA#83"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1158 · pop 100"]
+[Result "*"]
+[FEN "8/2p3pk/P2p4/1P4Pp/2P2p1P/5P1K/Q3R3/q7 b - - 0 42"]
+[SetUp "1"]
+
+42... Qh1+ 43. Rh2 Qxf3# *
+
+[Event "Epaulette Mate — Lichess puzzle aifSJ — White to move"]
+[Site "https://lichess.org/game/Lm7XdsFZ/black#44"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1156 · pop 100"]
+[Result "*"]
+[FEN "r1bqr2Q/pp2k1p1/4p1B1/3nP1p1/8/8/PP3PPP/R3R1K1 w - - 6 23"]
+[SetUp "1"]
+
+23. Qxg7# *
+
+[Event "Epaulette Mate — Lichess puzzle VEJn6 — White to move"]
+[Site "https://lichess.org/game/X1idxsTc/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1156 · pop 100"]
+[Result "*"]
+[FEN "4b2r/pp3p2/2n2kn1/2Q2Np1/2PP2B1/2P2K1P/Pr6/8 w - - 4 38"]
+[SetUp "1"]
+
+38. Qd6# *
+
+[Event "Epaulette Mate — Lichess puzzle EGSAJ — White to move"]
+[Site "https://lichess.org/game/W7HeD2YI/black#50"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1145 · pop 100"]
+[Result "*"]
+[FEN "3rkr2/p1R3bp/6p1/3Q1pq1/b2Pp3/P3P3/1P1B2PP/5RK1 w - - 0 26"]
+[SetUp "1"]
+
+26. Qe6+ Qe7 27. Rxe7# *
+
+[Event "Epaulette Mate — Lichess puzzle XvS1B — Black to move"]
+[Site "https://lichess.org/game/6dkXBnJS#91"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1142 · pop 100"]
+[Result "*"]
+[FEN "6k1/6p1/1R4p1/5p2/4p1PP/N3PnK1/5P2/2r5 b - - 2 46"]
+[SetUp "1"]
+
+46... Rg1+ 47. Kf4 Rxg4# *
+
+[Event "Epaulette Mate — Lichess puzzle fND94 — Black to move"]
+[Site "https://lichess.org/game/U446I3Jz#77"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1140 · pop 100"]
+[Result "*"]
+[FEN "4r1k1/4r2p/2p3p1/p2p4/P2B4/1PP2PNq/3Q1K2/5R2 b - - 0 39"]
+[SetUp "1"]
+
+39... Qh2# *
+
+[Event "Epaulette Mate — Lichess puzzle 3Acps — White to move"]
+[Site "https://lichess.org/game/ev9eSGIy/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1136 · pop 100"]
+[Result "*"]
+[FEN "1R6/p4pkr/2p5/3p4/7Q/4pq2/P1P2P2/5K2 w - - 6 38"]
+[SetUp "1"]
+
+38. Qg5# *
+
+[Event "Epaulette Mate — Lichess puzzle BCCQZ — White to move"]
+[Site "https://lichess.org/game/TQGOS3oK/black#50"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1132 · pop 100"]
+[Result "*"]
+[FEN "2rR4/1p3pkp/p7/8/8/2q1Q2P/P1P3P1/6K1 w - - 2 26"]
+[SetUp "1"]
+
+26. Qg5# *
+
+[Event "Epaulette Mate — Lichess puzzle YFf2T — White to move"]
+[Site "https://lichess.org/game/Drx7GV9J/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1125 · pop 100"]
+[Result "*"]
+[FEN "3R4/1r2nkpN/4pp2/7P/4P3/6P1/1p3P2/2rR2K1 w - - 1 38"]
+[SetUp "1"]
+
+38. Rf8# *
+
+[Event "Epaulette Mate — Lichess puzzle DrIFl — Black to move"]
+[Site "https://lichess.org/game/HOEqLDJV#75"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 3"]
+[Black "rated 1112 · pop 100"]
+[Result "*"]
+[FEN "1kBr4/8/1Pp4p/5pp1/2N1p2n/Q3P2P/5P2/3R3K b - - 0 38"]
+[SetUp "1"]
+
+38... Rxd1+ 39. Kh2 Nf3+ 40. Kg3 Rg1# *
+
+[Event "Epaulette Mate — Lichess puzzle ZhUTC — Black to move"]
+[Site "https://lichess.org/game/VrTiCCfe#71"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1111 · pop 100"]
+[Result "*"]
+[FEN "6k1/p4pp1/1p6/2p1p1Q1/P3P3/2P1K1P1/4RP1P/3rq3 b - - 8 36"]
+[SetUp "1"]
+
+36... Qxc3# *
+
+[Event "Epaulette Mate — Lichess puzzle EW3nj — White to move"]
+[Site "https://lichess.org/game/7o5dmTM7/black#76"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1102 · pop 100"]
+[Result "*"]
+[FEN "3rkn2/p4R2/1p1P1K2/2p5/5P2/3P4/P7/8 w - - 12 39"]
+[SetUp "1"]
+
+39. Re7# *
+
+[Event "Epaulette Mate — Lichess puzzle GLliD — Black to move"]
+[Site "https://lichess.org/game/8zGT7tGI#107"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1100 · pop 100"]
+[Result "*"]
+[FEN "6k1/8/8/3nPpBP/4rP2/2p1pKP1/pr6/R1R1N3 b - - 0 54"]
+[SetUp "1"]
+
+54... Rf2# *
+
+[Event "Epaulette Mate — Lichess puzzle lhLTV — White to move"]
+[Site "https://lichess.org/game/XIse0OWx/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1099 · pop 100"]
+[Result "*"]
+[FEN "8/8/4Rn2/3p1k2/3PpNp1/4P1Pp/2q2P1P/5BK1 w - - 0 36"]
+[SetUp "1"]
+
+36. Re5# *
+
+[Event "Epaulette Mate — Lichess puzzle Mz3vS — Black to move"]
+[Site "https://lichess.org/game/rSs5jWUY#51"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1099 · pop 100"]
+[Result "*"]
+[FEN "5rk1/2Q2p1p/5np1/3P4/P7/2Np1P2/Br4PP/1NKR3R b - - 0 26"]
+[SetUp "1"]
+
+26... Rc2# *
+
+[Event "Epaulette Mate — Lichess puzzle WNMXj — White to move"]
+[Site "https://lichess.org/game/F35cSk7Y/black#88"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1095 · pop 100"]
+[Result "*"]
+[FEN "7r/R4p2/1rkPp1p1/2Pp1bP1/8/4P2P/7K/5B2 w - - 2 45"]
+[SetUp "1"]
+
+45. Rc7# *
+
+[Event "Epaulette Mate — Lichess puzzle iNpXY — White to move"]
+[Site "https://lichess.org/game/oLPLU6r3/black#84"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1090 · pop 100"]
+[Result "*"]
+[FEN "4Q3/p5r1/3b1p1k/3q1P1p/1p2p2P/3p2PK/1P4R1/4R3 w - - 6 43"]
+[SetUp "1"]
+
+43. Qh8+ Rh7 44. Qxf6# *
+
+[Event "Epaulette Mate — Lichess puzzle OlaUV — Black to move"]
+[Site "https://lichess.org/game/KfaxKGzm#51"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1089 · pop 100"]
+[Result "*"]
+[FEN "5rk1/5pb1/2p3pp/p1p1p3/N1P1P2q/1P1Q1P1b/P4P2/3R2KR b - - 0 26"]
+[SetUp "1"]
+
+26... Qg5+ 27. Kh2 Qg2# *
+
+[Event "Epaulette Mate — Lichess puzzle BKtSL — Black to move"]
+[Site "https://lichess.org/game/8Tw98uRr#77"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1081 · pop 100"]
+[Result "*"]
+[FEN "8/1r4pk/1r2pp2/RPKn2p1/3P4/1R2B2P/5PP1/8 b - - 1 39"]
+[SetUp "1"]
+
+39... Rc7# *
+
+[Event "Epaulette Mate — Lichess puzzle 2eklm — Black to move"]
+[Site "https://lichess.org/game/pi9Kwpke#43"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1073 · pop 100"]
+[Result "*"]
+[FEN "2k1r3/1pp3pp/8/p1R3P1/8/2P1nKP1/PP2P2P/R1Br4 b - - 0 22"]
+[SetUp "1"]
+
+22... Rf1# *
+
+[Event "Epaulette Mate — Lichess puzzle MRPey — White to move"]
+[Site "https://lichess.org/game/CHqlJKsy/black#68"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1068 · pop 100"]
+[Result "*"]
+[FEN "r7/5R2/1pkpN3/8/2P4P/2n3P1/p3P3/2n3K1 w - - 0 35"]
+[SetUp "1"]
+
+35. Rc7# *
+
+[Event "Epaulette Mate — Lichess puzzle h9aPD — White to move"]
+[Site "https://lichess.org/game/IlK7qxQN/black#52"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 1056 · pop 100"]
+[Result "*"]
+[FEN "6k1/pp5R/4p1p1/2p1p1q1/2Pn4/1B1K2P1/PP2r3/7R w - - 0 27"]
+[SetUp "1"]
+
+27. Rh8+ Kf7 28. R1h7+ Kf6 29. Rf8# *
+
+[Event "Epaulette Mate — Lichess puzzle TviIh — White to move"]
+[Site "https://lichess.org/game/EAno6Qob/black#40"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1049 · pop 100"]
+[Result "*"]
+[FEN "3qrkr1/ppp2p2/3p1Qp1/8/8/2P4P/PPP3P1/4RRK1 w - - 1 21"]
+[SetUp "1"]
+
+21. Qxf7# *
+
+[Event "Epaulette Mate — Lichess puzzle EAaov — Black to move"]
+[Site "https://lichess.org/game/RBME6T2E#79"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1039 · pop 100"]
+[Result "*"]
+[FEN "1Q6/1p3ppk/p1p1p3/P3R2P/2P3rq/3PKR2/2P5/8 b - - 2 40"]
+[SetUp "1"]
+
+40... Qe1# *
+
+[Event "Epaulette Mate — Lichess puzzle 4Jpao — White to move"]
+[Site "https://lichess.org/game/HB0YMxgF/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1036 · pop 100"]
+[Result "*"]
+[FEN "3R4/p4rkp/1p2p3/2r2p2/4B2Q/P1P4P/5PPq/5K2 w - - 4 30"]
+[SetUp "1"]
+
+30. Qg5# *
+
+[Event "Epaulette Mate — Lichess puzzle uQ8Ze — White to move"]
+[Site "https://lichess.org/game/frVzhMRA/black#40"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1031 · pop 100"]
+[Result "*"]
+[FEN "r1bqr2Q/pp2k1p1/1n1bp3/6N1/3Pn3/2N5/PP3PPP/R1B3K1 w - - 6 21"]
+[SetUp "1"]
+
+21. Qxg7# *
+
+[Event "Epaulette Mate — Lichess puzzle hdxIm — Black to move"]
+[Site "https://lichess.org/game/vhvNYOne#137"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1030 · pop 100"]
+[Result "*"]
+[FEN "8/R5P1/7k/5p1B/8/4PKP1/1r3P2/4b3 b - - 0 69"]
+[SetUp "1"]
+
+69... Rxf2# *
+
+[Event "Epaulette Mate — Lichess puzzle uCm08 — Black to move"]
+[Site "https://lichess.org/game/Qb3rD7cX#67"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 1029 · pop 100"]
+[Result "*"]
+[FEN "1k3r1r/1p6/p3p3/8/1Q1P1nP1/6Kp/PP6/7R b - - 1 34"]
+[SetUp "1"]
+
+34... Ne2+ 35. Kh2 Rf2# *
+
+[Event "Epaulette Mate — Lichess puzzle bmEFd — Black to move"]
+[Site "https://lichess.org/game/4WpxrMz4#71"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1008 · pop 100"]
+[Result "*"]
+[FEN "2b5/R4pk1/6p1/2N5/1PP5/5nP1/2N1BPKn/3r4 b - - 6 36"]
+[SetUp "1"]
+
+36... Rg1# *
+
+[Event "Epaulette Mate — Lichess puzzle tg5Ag — Black to move"]
+[Site "https://lichess.org/game/o1qGoSGS#69"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1008 · pop 100"]
+[Result "*"]
+[FEN "2k5/8/2p5/ppb2N2/4BP2/P7/1B1r3r/3NKR2 b - - 0 35"]
+[SetUp "1"]
+
+35... Rhe2# *
+
+[Event "Epaulette Mate — Lichess puzzle qDqKw — White to move"]
+[Site "https://lichess.org/game/oNG7fSEB/black#62"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 995 · pop 100"]
+[Result "*"]
+[FEN "2rkr3/p4pqb/1pp2p1p/3p3P/3P2PN/Q1N5/PP1bB3/3K3R w - - 0 32"]
+[SetUp "1"]
+
+32. Qd6# *
+
+[Event "Epaulette Mate — Lichess puzzle wRuJ6 — White to move"]
+[Site "https://lichess.org/game/7oCdCpkO/black#68"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 994 · pop 100"]
+[Result "*"]
+[FEN "2Q5/p1q4p/1pkp4/2n1rp2/2PR4/6p1/P6P/3R2K1 w - - 2 35"]
+[SetUp "1"]
+
+35. Rxd6# *
+
+[Event "Epaulette Mate — Lichess puzzle m908u — Black to move"]
+[Site "https://lichess.org/game/phcMbv4q#69"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 993 · pop 100"]
+[Result "*"]
+[FEN "3Q1n1R/5k2/4p3/6p1/p1rPKp2/1r3P2/1P4P1/R7 b - - 0 35"]
+[SetUp "1"]
+
+35... Re3# *
+
+[Event "Epaulette Mate — Lichess puzzle 2ugTW — White to move"]
+[Site "https://lichess.org/game/vx9fmgFT/black#130"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 993 · pop 100"]
+[Result "*"]
+[FEN "8/3R4/5pkp/4pN1q/4Pr2/4K3/8/8 w - - 2 66"]
+[SetUp "1"]
+
+66. Rg7# *
+
+[Event "Epaulette Mate — Lichess puzzle er2bT — Black to move"]
+[Site "https://lichess.org/game/tW34bzQn#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 986 · pop 100"]
+[Result "*"]
+[FEN "8/8/R6R/1p3k2/4Nn2/1P3K1P/1r3P2/8 b - - 0 37"]
+[SetUp "1"]
+
+37... Rxb3+ 38. Nc3 Rxc3# *
+
+[Event "Epaulette Mate — Lichess puzzle pYuYy — White to move"]
+[Site "https://lichess.org/game/7gHRCK5m/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 985 · pop 100"]
+[Result "*"]
+[FEN "4rkr1/1Q4n1/5p1R/p1p2Pp1/Pp1p2B1/1P4q1/1BPN4/5K2 w - - 3 34"]
+[SetUp "1"]
+
+34. Rxf6# *
+
+[Event "Epaulette Mate — Lichess puzzle N8XgB — Black to move"]
+[Site "https://lichess.org/game/nKzUFtyS#37"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 981 · pop 100"]
+[Result "*"]
+[FEN "r4rk1/pp2ppbp/5np1/8/5P1q/P1N1PK1P/BP2QP2/R1B2R2 b - - 0 19"]
+[SetUp "1"]
+
+19... Qxh3# *
+
+[Event "Epaulette Mate — Lichess puzzle Zz88w — Black to move"]
+[Site "https://lichess.org/game/RSB9NAcU#69"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 981 · pop 100"]
+[Result "*"]
+[FEN "6k1/8/1p1p2p1/2PNppQ1/2Pn4/3PKPP1/3RP2r/2q5 b - - 8 35"]
+[SetUp "1"]
+
+35... Rxe2# *
+
+[Event "Epaulette Mate — Lichess puzzle Hsb8V — White to move"]
+[Site "https://lichess.org/game/ubGizDQn/black#46"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 978 · pop 100"]
+[Result "*"]
+[FEN "1r1q1r2/bb3p1Q/p4k2/2pp1p2/N7/1P6/P1P2PPP/R3R1K1 w - - 0 24"]
+[SetUp "1"]
+
+24. Qh6# *
+
+[Event "Epaulette Mate — Lichess puzzle pSSyK — White to move"]
+[Site "https://lichess.org/game/KVH1mXfH/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 976 · pop 100"]
+[Result "*"]
+[FEN "4rkr1/pp1R4/2p5/q6p/5P1Q/4N3/2P1KPP1/8 w - - 0 28"]
+[SetUp "1"]
+
+28. Qf6# *
+
+[Event "Epaulette Mate — Lichess puzzle 7cqTg — Black to move"]
+[Site "https://lichess.org/game/TnUj19k4#75"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 976 · pop 100"]
+[Result "*"]
+[FEN "r7/6k1/5p2/2pb1Pb1/1p1p4/1P1P2RK/2P3P1/1B2R3 b - - 3 38"]
+[SetUp "1"]
+
+38... Rh8+ 39. Kg4 Rh4# *
+
+[Event "Epaulette Mate — Lichess puzzle 8fMp3 — Black to move"]
+[Site "https://lichess.org/game/5U3iprd5#63"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 3"]
+[Black "rated 974 · pop 100"]
+[Result "*"]
+[FEN "3r2k1/R4R1p/6p1/1p3p2/8/4P1P1/P2r3P/4K3 b - - 0 32"]
+[SetUp "1"]
+
+32... Rd1+ 33. Kf2 R8d2+ 34. Kf3 Rf1# *
+
+[Event "Epaulette Mate — Lichess puzzle biXsD — White to move"]
+[Site "https://lichess.org/game/kvbfa7xi/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 973 · pop 100"]
+[Result "*"]
+[FEN "8/pp1R4/6p1/6k1/P2pp1Np/1P2b2P/4q1P1/5R1K w - - 1 34"]
+[SetUp "1"]
+
+34. Rd5# *
+
+[Event "Epaulette Mate — Lichess puzzle RLXxN — White to move"]
+[Site "https://lichess.org/game/BmBprXp8/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 973 · pop 100"]
+[Result "*"]
+[FEN "2rkr3/pp2RR1p/1q6/3P2p1/2p5/2P3P1/P5KP/8 w - - 0 30"]
+[SetUp "1"]
+
+30. Rd7# *
+
+[Event "Epaulette Mate — Lichess puzzle QO7I6 — Black to move"]
+[Site "https://lichess.org/game/kAMgGsfu#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 972 · pop 100"]
+[Result "*"]
+[FEN "6k1/1p3p2/1bp3p1/p6p/P1RB3P/4PKP1/1P2QP2/1q4r1 b - - 5 37"]
+[SetUp "1"]
+
+37... Qf5# *
+
+[Event "Epaulette Mate — Lichess puzzle UX0QV — Black to move"]
+[Site "https://lichess.org/game/PxpO4XWa#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 972 · pop 100"]
+[Result "*"]
+[FEN "4k3/1p2b2r/p3p3/2P1P3/RP2p1P1/2B1RbK1/8/8 b - - 0 37"]
+[SetUp "1"]
+
+37... Bh4+ 38. Kf4 Rf7# *
+
+[Event "Epaulette Mate — Lichess puzzle 58ogO — White to move"]
+[Site "https://lichess.org/game/2f21gppo/black#94"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 971 · pop 100"]
+[Result "*"]
+[FEN "1r6/6p1/8/4r1P1/p1PkNp1p/1P3P1P/4K3/2R5 w - - 0 48"]
+[SetUp "1"]
+
+48. Rd1# *
+
+[Event "Epaulette Mate — Lichess puzzle 7ZMoY — White to move"]
+[Site "https://lichess.org/game/5lUlGbRc/black#98"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 970 · pop 100"]
+[Result "*"]
+[FEN "4r3/8/P5r1/3P2k1/1p2B1Np/6bP/P3K3/5R2 w - - 0 50"]
+[SetUp "1"]
+
+50. Rf5# *
+
+[Event "Epaulette Mate — Lichess puzzle VsaVe — White to move"]
+[Site "https://lichess.org/game/2b20F5ug/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 968 · pop 100"]
+[Result "*"]
+[FEN "R1r4r/2k2p2/1pN1pP2/1B1pP3/1p6/8/2PK4/8 w - - 8 38"]
+[SetUp "1"]
+
+38. Ra7# *
+
+[Event "Epaulette Mate — Lichess puzzle X5ty7 — Black to move"]
+[Site "https://lichess.org/game/pdq9KexC#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 962 · pop 100"]
+[Result "*"]
+[FEN "7k/p5pp/2pq4/6PP/P1QN4/bKP5/4r3/5R2 b - - 2 37"]
+[SetUp "1"]
+
+37... Rb2# *
+
+[Event "Epaulette Mate — Lichess puzzle EZokq — Black to move"]
+[Site "https://lichess.org/game/Lz8Ba2tg#85"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 957 · pop 100"]
+[Result "*"]
+[FEN "8/8/7B/r5pp/3Pk1nP/6K1/6P1/6R1 b - - 2 43"]
+[SetUp "1"]
+
+43... Ra3# *
+
+[Event "Epaulette Mate — Lichess puzzle mvq4T — White to move"]
+[Site "https://lichess.org/game/mdDElv3G/black#38"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 954 · pop 100"]
+[Result "*"]
+[FEN "3B3r/ppN2pb1/2k1p2p/2p1P1p1/8/8/PP3PPP/3R1nK1 w - - 2 20"]
+[SetUp "1"]
+
+20. Rd6# *
+
+[Event "Epaulette Mate — Lichess puzzle CYxem — White to move"]
+[Site "https://lichess.org/game/0FURNYOz/black#48"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 952 · pop 100"]
+[Result "*"]
+[FEN "r1b4r/1pp2p1k/p4Q1p/3PP3/P1p5/2N1qp1P/1P4PK/R7 w - - 6 25"]
+[SetUp "1"]
+
+25. Qxf7# *
+
+[Event "Epaulette Mate — Lichess puzzle ARO4j — White to move"]
+[Site "https://lichess.org/game/4XCRUZB3/black#48"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 951 · pop 100"]
+[Result "*"]
+[FEN "r4nkr/1b2R2p/p6P/1ppp1pBq/3P4/2P5/PP3PP1/4R1K1 w - - 0 25"]
+[SetUp "1"]
+
+25. Rg7# *
+
+[Event "Epaulette Mate — Lichess puzzle vByiO — White to move"]
+[Site "https://lichess.org/game/vZGYjLP9/black#46"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 951 · pop 100"]
+[Result "*"]
+[FEN "r2qr1Q1/4k1b1/p2pB2p/1p1np3/5p2/2P5/PP3PPP/R3K2R w KQ - 2 24"]
+[SetUp "1"]
+
+24. Qf7# *
+
+[Event "Epaulette Mate — Lichess puzzle wmzxD — Black to move"]
+[Site "https://lichess.org/game/snsDvSVZ#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 949 · pop 100"]
+[Result "*"]
+[FEN "6k1/5p2/4p1p1/R1p1P2p/2P2P2/1P2RKPP/3r4/3r4 b - - 0 33"]
+[SetUp "1"]
+
+33... Rf1+ 34. Ke4 Rd4# *
+
+[Event "Epaulette Mate — Lichess puzzle jS2Bd — Black to move"]
+[Site "https://lichess.org/game/MjBkFD7N#83"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 944 · pop 100"]
+[Result "*"]
+[FEN "8/8/b2k2p1/p3N2p/4PP1P/1n1pKNP1/2r5/3R4 b - - 1 42"]
+[SetUp "1"]
+
+42... Re2# *
+
+[Event "Epaulette Mate — Lichess puzzle Kquda — White to move"]
+[Site "https://lichess.org/game/csylCJnV/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 942 · pop 100"]
+[Result "*"]
+[FEN "4r2Q/1qppkp2/2b1nN1p/1p2P2P/1P6/2P3B1/r4bPK/3RR3 w - - 2 30"]
+[SetUp "1"]
+
+30. Qxe8# *
+
+[Event "Epaulette Mate — Lichess puzzle 4PY9J — White to move"]
+[Site "https://lichess.org/game/o0Cr91gj/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 942 · pop 100"]
+[Result "*"]
+[FEN "8/7p/1p2ppp1/8/PbN2P2/5kPP/5r2/4R2K w - - 0 36"]
+[SetUp "1"]
+
+36. Re3# *
+
+[Event "Epaulette Mate — Lichess puzzle j3Vp1 — White to move"]
+[Site "https://lichess.org/game/5AYAFFsl/black#62"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 940 · pop 100"]
+[Result "*"]
+[FEN "3R4/p4p1k/4b2p/4P1p1/r3N1P1/8/7P/6K1 w - - 0 32"]
+[SetUp "1"]
+
+32. Nf6+ Kg6 33. Rg8# *
+
+[Event "Epaulette Mate — Lichess puzzle lOqK2 — Black to move"]
+[Site "https://lichess.org/game/abx6Omx8#83"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 937 · pop 100"]
+[Result "*"]
+[FEN "4r1k1/1p6/p7/3P1p1q/PP2NP2/4Q1Kp/5P2/7R b - - 2 42"]
+[SetUp "1"]
+
+42... Qg4+ 43. Kh2 Qg2# *
+
+[Event "Epaulette Mate — Lichess puzzle SnXAl — Black to move"]
+[Site "https://lichess.org/game/c3wq4rGI#49"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 936 · pop 100"]
+[Result "*"]
+[FEN "4r1k1/p5pp/5p2/2N2P2/3P1p2/2RK1P2/Pr1n2PP/7R b - - 0 25"]
+[SetUp "1"]
+
+25... Re3# *
+
+[Event "Epaulette Mate — Lichess puzzle P5ScE — White to move"]
+[Site "https://lichess.org/game/3BV9boK5/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 934 · pop 100"]
+[Result "*"]
+[FEN "8/r2R1p2/k3pp2/p6p/r6P/PR1KP1P1/5P2/8 w - - 9 30"]
+[SetUp "1"]
+
+30. Rd6# *
+
+[Event "Epaulette Mate — Lichess puzzle XuNTM — White to move"]
+[Site "https://lichess.org/game/MhT8LCHh/black#80"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 933 · pop 100"]
+[Result "*"]
+[FEN "8/R1p1rpp1/4k3/3Rp2p/4P3/2KP3r/2P5/8 w - - 6 41"]
+[SetUp "1"]
+
+41. Ra6+ c6 42. Rxc6# *
+
+[Event "Epaulette Mate — Lichess puzzle 04tSk — Black to move"]
+[Site "https://lichess.org/game/aZofPYkU#169"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 933 · pop 100"]
+[Result "*"]
+[FEN "r7/6PR/7K/5k1P/8/8/8/8 b - - 0 85"]
+[SetUp "1"]
+
+85... Ra6# *
+
+[Event "Epaulette Mate — Lichess puzzle amqNi — White to move"]
+[Site "https://lichess.org/game/xEqM0icy/black#64"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 932 · pop 100"]
+[Result "*"]
+[FEN "3R4/5pkp/2r2p2/5P2/8/2p1B3/r2pK2P/5R2 w - - 2 33"]
+[SetUp "1"]
+
+33. Rg1# *
+
+[Event "Epaulette Mate — Lichess puzzle 32XyW — Black to move"]
+[Site "https://lichess.org/game/UI0onAoY#143"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 931 · pop 100"]
+[Result "*"]
+[FEN "8/8/3kp3/5p2/3P1K2/4PR2/8/6r1 b - - 22 72"]
+[SetUp "1"]
+
+72... Rg4# *
+
+[Event "Epaulette Mate — Lichess puzzle D1zoz — White to move"]
+[Site "https://lichess.org/game/E6sicjXU/black#38"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 931 · pop 100"]
+[Result "*"]
+[FEN "r1b1r3/pp2kpQ1/2n1p3/4q1N1/8/8/PPP2PPP/3R1RK1 w - - 1 20"]
+[SetUp "1"]
+
+20. Qxf7# *
+
+[Event "Epaulette Mate — Lichess puzzle vyiYx — White to move"]
+[Site "https://lichess.org/game/yqlH5bTy/black#68"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 931 · pop 100"]
+[Result "*"]
+[FEN "2r3r1/p1k5/2p1p2P/4P1Q1/3P4/2Pq4/P4PP1/1R4K1 w - - 0 35"]
+[SetUp "1"]
+
+35. Qe7# *
+
+[Event "Epaulette Mate — Lichess puzzle 2Bb5Q — White to move"]
+[Site "https://lichess.org/game/tQp9BC3a/black#82"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 928 · pop 100"]
+[Result "*"]
+[FEN "3r4/1b2r2p/1R6/3pkp2/B1p5/2P3K1/7P/R7 w - - 4 42"]
+[SetUp "1"]
+
+42. Re1# *
+
+[Event "Epaulette Mate — Lichess puzzle 9yWDY — Black to move"]
+[Site "https://lichess.org/game/LVbH8NCs#91"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 927 · pop 100"]
+[Result "*"]
+[FEN "R7/p2k1p2/3p2p1/2p3P1/2P1PKb1/2QP4/P3q3/8 b - - 17 46"]
+[SetUp "1"]
+
+46... Qf3# *
+
+[Event "Epaulette Mate — Lichess puzzle IU1Tn — White to move"]
+[Site "https://lichess.org/game/1vBrz8p5/black#56"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 927 · pop 100"]
+[Result "*"]
+[FEN "3R4/1bq1rkpp/1p6/p3p3/2P4P/1P1Q1PK1/P5B1/8 w - - 6 29"]
+[SetUp "1"]
+
+29. Qf5# *
+
+[Event "Epaulette Mate — Lichess puzzle EUz92 — Black to move"]
+[Site "https://lichess.org/game/zv0U8YN2#99"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 2"]
+[Black "rated 926 · pop 100"]
+[Result "*"]
+[FEN "8/p5k1/1p4p1/5n2/P2p1P1p/1P3K1P/3R1NP1/4r3 b - - 9 50"]
+[SetUp "1"]
+
+50... Re3+ 51. Kg4 Rg3# *
+
+[Event "Epaulette Mate — Lichess puzzle An581 — Black to move"]
+[Site "https://lichess.org/game/OCnMDcBL#69"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 924 · pop 100"]
+[Result "*"]
+[FEN "5k2/7p/3p1bpP/p6r/1pPpQP2/1P3P1q/P4K2/4RR2 b - - 2 35"]
+[SetUp "1"]
+
+35... Qh2# *
+
+[Event "Epaulette Mate — Lichess puzzle YxkwR — White to move"]
+[Site "https://lichess.org/game/O4MQH9S4/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 3"]
+[Black "rated 921 · pop 100"]
+[Result "*"]
+[FEN "2b3k1/5pB1/3p1P2/2p2qpp/p7/P1P5/1P2Q1PK/8 w - - 2 37"]
+[SetUp "1"]
+
+37. Qe8+ Kh7 38. Qh8+ Kg6 39. Qh6# *
+
+[Event "Epaulette Mate — Lichess puzzle cJ7Ej — White to move"]
+[Site "https://lichess.org/game/XyB1S7o9/black#56"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 921 · pop 100"]
+[Result "*"]
+[FEN "R4r2/1pr2k1p/4pp2/3bq3/8/3Q4/3NNPPP/6K1 w - - 0 29"]
+[SetUp "1"]
+
+29. Qxh7# *
+
+[Event "Epaulette Mate — Lichess puzzle Dd4vl — White to move"]
+[Site "https://lichess.org/game/iCOPNxNN/black#60"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 920 · pop 100"]
+[Result "*"]
+[FEN "r3r3/pp1qnk1p/2p5/4B3/P3P3/6Q1/6PP/7K w - - 3 31"]
+[SetUp "1"]
+
+31. Qg7+ Ke6 32. Qf6# *
+
+[Event "Epaulette Mate — Lichess puzzle PW0sV — Black to move"]
+[Site "https://lichess.org/game/AoB5rqGl#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 918 · pop 100"]
+[Result "*"]
+[FEN "6rk/pp3p2/8/4q2p/5p2/Q1P2K2/PP3N2/R5R1 b - - 0 37"]
+[SetUp "1"]
+
+37... Qe3# *
+
+[Event "Epaulette Mate — Lichess puzzle bfI8K — Black to move"]
+[Site "https://lichess.org/game/Z7Xj8t2f#75"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 917 · pop 100"]
+[Result "*"]
+[FEN "2b3k1/5p1p/B5pQ/4p3/R2nP3/6P1/5PKP/2rr4 b - - 0 38"]
+[SetUp "1"]
+
+38... Rg1# *
+
+[Event "Epaulette Mate — Lichess puzzle r69kC — White to move"]
+[Site "https://lichess.org/game/8xhdsrEi/black#98"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 917 · pop 100"]
+[Result "*"]
+[FEN "6r1/8/R7/3PkN1p/1Pp1Pp1p/2P2n1K/8/8 w - - 2 50"]
+[SetUp "1"]
+
+50. Re6# *
+
+[Event "Epaulette Mate — Lichess puzzle KLJtQ — Black to move"]
+[Site "https://lichess.org/game/kHCVef2R#69"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 916 · pop 100"]
+[Result "*"]
+[FEN "5r2/2k3p1/p1n1Q3/1p1p1p2/3P4/1P4q1/P7/2RKR3 b - - 7 35"]
+[SetUp "1"]
+
+35... Qd3# *
+
+[Event "Epaulette Mate — Lichess puzzle 4Rnr8 — White to move"]
+[Site "https://lichess.org/game/qruUfKEn/black#56"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 914 · pop 100"]
+[Result "*"]
+[FEN "5rkr/R6p/3p3B/3Ppp2/b7/q4N2/P4PPP/6K1 w - - 0 29"]
+[SetUp "1"]
+
+29. Rg7# *
+
+[Event "Epaulette Mate — Lichess puzzle Y96uD — Black to move"]
+[Site "https://lichess.org/game/6DR1hgb0#69"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 914 · pop 100"]
+[Result "*"]
+[FEN "8/5kpp/1R2p3/3pPp2/3P1N1b/4PKP1/1Rr4P/2r5 b - - 2 35"]
+[SetUp "1"]
+
+35... Rf1# *
+
+[Event "Epaulette Mate — Lichess puzzle D8HVh — White to move"]
+[Site "https://lichess.org/game/zTudwJ64/black#34"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 913 · pop 100"]
+[Result "*"]
+[FEN "rnbqr2Q/p1p1k1p1/1p2p3/3nP1N1/3P4/2P5/P2B1PPP/R3K2R w KQ - 7 18"]
+[SetUp "1"]
+
+18. Qxg7# *
+
+[Event "Epaulette Mate — Lichess puzzle YHCwp — White to move"]
+[Site "https://lichess.org/game/Ek6oRl6m/black#52"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 913 · pop 100"]
+[Result "*"]
+[FEN "2k2b1r/2B1pp2/pQ3npp/3P1P2/q7/8/PP3P1P/1K6 w - - 0 27"]
+[SetUp "1"]
+
+27. Qb8+ Kd7 28. Qd8# *
+
+[Event "Epaulette Mate — Lichess puzzle dT5j9 — Black to move"]
+[Site "https://lichess.org/game/GSaDoIBo#81"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 911 · pop 100"]
+[Result "*"]
+[FEN "8/5p2/p2QbNp1/k3p1P1/2P1P3/3PKP2/8/3q4 b - - 0 41"]
+[SetUp "1"]
+
+41... Qe1# *
+
+[Event "Epaulette Mate — Lichess puzzle w8CP7 — Black to move"]
+[Site "https://lichess.org/game/u5Sosw7B#105"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 911 · pop 100"]
+[Result "*"]
+[FEN "5k2/1R6/4ppp1/1PNn3p/3K1P1P/3P2P1/1r6/8 b - - 4 53"]
+[SetUp "1"]
+
+53... Rb4# *
+
+[Event "Epaulette Mate — Lichess puzzle 8eZVd — Black to move"]
+[Site "https://lichess.org/game/Rj2zxNvs#91"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 911 · pop 100"]
+[Result "*"]
+[FEN "8/3r2p1/2pNKbk1/p1P4p/7P/PR3PP1/8/8 b - - 2 46"]
+[SetUp "1"]
+
+46... Re7# *
+
+[Event "Epaulette Mate — Lichess puzzle 2AQ6v — Black to move"]
+[Site "https://lichess.org/game/wzVdUvQw#75"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 910 · pop 100"]
+[Result "*"]
+[FEN "1k6/2p5/p4Qn1/1pKp4/q2P2B1/2P5/1P3P2/8 b - - 4 38"]
+[SetUp "1"]
+
+38... Qc4# *
+
+[Event "Epaulette Mate — Lichess puzzle LLfLC — Black to move"]
+[Site "https://lichess.org/game/yljjIDUB#73"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 909 · pop 100"]
+[Result "*"]
+[FEN "5rk1/p5b1/3pN3/2pPp3/2P1P1RR/P5K1/2Q3P1/4r2q b - - 6 37"]
+[SetUp "1"]
+
+37... Re3# *
+
+[Event "Epaulette Mate — Lichess puzzle Z7lWD — White to move"]
+[Site "https://lichess.org/game/4N4Vzije/black#96"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 908 · pop 100"]
+[Result "*"]
+[FEN "8/p7/P2pkpp1/4p3/Q2nP1pP/5P2/2r5/5K2 w - - 4 49"]
+[SetUp "1"]
+
+49. Qe8# *
+
+[Event "Epaulette Mate — Lichess puzzle 2D2rf — White to move"]
+[Site "https://lichess.org/game/YdNsGiTl/black#62"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 905 · pop 100"]
+[Result "*"]
+[FEN "8/5p2/p1rkp1p1/Qr1p2Pp/1pqP3P/PR6/1PP2P2/1KR5 w - - 3 32"]
+[SetUp "1"]
+
+32. Qd8# *
+
+[Event "Epaulette Mate — Lichess puzzle 0yW07 — White to move"]
+[Site "https://lichess.org/game/JSmNGrFp/black#62"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 902 · pop 100"]
+[Result "*"]
+[FEN "r6r/ppR3pk/3n3p/1b1p1P1P/3Bp3/1P4b1/P4PK1/7R w - - 0 32"]
+[SetUp "1"]
+
+32. Rxg7# *
+
+[Event "Epaulette Mate — Lichess puzzle BvIZ2 — Black to move"]
+[Site "https://lichess.org/game/e3Ee2vfT#75"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 901 · pop 100"]
+[Result "*"]
+[FEN "6k1/6p1/2pq1pQp/1p3P2/1P1P4/2P4P/4RKP1/2r5 b - - 0 38"]
+[SetUp "1"]
+
+38... Qf4# *
+
+[Event "Epaulette Mate — Lichess puzzle NFsbg — White to move"]
+[Site "https://lichess.org/game/DGOy8sju/black#86"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 897 · pop 100"]
+[Result "*"]
+[FEN "8/4p2p/2R5/3Pkp1P/r1b5/p3PBK1/P7/8 w - - 10 44"]
+[SetUp "1"]
+
+44. Re6# *
+
+[Event "Epaulette Mate — Lichess puzzle oP3nU — Black to move"]
+[Site "https://lichess.org/game/4Y9XRY2K#55"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 893 · pop 100"]
+[Result "*"]
+[FEN "8/p1k5/6R1/2P1p2p/bPK1pp2/2N5/P2r1PPP/8 b - - 8 28"]
+[SetUp "1"]
+
+28... Rd4# *
+
+[Event "Epaulette Mate — Lichess puzzle IMsoQ — White to move"]
+[Site "https://lichess.org/game/A4iqHgMm/black#106"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 889 · pop 100"]
+[Result "*"]
+[FEN "6r1/p5R1/1p1p1n2/3PkB2/P3P3/4K1p1/8/8 w - - 2 54"]
+[SetUp "1"]
+
+54. Re7# *
+
+[Event "Epaulette Mate — Lichess puzzle h2Cbp — White to move"]
+[Site "https://lichess.org/game/PhkPd6o4/black#32"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 888 · pop 100"]
+[Result "*"]
+[FEN "r2qr2Q/pbppk1p1/1pn1p3/3nP1N1/3P4/2P5/P1PB1PPP/R4RK1 w - - 7 17"]
+[SetUp "1"]
+
+17. Qxg7# *

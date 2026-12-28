@@ -1,0 +1,1319 @@
+[Event "Smothered Mate — Lichess puzzle Mz1NT — Black to move"]
+[Site "https://lichess.org/game/123F81lc#51"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 3"]
+[Black "rated 1290 · pop 100"]
+[Result "*"]
+[FEN "5r2/1pN3k1/pQ1p1qp1/8/4P1n1/8/PPP3PP/R4B1K b - - 0 26"]
+[SetUp "1"]
+
+26... Qxf1+ 27. Rxf1 Rxf1+ 28. Qg1 Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle gTklq — Black to move"]
+[Site "https://lichess.org/game/AHQW5Dx6#33"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1281 · pop 100"]
+[Result "*"]
+[FEN "r2q1rk1/pbb3pp/2p5/5p2/2P1pn2/8/PP1PNPPP/R1BQKB1R b KQ - 1 17"]
+[SetUp "1"]
+
+17... Nd3# *
+
+[Event "Smothered Mate — Lichess puzzle mhIQy — White to move"]
+[Site "https://lichess.org/game/JMx6UrS4/black#14"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1228 · pop 100"]
+[Result "*"]
+[FEN "r2qkb1r/pp1npppp/2p2n2/8/4N3/5B2/PPPPQPPP/R1B1K2R w KQkq - 3 8"]
+[SetUp "1"]
+
+8. Nd6# *
+
+[Event "Smothered Mate — Lichess puzzle CRy4x — Black to move"]
+[Site "https://lichess.org/game/RIrQc0dk#13"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1206 · pop 100"]
+[Result "*"]
+[FEN "r1b1k1nr/ppppqppp/8/4n3/1PP5/8/1P1NPPPP/R1BQKBNR b KQkq - 0 7"]
+[SetUp "1"]
+
+7... Nd3# *
+
+[Event "Smothered Mate — Lichess puzzle hgIBi — White to move"]
+[Site "https://lichess.org/game/R8RrBfKa/black#56"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1204 · pop 100"]
+[Result "*"]
+[FEN "4r1bk/pp1q2pp/2p2pn1/3p1P1Q/3PrN2/4PBR1/PP3P1P/7K w - - 0 29"]
+[SetUp "1"]
+
+29. Nxg6# *
+
+[Event "Smothered Mate — Lichess puzzle xKSSv — White to move"]
+[Site "https://lichess.org/game/B5fnw7WB/black#56"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1197 · pop 100"]
+[Result "*"]
+[FEN "6rk/6pp/7N/p3R3/P7/8/nqp2PPP/4R1K1 w - - 0 29"]
+[SetUp "1"]
+
+29. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle nsBq5 — Black to move"]
+[Site "https://lichess.org/game/nplyt2L9#25"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1172 · pop 100"]
+[Result "*"]
+[FEN "r1b1k2r/p1q1ppb1/3p1np1/1pn1P2p/7P/P3BP1N/1PPQ2P1/1NKR1B1R b kq - 0 13"]
+[SetUp "1"]
+
+13... Nb3# *
+
+[Event "Smothered Mate — Lichess puzzle tqy2F — White to move"]
+[Site "https://lichess.org/game/kreKeXIf/black#60"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 2"]
+[Black "rated 1171 · pop 100"]
+[Result "*"]
+[FEN "5r1k/1p4pp/2b5/3qN3/1Q1Pp3/4P3/6PP/6K1 w - - 0 31"]
+[SetUp "1"]
+
+31. Qxf8+ Qg8 32. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle RaDbV — White to move"]
+[Site "https://lichess.org/game/KI84itOJ/black#26"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1157 · pop 100"]
+[Result "*"]
+[FEN "3rkb1r/p1pbqppp/1p6/3NP2n/1nP2B2/5N2/PPQ1B1PP/R3K2R w KQk - 11 14"]
+[SetUp "1"]
+
+14. Nxc7# *
+
+[Event "Smothered Mate — Lichess puzzle KOhZb — White to move"]
+[Site "https://lichess.org/game/xoNLbRhJ/black#20"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1122 · pop 100"]
+[Result "*"]
+[FEN "1r1qkbnr/p2npppp/8/1Np5/Q1p5/3b2P1/PP1P1PBP/RNB1R1K1 w k - 4 11"]
+[SetUp "1"]
+
+11. Nd6# *
+
+[Event "Smothered Mate — Lichess puzzle yHgDM — White to move"]
+[Site "https://lichess.org/game/r9O8bdIJ/black#64"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1118 · pop 100"]
+[Result "*"]
+[FEN "6rk/6pp/3N1n2/5q2/8/3P2P1/P4PK1/7R w - - 0 33"]
+[SetUp "1"]
+
+33. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle RZo0v — White to move"]
+[Site "https://lichess.org/game/MvfhvJ8J/black#32"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1117 · pop 100"]
+[Result "*"]
+[FEN "r1bq2rk/pp1p2pp/3p3B/3n1pN1/2P5/8/P3PP1P/Q4RK1 w - - 0 17"]
+[SetUp "1"]
+
+17. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle 5AKYf — White to move"]
+[Site "https://lichess.org/game/BtiIHq5p/black#18"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1105 · pop 100"]
+[Result "*"]
+[FEN "r1bqkb1r/1p1nppp1/p6p/3n4/2pPNB2/4QN2/PPP2PPP/R3KB1R w KQkq - 1 10"]
+[SetUp "1"]
+
+10. Nd6# *
+
+[Event "Smothered Mate — Lichess puzzle 4aWYv — Black to move"]
+[Site "https://lichess.org/game/VnOzt4j6#45"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1102 · pop 100"]
+[Result "*"]
+[FEN "5rk1/1b2ppbp/3p2p1/1p6/4nP1q/P4N2/2P1Q1PP/3R1RBK b - - 5 23"]
+[SetUp "1"]
+
+23... Ng3# *
+
+[Event "Smothered Mate — Lichess puzzle QXGBO — White to move"]
+[Site "https://lichess.org/game/fEVVLO7u/black#22"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1095 · pop 100"]
+[Result "*"]
+[FEN "2rqkb1r/1b1pnp1p/p1n1p1p1/1p1N4/4PB2/1B3N2/PP3PPP/R2QR1K1 w k - 0 12"]
+[SetUp "1"]
+
+12. Nf6# *
+
+[Event "Smothered Mate — Lichess puzzle xz7hC — Black to move"]
+[Site "https://lichess.org/game/rrlQNpL9#17"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1085 · pop 100"]
+[Result "*"]
+[FEN "r3kbnr/ppp1pppp/8/q2P3b/3n2P1/2N4P/PPPBNP2/R2QKB1R b KQkq - 0 9"]
+[SetUp "1"]
+
+9... Nf3# *
+
+[Event "Smothered Mate — Lichess puzzle 7wLsb — White to move"]
+[Site "https://lichess.org/game/3fW9E0Qg/black#62"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1057 · pop 100"]
+[Result "*"]
+[FEN "kr4r1/pp1b4/N1n1p3/7q/2P1N3/1B4Pp/PP5K/R2R4 w - - 0 32"]
+[SetUp "1"]
+
+32. Nc7# *
+
+[Event "Smothered Mate — Lichess puzzle GdBfE — White to move"]
+[Site "https://lichess.org/game/QuXIhXj9/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1055 · pop 100"]
+[Result "*"]
+[FEN "r2qkn1r/3bbp2/p3p1pp/n2pP2N/Pp1P4/3BBNP1/2Q2PK1/1R5R w kq - 0 28"]
+[SetUp "1"]
+
+28. Ng7# *
+
+[Event "Smothered Mate — Lichess puzzle hW9ny — White to move"]
+[Site "https://lichess.org/game/l5dZbchY/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1053 · pop 100"]
+[Result "*"]
+[FEN "6rk/p2n2pp/2p4N/4p3/6n1/q2P2P1/P3K1BP/R4R2 w - - 0 30"]
+[SetUp "1"]
+
+30. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle PHC9Q — White to move"]
+[Site "https://lichess.org/game/4kKY6d4B/black#22"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1037 · pop 100"]
+[Result "*"]
+[FEN "r1bqkbr1/pp1ppp2/2n4p/7N/4Q3/2N1P3/PPP2PP1/R1B1KB2 w Qq - 0 12"]
+[SetUp "1"]
+
+12. Nf6# *
+
+[Event "Smothered Mate — Lichess puzzle Qq0ip — White to move"]
+[Site "https://lichess.org/game/tgAc97TE/black#18"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1036 · pop 100"]
+[Result "*"]
+[FEN "r1bqkb1r/3npppp/p2p1n2/2pP2B1/PpN5/5N2/1PP1QPPP/R3KB1R w KQkq - 4 10"]
+[SetUp "1"]
+
+10. Nxd6# *
+
+[Event "Smothered Mate — Lichess puzzle lynoJ — White to move"]
+[Site "https://lichess.org/game/9omTvztq/black#40"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1033 · pop 100"]
+[Result "*"]
+[FEN "r5rk/pp4pp/6nN/5b2/2B2q2/1P6/1B3PPP/2n1R1K1 w - - 0 21"]
+[SetUp "1"]
+
+21. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle m0AaM — White to move"]
+[Site "https://lichess.org/game/BydBs8tJ/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1032 · pop 100"]
+[Result "*"]
+[FEN "2q3rk/pp4bn/3N2p1/4p1Pp/4Pp1P/1r6/PP3PKN/3RR3 w - - 0 30"]
+[SetUp "1"]
+
+30. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle uMtx8 — White to move"]
+[Site "https://lichess.org/game/vOTxz6pn/black#50"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 1024 · pop 100"]
+[Result "*"]
+[FEN "6rk/qb2p1bp/6pN/8/P7/2P5/5PPP/R3R1K1 w - - 0 26"]
+[SetUp "1"]
+
+26. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle IEWZc — Black to move"]
+[Site "https://lichess.org/game/SVFZhe20#49"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1020 · pop 100"]
+[Result "*"]
+[FEN "2r3k1/p2Q1pp1/4p2p/3p4/N7/1P5n/P5PP/6RK b - - 0 25"]
+[SetUp "1"]
+
+25... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle OgAAM — Black to move"]
+[Site "https://lichess.org/game/TU6dtr5K#55"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1017 · pop 100"]
+[Result "*"]
+[FEN "3r1r2/6kp/2p3p1/p1p2p2/N1P5/QP5n/P5PP/3R2RK b - - 0 28"]
+[SetUp "1"]
+
+28... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle P3xs2 — Black to move"]
+[Site "https://lichess.org/game/b7prOqXS#57"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1010 · pop 100"]
+[Result "*"]
+[FEN "3r4/pkp4p/1p3Q2/8/8/n5N1/PN1b3P/KR3R2 b - - 0 29"]
+[SetUp "1"]
+
+29... Nc2# *
+
+[Event "Smothered Mate — Lichess puzzle qvA5t — Black to move"]
+[Site "https://lichess.org/game/sStyV0TO#77"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 1008 · pop 100"]
+[Result "*"]
+[FEN "8/7R/p6p/1p3p1k/4nP2/1P6/P5PP/2q3QK b - - 0 39"]
+[SetUp "1"]
+
+39... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle dDnso — White to move"]
+[Site "https://lichess.org/game/x2Xhy1sl/black#14"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 991 · pop 100"]
+[Result "*"]
+[FEN "r2qkb1r/pp1npppp/2p5/5b2/4N3/8/PPPPQPPP/R1B1KB1R w KQkq - 0 8"]
+[SetUp "1"]
+
+8. Nd6# *
+
+[Event "Smothered Mate — Lichess puzzle jflTG — Black to move"]
+[Site "https://lichess.org/game/nXtJ85KM#61"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 989 · pop 100"]
+[Result "*"]
+[FEN "8/1p4k1/2p1Rpr1/p2p1r2/P2p3p/1BPP3P/1P1Q2PN/5nRK b - - 0 31"]
+[SetUp "1"]
+
+31... Ng3# *
+
+[Event "Smothered Mate — Lichess puzzle Uj5fQ — White to move"]
+[Site "https://lichess.org/game/MnfEVWSa/black#24"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 978 · pop 100"]
+[Result "*"]
+[FEN "r2qkb1r/pb1npppp/3p4/2pP4/2NnQ3/2N1B3/PP3PPP/R3KB1R w KQkq - 4 13"]
+[SetUp "1"]
+
+13. Nxd6# *
+
+[Event "Smothered Mate — Lichess puzzle Kpsod — White to move"]
+[Site "https://lichess.org/game/W0Vw4UWu/black#32"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 972 · pop 100"]
+[Result "*"]
+[FEN "2rqkn1r/p2pnp1p/7p/1NppN3/5P2/4B3/PPP3P1/2KR1B1R w k - 0 17"]
+[SetUp "1"]
+
+17. Nd6# *
+
+[Event "Smothered Mate — Lichess puzzle 6cL3u — Black to move"]
+[Site "https://lichess.org/game/aiPNrrLJ#49"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 968 · pop 100"]
+[Result "*"]
+[FEN "5rk1/p1p3pp/8/3p4/2b5/Q6n/P1P3PP/RN4RK b - - 0 25"]
+[SetUp "1"]
+
+25... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle ifVq9 — White to move"]
+[Site "https://lichess.org/game/WTpn6fOO/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 965 · pop 100"]
+[Result "*"]
+[FEN "b5rk/6bp/1n1B2pN/q4p2/p2P2P1/7P/1P3PB1/3R2K1 w - - 0 36"]
+[SetUp "1"]
+
+36. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle JaIis — Black to move"]
+[Site "https://lichess.org/game/mQ3BXZHy#69"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 965 · pop 100"]
+[Result "*"]
+[FEN "k3r3/pp4B1/3Q4/2pP4/6P1/n1P4p/PP6/KR6 b - - 0 35"]
+[SetUp "1"]
+
+35... Nc2# *
+
+[Event "Smothered Mate — Lichess puzzle jvdP7 — Black to move"]
+[Site "https://lichess.org/game/Jmr7U5Un#71"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 957 · pop 100"]
+[Result "*"]
+[FEN "3r3k/p5p1/4Qp1p/1p6/8/PPR4n/6PP/6RK b - - 0 36"]
+[SetUp "1"]
+
+36... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle XDWIe — White to move"]
+[Site "https://lichess.org/game/iYmLXl1M/black#14"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 951 · pop 100"]
+[Result "*"]
+[FEN "r2qkb1r/pp1bnp1p/2np2p1/1BpNp3/4P3/2P2N2/PP1P1PPP/R1BQ1RK1 w kq - 0 8"]
+[SetUp "1"]
+
+8. Nf6# *
+
+[Event "Smothered Mate — Lichess puzzle 0spXP — Black to move"]
+[Site "https://lichess.org/game/OjX3uwlx#55"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 951 · pop 100"]
+[Result "*"]
+[FEN "2r4k/Rb3ppB/1p6/1P3Q2/1Bn2N2/2P4n/3r2PP/6RK b - - 0 28"]
+[SetUp "1"]
+
+28... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle H4xR8 — White to move"]
+[Site "https://lichess.org/game/2i38lYX8/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 951 · pop 100"]
+[Result "*"]
+[FEN "rkr5/ppb2p1p/1N2n3/2p1P3/7q/1P2PB2/P4P1P/R2R3K w - - 0 28"]
+[SetUp "1"]
+
+28. Nd7# *
+
+[Event "Smothered Mate — Lichess puzzle cn1HH — White to move"]
+[Site "https://lichess.org/game/VvVI4AEh/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 949 · pop 100"]
+[Result "*"]
+[FEN "6rk/p5pp/1bb3rN/1p3n2/4p3/2P3BP/1P3PP1/4RR1K w - - 0 30"]
+[SetUp "1"]
+
+30. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle FPb47 — Black to move"]
+[Site "https://lichess.org/game/MEH6lzWk#49"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 949 · pop 100"]
+[Result "*"]
+[FEN "1r5r/k1p1qbR1/5n2/2b1pP2/pn1pP3/3P1B2/1PPBQ2P/1NKN3R b - - 2 25"]
+[SetUp "1"]
+
+25... Na2# *
+
+[Event "Smothered Mate — Lichess puzzle YuBpY — Black to move"]
+[Site "https://lichess.org/game/wWl3YAgY#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 943 · pop 100"]
+[Result "*"]
+[FEN "r7/1k6/ppnP4/2pNp3/2P5/n7/PP3P2/KR5Q b - - 0 33"]
+[SetUp "1"]
+
+33... Nc2# *
+
+[Event "Smothered Mate — Lichess puzzle Ecz2t — White to move"]
+[Site "https://lichess.org/game/ZR64mGHt/black#42"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 943 · pop 100"]
+[Result "*"]
+[FEN "r5rk/pp1qN1bp/1n1P2p1/2p3N1/5BP1/8/PPP2P2/R4RK1 w - - 0 22"]
+[SetUp "1"]
+
+22. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle 9u29H — Black to move"]
+[Site "https://lichess.org/game/0N8aG39h#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 942 · pop 100"]
+[Result "*"]
+[FEN "r4rk1/1p3p1p/3p1PpQ/3P4/8/2p3Rn/6PP/6RK b - - 0 33"]
+[SetUp "1"]
+
+33... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle VDb2K — White to move"]
+[Site "https://lichess.org/game/qJ1GzxHa/black#24"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 940 · pop 100"]
+[Result "*"]
+[FEN "r2qkb1r/1b1pnp2/p1n1p2p/3N2p1/1p2P2B/1B3N2/PP3PPP/R2QR1K1 w kq - 0 13"]
+[SetUp "1"]
+
+13. Nf6# *
+
+[Event "Smothered Mate — Lichess puzzle 5mM1y — White to move"]
+[Site "https://lichess.org/game/TUsQWtpz/black#50"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 939 · pop 100"]
+[Result "*"]
+[FEN "1qb3rk/6pp/1p5N/1pp5/8/2P1B3/PP4Pb/2R2R1K w - - 0 26"]
+[SetUp "1"]
+
+26. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle CIOmf — Black to move"]
+[Site "https://lichess.org/game/4RJaCXIb#39"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 937 · pop 100"]
+[Result "*"]
+[FEN "r3k2r/5p1p/bq2p1p1/p2pP3/5P2/2Rn1N2/PP1N2PP/3Q2RK b kq - 1 20"]
+[SetUp "1"]
+
+20... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle Y1j0K — White to move"]
+[Site "https://lichess.org/game/1d8HF6dV/black#56"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 937 · pop 100"]
+[Result "*"]
+[FEN "r1r3nk/pb4pp/1p5N/3p4/3BnP2/qP1BP3/P6P/2R2RK1 w - - 0 29"]
+[SetUp "1"]
+
+29. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle hkt01 — White to move"]
+[Site "https://lichess.org/game/kEtCASnV/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 937 · pop 100"]
+[Result "*"]
+[FEN "6rk/p5pp/7N/8/8/2r5/Pq4PP/4R2K w - - 0 30"]
+[SetUp "1"]
+
+30. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle nzPTy — Black to move"]
+[Site "https://lichess.org/game/HDyIznIB#49"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 936 · pop 100"]
+[Result "*"]
+[FEN "4rrk1/1p3ppp/p7/3pPQ2/5B2/7n/P5PP/4R1RK b - - 0 25"]
+[SetUp "1"]
+
+25... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle 16Wwj — Black to move"]
+[Site "https://lichess.org/game/EFXKzTDG#61"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 936 · pop 100"]
+[Result "*"]
+[FEN "6k1/ppQ1B1p1/4p2r/1B1p3p/3q2n1/8/PP4PP/6RK b - - 4 31"]
+[SetUp "1"]
+
+31... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle jMvOQ — White to move"]
+[Site "https://lichess.org/game/9J1vBCYY/black#70"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 936 · pop 100"]
+[Result "*"]
+[FEN "2r2Nrk/1pq3pn/7p/p2p4/1p1P4/5P2/PPP3RP/1K4R1 w - - 0 36"]
+[SetUp "1"]
+
+36. Ng6# *
+
+[Event "Smothered Mate — Lichess puzzle Yu4VG — Black to move"]
+[Site "https://lichess.org/game/yhszF0pE#35"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 935 · pop 100"]
+[Result "*"]
+[FEN "r1b2rk1/1p1n1pbp/2pp2p1/p2P4/2P1P3/2N2B1n/PPQN2PP/R1B3RK b - - 0 18"]
+[SetUp "1"]
+
+18... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle XlJmf — Black to move"]
+[Site "https://lichess.org/game/w7ldY1h9#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 935 · pop 100"]
+[Result "*"]
+[FEN "5rk1/3b1ppp/3Q4/4pP2/4P3/2N4n/6PP/1R4NK b - - 0 30"]
+[SetUp "1"]
+
+30... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle PgZgb — Black to move"]
+[Site "https://lichess.org/game/L9aPJPqe#47"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 932 · pop 100"]
+[Result "*"]
+[FEN "r5rk/pp3Q1p/2pp4/8/2P2N2/2N4n/PPP3PP/6RK b - - 0 24"]
+[SetUp "1"]
+
+24... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle mnU3t — Black to move"]
+[Site "https://lichess.org/game/4F1tPBH0#43"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 932 · pop 100"]
+[Result "*"]
+[FEN "R7/1pk1p2p/p3p1p1/3n2B1/8/N1P4n/PP4PP/6RK b - - 0 22"]
+[SetUp "1"]
+
+22... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle jblf4 — Black to move"]
+[Site "https://lichess.org/game/Cn8Xorbb#69"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 931 · pop 100"]
+[Result "*"]
+[FEN "8/2p3k1/1p1p1pp1/pP5p/2PN4/5P1n/P3r1PP/Q5RK b - - 0 35"]
+[SetUp "1"]
+
+35... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle OZsqt — Black to move"]
+[Site "https://lichess.org/game/Y9cyKHgS#79"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 929 · pop 100"]
+[Result "*"]
+[FEN "4rr1k/1p1P2pp/p7/8/2B5/P1Q4n/6PP/2R3RK b - - 0 40"]
+[SetUp "1"]
+
+40... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle OBbxb — White to move"]
+[Site "https://lichess.org/game/uM0Bg90L/black#16"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 927 · pop 100"]
+[Result "*"]
+[FEN "r2qkb1r/pb1nnppp/1p2p3/2p5/3PN3/2PB1N2/PP2QPPP/R1B1K2R w KQkq - 0 9"]
+[SetUp "1"]
+
+9. Nd6# *
+
+[Event "Smothered Mate — Lichess puzzle IqxxY — White to move"]
+[Site "https://lichess.org/game/9H00XvnN/black#62"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 925 · pop 100"]
+[Result "*"]
+[FEN "4r1rk/6bp/p1bN1p2/1pp5/5B2/2P2q1P/PP4BK/6R1 w - - 0 32"]
+[SetUp "1"]
+
+32. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle ORRKg — Black to move"]
+[Site "https://lichess.org/game/6uWXpycD#55"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 925 · pop 100"]
+[Result "*"]
+[FEN "3rr1k1/1Q3ppp/p7/P4b2/1P3P2/B4B1n/2P3PP/R5RK b - - 0 28"]
+[SetUp "1"]
+
+28... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle cvYyF — Black to move"]
+[Site "https://lichess.org/game/8KFykzLM#61"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 925 · pop 100"]
+[Result "*"]
+[FEN "r3B3/3Q3p/1p5k/2pP1p2/2P3p1/7n/6PP/6RK b - - 0 31"]
+[SetUp "1"]
+
+31... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle n0vJk — White to move"]
+[Site "https://lichess.org/game/hCXGQY7t/black#48"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 923 · pop 100"]
+[Result "*"]
+[FEN "r1b3rk/qp1n2bp/3B2pN/p1P1p3/N3p3/1P4P1/P4PBP/R5K1 w - - 0 25"]
+[SetUp "1"]
+
+25. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle lcR79 — Black to move"]
+[Site "https://lichess.org/game/nUo5WfcT#43"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 923 · pop 100"]
+[Result "*"]
+[FEN "1r3rk1/pbpn1ppp/1p6/8/1PPN4/PN4Pn/2Q1P1BP/3R2RK b - - 0 22"]
+[SetUp "1"]
+
+22... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle Hhrkb — White to move"]
+[Site "https://lichess.org/game/Uqu7PJ11/black#40"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 922 · pop 100"]
+[Result "*"]
+[FEN "4r1rk/p2n2bp/1p1Np3/3ppp2/5B2/2P4P/PP3PP1/R3R1K1 w - - 0 21"]
+[SetUp "1"]
+
+21. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle AfUMo — Black to move"]
+[Site "https://lichess.org/game/1lGuDqwM#61"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 921 · pop 100"]
+[Result "*"]
+[FEN "5n1k/8/6rP/Qp1Pp3/2r5/n1N5/PP3P2/KR4NR b - - 0 31"]
+[SetUp "1"]
+
+31... Nc2# *
+
+[Event "Smothered Mate — Lichess puzzle zLS8t — Black to move"]
+[Site "https://lichess.org/game/GLxA1C1b#67"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 921 · pop 100"]
+[Result "*"]
+[FEN "5rk1/2R1Q1pp/1p6/3p1p2/p2P1P2/7n/PP4PP/6RK b - - 0 34"]
+[SetUp "1"]
+
+34... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle ECHcA — Black to move"]
+[Site "https://lichess.org/game/Ze9yjnyZ#47"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 918 · pop 100"]
+[Result "*"]
+[FEN "r1b1r1k1/1pp3Bp/6p1/p4p2/2P5/PP3B1n/1Q1N2PP/R5RK b - - 0 24"]
+[SetUp "1"]
+
+24... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle 73iUc — White to move"]
+[Site "https://lichess.org/game/wRlZCd6t/black#86"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 917 · pop 100"]
+[Result "*"]
+[FEN "6rk/1p4bp/7N/p2p4/7q/1N6/P4R2/3K1B2 w - - 0 44"]
+[SetUp "1"]
+
+44. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle GLy4y — Black to move"]
+[Site "https://lichess.org/game/q44BuidL#55"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 917 · pop 100"]
+[Result "*"]
+[FEN "5rk1/7p/3Q2p1/1NpPp3/P1P1P1n1/2R1b1P1/1P2b1BP/6RK b - - 0 28"]
+[SetUp "1"]
+
+28... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle 0AWFy — Black to move"]
+[Site "https://lichess.org/game/V29wvELm#69"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 916 · pop 100"]
+[Result "*"]
+[FEN "6r1/2p1kp2/PpQ1b3/1P6/2p2P1p/6Nn/6PP/6RK b - - 0 35"]
+[SetUp "1"]
+
+35... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle ussng — Black to move"]
+[Site "https://lichess.org/game/WJeVEwfw#87"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 914 · pop 100"]
+[Result "*"]
+[FEN "8/p5p1/1p2pN1p/3b1k2/6R1/1PQn4/6PP/1q4NK b - - 7 44"]
+[SetUp "1"]
+
+44... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle GByPT — Black to move"]
+[Site "https://lichess.org/game/s8xUYhRl#75"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 913 · pop 100"]
+[Result "*"]
+[FEN "5b1k/7p/5p2/3Q4/3P4/7n/4p1PP/4R1NK b - - 0 38"]
+[SetUp "1"]
+
+38... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle wX99e — White to move"]
+[Site "https://lichess.org/game/j8vu3rcF/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 910 · pop 100"]
+[Result "*"]
+[FEN "r5nk/1b4pp/2q3nN/1p1pP3/2p5/2P5/1PB3PP/2B2RK1 w - - 0 28"]
+[SetUp "1"]
+
+28. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle vxqKI — Black to move"]
+[Site "https://lichess.org/game/TadX3Bz5#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 910 · pop 100"]
+[Result "*"]
+[FEN "4r1k1/1pp2p1b/3p1p1p/3PnPpP/N1P1P3/7n/6PN/1Q1R2RK b - - 0 33"]
+[SetUp "1"]
+
+33... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle kv8Qr — White to move"]
+[Site "https://lichess.org/game/yvky8FWz/black#16"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 910 · pop 100"]
+[Result "*"]
+[FEN "r1bqkb1r/pp1nnppp/4p3/2p1P3/P1BpNP2/5N2/1PPP2PP/R1BQK2R w KQkq - 3 9"]
+[SetUp "1"]
+
+9. Nd6# *
+
+[Event "Smothered Mate — Lichess puzzle 6tMQb — Black to move"]
+[Site "https://lichess.org/game/OsEUHzjX#21"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 910 · pop 100"]
+[Result "*"]
+[FEN "r2qk2r/ppp2ppp/8/2n5/2PB2b1/1P6/P2PNPPP/R2QKB1R b KQkq - 0 11"]
+[SetUp "1"]
+
+11... Nd3# *
+
+[Event "Smothered Mate — Lichess puzzle vk2Il — Black to move"]
+[Site "https://lichess.org/game/wcANSoJ6#61"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 910 · pop 100"]
+[Result "*"]
+[FEN "6k1/p4pp1/1q4n1/5Q2/8/3n1P2/P5PP/2R3RK b - - 0 31"]
+[SetUp "1"]
+
+31... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle O4CAR — White to move"]
+[Site "https://lichess.org/game/VXnKkzsh/black#48"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 909 · pop 100"]
+[Result "*"]
+[FEN "r4bnk/pp1n2pp/1q4rN/8/8/2N5/PP4PP/R1B2R1K w - - 0 25"]
+[SetUp "1"]
+
+25. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle oa6my — White to move"]
+[Site "https://lichess.org/game/ZCoIr0Xp/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 908 · pop 100"]
+[Result "*"]
+[FEN "1r4rk/6pp/2p4N/3p4/4qPP1/1P6/P4P1P/2R3K1 w - - 0 28"]
+[SetUp "1"]
+
+28. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle D0DfA — Black to move"]
+[Site "https://lichess.org/game/UcQLUf60#65"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 908 · pop 100"]
+[Result "*"]
+[FEN "8/p5kp/6p1/5n2/4Q2q/5P2/P5PP/6RK b - - 2 33"]
+[SetUp "1"]
+
+33... Ng3# *
+
+[Event "Smothered Mate — Lichess puzzle q2dhl — White to move"]
+[Site "https://lichess.org/game/bm8uD2pu/black#48"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 908 · pop 100"]
+[Result "*"]
+[FEN "r2N2nk/pb4pp/1p6/2q5/P1B4b/2P5/1P3PPP/3R2K1 w - - 0 25"]
+[SetUp "1"]
+
+25. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle rfVwT — White to move"]
+[Site "https://lichess.org/game/T1jx6SWM/black#48"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 907 · pop 100"]
+[Result "*"]
+[FEN "3r2rk/pR4pp/2p4N/8/6P1/q1BbP2P/5P2/5RK1 w - - 0 25"]
+[SetUp "1"]
+
+25. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle MsyuI — White to move"]
+[Site "https://lichess.org/game/Akbhacs7/black#86"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 906 · pop 100"]
+[Result "*"]
+[FEN "6rk/b2R2pp/6nN/8/P1p2P2/6PK/1q5P/8 w - - 0 44"]
+[SetUp "1"]
+
+44. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle rUBAQ — White to move"]
+[Site "https://lichess.org/game/K9y6tokQ/black#48"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 905 · pop 100"]
+[Result "*"]
+[FEN "2r3nk/1p4bp/3N2p1/2q1p3/4Pp2/5P2/4B1PP/Q3K2R w K - 0 25"]
+[SetUp "1"]
+
+25. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle kuRBM — White to move"]
+[Site "https://lichess.org/game/TQqBGrQv/black#58"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 905 · pop 100"]
+[Result "*"]
+[FEN "r5rk/6pp/1q5N/p1R2p2/3p4/P2b2P1/1P3PBP/3R2K1 w - - 0 30"]
+[SetUp "1"]
+
+30. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle uc6qu — Black to move"]
+[Site "https://lichess.org/game/mU19veGW#53"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 904 · pop 100"]
+[Result "*"]
+[FEN "r3k2r/1p5p/p4pp1/3Pp3/7Q/n5P1/PP4P1/KR3B1R b kq - 0 27"]
+[SetUp "1"]
+
+27... Nc2# *
+
+[Event "Smothered Mate — Lichess puzzle ui6v1 — White to move"]
+[Site "https://lichess.org/game/GPM94E30/black#78"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 903 · pop 100"]
+[Result "*"]
+[FEN "6rk/4Q1pn/pp1N1p1p/7P/5PP1/2P3K1/PP6/7q w - - 1 40"]
+[SetUp "1"]
+
+40. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle Y0y8v — White to move"]
+[Site "https://lichess.org/game/WdAOankS/black#34"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 902 · pop 100"]
+[Result "*"]
+[FEN "r3r1nk/2pnb1pp/p6N/1p6/3P1B2/3b4/PPP2PPP/3R1RK1 w - - 0 18"]
+[SetUp "1"]
+
+18. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle 6OfA9 — White to move"]
+[Site "https://lichess.org/game/gNwqGK2i/black#38"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 901 · pop 100"]
+[Result "*"]
+[FEN "3q1rbk/r5bp/p1np4/1p3p1Q/4pN2/2P1N3/PPB2PPP/3RK2R w K - 2 20"]
+[SetUp "1"]
+
+20. Ng6# *
+
+[Event "Smothered Mate — Lichess puzzle cffgN — White to move"]
+[Site "https://lichess.org/game/DK2fuXaa/black#74"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 900 · pop 100"]
+[Result "*"]
+[FEN "6rk/6pp/7N/6q1/3PP3/6PP/1r2nP1K/2R5 w - - 0 38"]
+[SetUp "1"]
+
+38. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle eCtEF — Black to move"]
+[Site "https://lichess.org/game/i4aFvvrs#67"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 898 · pop 100"]
+[Result "*"]
+[FEN "5rk1/3b1rpp/p7/2ppQ3/8/1P3B1n/P5PP/B1R3RK b - - 0 34"]
+[SetUp "1"]
+
+34... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle 6DoRy — Black to move"]
+[Site "https://lichess.org/game/DqTVXOtW#37"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 898 · pop 100"]
+[Result "*"]
+[FEN "r1b2rk1/p4ppp/2p1p3/3P4/8/2N3Pn/PPQ1P1BP/R5RK b - - 0 19"]
+[SetUp "1"]
+
+19... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle MTLxc — White to move"]
+[Site "https://lichess.org/game/VrlB78Cu/black#72"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 897 · pop 100"]
+[Result "*"]
+[FEN "6rk/6bp/6pN/2P3q1/1P6/2nN1BP1/5PKP/1r6 w - - 0 37"]
+[SetUp "1"]
+
+37. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle wgukY — White to move"]
+[Site "https://lichess.org/game/FWcPIDMg/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 897 · pop 100"]
+[Result "*"]
+[FEN "6rk/1p2b1pp/p4p1N/3r4/q2P4/P3B3/1P3PPP/2RR2K1 w - - 0 28"]
+[SetUp "1"]
+
+28. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle vIv6M — Black to move"]
+[Site "https://lichess.org/game/rLaSGPKR#55"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 896 · pop 100"]
+[Result "*"]
+[FEN "2b1r1k1/5pBp/p2p2p1/3P4/1rp1P3/R4P1n/1PQNB1PP/6RK b - - 0 28"]
+[SetUp "1"]
+
+28... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle 8S7tc — Black to move"]
+[Site "https://lichess.org/game/zce2JUId#51"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 894 · pop 100"]
+[Result "*"]
+[FEN "r3r1k1/pp3p2/7p/6pQ/2p5/6Nn/PPB3PP/6RK b - - 0 26"]
+[SetUp "1"]
+
+26... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle yuVB8 — Black to move"]
+[Site "https://lichess.org/game/J86GmXbC#81"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 892 · pop 100"]
+[Result "*"]
+[FEN "1r6/5p1k/1Pp3pp/4p3/N3P3/1Q3P1n/6PP/6RK b - - 0 41"]
+[SetUp "1"]
+
+41... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle KoI0H — Black to move"]
+[Site "https://lichess.org/game/eXdMNPVQ#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 891 · pop 100"]
+[Result "*"]
+[FEN "r4r1k/1Q4p1/p2P3p/8/8/5N1n/P1P3PP/6RK b - - 0 30"]
+[SetUp "1"]
+
+30... Nf2# *
+
+[Event "Smothered Mate — Lichess puzzle 43nF4 — White to move"]
+[Site "https://lichess.org/game/JjqG5eHx/black#48"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 891 · pop 100"]
+[Result "*"]
+[FEN "2r3rk/1bqn2np/1p2p1pN/p1pp4/P1P5/1P1PP1P1/3N1PBP/2R2RK1 w - - 0 25"]
+[SetUp "1"]
+
+25. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle Czv9N — Black to move"]
+[Site "https://lichess.org/game/CF7jmPkB#57"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 891 · pop 100"]
+[Result "*"]
+[FEN "1k1r4/pp3p2/5P2/6B1/5P1p/n7/PP5P/KR2R3 b - - 0 29"]
+[SetUp "1"]
+
+29... Nc2# *
+
+[Event "Smothered Mate — Lichess puzzle oYt7H — White to move"]
+[Site "https://lichess.org/game/laMxnKaK/black#32"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 890 · pop 100"]
+[Result "*"]
+[FEN "rn4rk/pppqb1pp/7N/8/8/8/PPP3PP/RN3R1K w - - 0 17"]
+[SetUp "1"]
+
+17. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle De076 — White to move"]
+[Site "https://lichess.org/game/GxbcWQSZ/black#46"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 890 · pop 100"]
+[Result "*"]
+[FEN "1qr3nk/p3b1pp/bp5N/8/1n1r1P2/1B5N/PP4PP/2B1RRK1 w - - 0 24"]
+[SetUp "1"]
+
+24. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle KhbpR — White to move"]
+[Site "https://lichess.org/game/ZjgkqOvv/black#42"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 888 · pop 100"]
+[Result "*"]
+[FEN "4r1rk/1p4pp/p1n4N/2b5/8/q5P1/P3PPBP/R4RK1 w - - 0 22"]
+[SetUp "1"]
+
+22. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle ClyGF — Black to move"]
+[Site "https://lichess.org/game/dxIsH53o#59"]
+[Date "?"]
+[Round "?"]
+[White "Black to move · mate in 1"]
+[Black "rated 887 · pop 100"]
+[Result "*"]
+[FEN "3rr1k1/2B2ppp/p1p5/1pNbPn1q/3P1R2/P7/2PQ2PP/6RK b - - 12 30"]
+[SetUp "1"]
+
+30... Ng3# *
+
+[Event "Smothered Mate — Lichess puzzle kyzIc — White to move"]
+[Site "https://lichess.org/game/gn3yK4n8/black#52"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 887 · pop 100"]
+[Result "*"]
+[FEN "1q4rk/p5bp/1pn3pN/2P1p3/4PP2/2P1B3/P5PP/3R2K1 w - - 0 27"]
+[SetUp "1"]
+
+27. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle Oy4FM — White to move"]
+[Site "https://lichess.org/game/I3glLPHp/black#66"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 887 · pop 100"]
+[Result "*"]
+[FEN "1r3bnk/6pp/7N/3p4/8/7P/5PPB/q4NK1 w - - 0 34"]
+[SetUp "1"]
+
+34. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle HWot3 — White to move"]
+[Site "https://lichess.org/game/rhsFfxq3/black#28"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 885 · pop 100"]
+[Result "*"]
+[FEN "r2qkb1r/pp1bnppp/4p3/1N1p4/8/3BBQ2/PP3PPP/R3R1K1 w kq - 8 15"]
+[SetUp "1"]
+
+15. Nd6# *
+
+[Event "Smothered Mate — Lichess puzzle a4vLM — White to move"]
+[Site "https://lichess.org/game/MqK0rDNi/black#50"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 884 · pop 100"]
+[Result "*"]
+[FEN "6nk/pp2b1pp/2p4N/8/4P3/2P5/P2r1PPP/1R4K1 w - - 0 26"]
+[SetUp "1"]
+
+26. Nf7# *
+
+[Event "Smothered Mate — Lichess puzzle H1UDg — White to move"]
+[Site "https://lichess.org/game/JfbdAYDz/black#54"]
+[Date "?"]
+[Round "?"]
+[White "White to move · mate in 1"]
+[Black "rated 884 · pop 100"]
+[Result "*"]
+[FEN "rq4rk/p5pp/2p4N/8/3P4/B6P/Pn3PP1/R4RK1 w - - 0 28"]
+[SetUp "1"]
+
+28. Nf7# *
