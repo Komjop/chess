@@ -1,0 +1,116 @@
+[Event "Checkmate patterns"]
+[White "Back-rank mate"]
+[Black "White to move, mate in 1"]
+[SetUp "1"]
+[FEN "6k1/5ppp/8/8/8/8/8/R5K1 w - - 0 1"]
+[Result "*"]
+
+1. Ra8# *
+
+[Event "Checkmate patterns"]
+[White "Back-rank mate"]
+[Black "White to move, mate in 1"]
+[SetUp "1"]
+[FEN "6k1/5ppp/8/8/8/8/8/4R1K1 w - - 0 1"]
+[Result "*"]
+
+1. Re8# *
+
+[Event "Checkmate patterns"]
+[White "Back-rank (queen)"]
+[Black "White to move, mate in 1"]
+[SetUp "1"]
+[FEN "6k1/5ppp/8/8/8/8/8/3Q2K1 w - - 0 1"]
+[Result "*"]
+
+1. Qd8# *
+
+[Event "Checkmate patterns"]
+[White "Back-rank (other wing)"]
+[Black "White to move, mate in 1"]
+[SetUp "1"]
+[FEN "1k6/ppp5/8/8/8/8/8/4R1K1 w - - 0 1"]
+[Result "*"]
+
+1. Re8# *
+
+[Event "Checkmate patterns"]
+[White "Two-rook ladder mate"]
+[Black "White to move, mate in 1"]
+[SetUp "1"]
+[FEN "6k1/R7/8/8/8/8/8/1R4K1 w - - 0 1"]
+[Result "*"]
+
+1. Rb8# *
+
+[Event "Checkmate patterns"]
+[White "Smothered mate"]
+[Black "White to move, mate in 1"]
+[SetUp "1"]
+[FEN "6rk/6pp/8/6N1/8/8/8/6K1 w - - 0 1"]
+[Result "*"]
+
+1. Nf7# *
+
+[Event "Checkmate patterns"]
+[White "Smothered mate"]
+[Black "White to move, mate in 1"]
+[SetUp "1"]
+[FEN "6rk/6pp/7N/8/8/8/8/6K1 w - - 0 1"]
+[Result "*"]
+
+1. Nf7# *
+
+[Event "Checkmate patterns"]
+[White "Queen & king, corner"]
+[Black "White to move, mate in 1"]
+[SetUp "1"]
+[FEN "7k/8/6K1/8/8/8/8/Q7 w - - 0 1"]
+[Result "*"]
+
+1. Qa8# *
+
+[Event "Checkmate patterns"]
+[White "Rook & king, corner"]
+[Black "White to move, mate in 1"]
+[SetUp "1"]
+[FEN "7k/8/6K1/8/8/8/8/R7 w - - 0 1"]
+[Result "*"]
+
+1. Ra8# *
+
+[Event "Checkmate patterns"]
+[White "Rook & king, edge"]
+[Black "White to move, mate in 1"]
+[SetUp "1"]
+[FEN "4k3/8/4K3/8/8/8/8/7R w - - 0 1"]
+[Result "*"]
+
+1. Rh8# *
+
+[Event "Checkmate patterns"]
+[White "Queen kiss (king support)"]
+[Black "White to move, mate in 1"]
+[SetUp "1"]
+[FEN "6Q1/8/8/8/8/5K2/8/6k1 w - - 0 1"]
+[Result "*"]
+
+1. Qg2# *
+
+[Event "Checkmate patterns"]
+[White "Queen mate on 7th"]
+[Black "White to move, mate in 1"]
+[SetUp "1"]
+[FEN "3k4/8/4K3/8/8/8/8/3Q4 w - - 0 1"]
+[Result "*"]
+
+1. Qd7# *
+
+[Event "Checkmate patterns"]
+[White "Anastasia-style (R+N)"]
+[Black "White to move, mate in 1"]
+[SetUp "1"]
+[FEN "7k/6pp/6N1/8/8/8/8/R6K w - - 0 1"]
+[Result "*"]
+
+1. Ra8# *
